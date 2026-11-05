@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests;">
+    <title>César Grazina Scifoni | Multicloud Security — AWS, Azure, GCP &amp; OCI</title>
+    <meta name="description" content="Portfólio interativo 3D de César Grazina Scifoni — Multicloud Security (AWS, Azure, GCP e OCI), CSPM, Security Guardrails e Automações.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%230F172A' stroke='%2338BDF8' stroke-width='5' d='M32 6l22 9v16c0 14.5-9.4 24.6-22 29-12.6-4.4-22-14.5-22-29V15l22-9z'/%3E%3Cpath fill='none' stroke='%2338BDF8' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M23 32l6 6 13-14'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cosmic Particle Starfield Canvas -->
+    <canvas id="stars-canvas" aria-hidden="true"></canvas>
+
+    <!-- Interactive 3D Mechanical Keycap Canvas -->
+    <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+
+    <!-- Custom Interactive Cursor -->
+    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+    <!-- Floating Keycap HUD (shows when interacting with 3D keys outside #skills) -->
+    <div class="floating-key-hud" id="floating-key-hud" aria-live="polite" hidden>
+        <span class="hud-key" id="hud-key">[1]</span>
+        <div class="hud-text">
+            <strong id="hud-title">Amazon Web Services (AWS)</strong>
+            <span id="hud-quote">Arquitetura segura em nuvem: guardrails, identidade restrita e automação de ponta a ponta.</span>
+        </div>
+    </div>
+
+    <!-- Top Floating Glass Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="brand" aria-label="Início">
+                <span class="brand-bracket">[</span>CGS<span class="brand-dot">.sec</span><span class="brand-bracket">]</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Navegação principal">
+                <a href="#skills">Skills</a>
+                <a href="#about">Trajetória</a>
+                <a href="#projects">Projetos</a>
+                <a href="#redes">Redes</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" id="sound-toggle" class="icon-pill" title="Alternar som mecânico das teclas" aria-label="Alternar som mecânico das teclas">
+                    <span id="sound-icon">🔊</span>
+                    <span class="pill-label" id="sound-label">Clique 3D</span>
+                </button>
+                <a href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" class="icon-pill github-pill" aria-label="Perfil no GitHub">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                    <span class="pill-label">GitHub</span>
+                </a>
+                <button type="button" id="mobile-menu-btn" class="icon-pill mobile-menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                    <span id="mobile-menu-icon" aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Menu mobile" hidden>
+            <a href="#skills">Skills 3D</a>
+            <a href="#about">Trajetória &amp; Certificações</a>
+            <a href="#projects">Projetos</a>
+            <a href="#redes">Redes</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section id="hero" class="section hero-section">
+            <div class="container split-grid">
+                <div class="hero-copy">
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span>
+                        <span>Multicloud Security @ RD Saúde • AWS, Azure, GCP &amp; OCI</span>
+                    </div>
+
+                    <p class="hero-kicker">Olá, eu sou</p>
+                    <h1 class="hero-name">
+                        César<br>
+                        <span class="gradient-text">Scifoni</span>
+                    </h1>
+
+                    <div class="hero-role">
+                        <span class="mono-tag">&gt;_</span>
+                        <span>Cloud &amp; AI Security • CSPM Multicloud, Guardrails &amp; Automação</span>
+                    </div>
+
+                    <p class="hero-summary">
+                        Atuando em <strong>Segurança Cloud</strong> em ecossistemas <strong>Multicloud (AWS, Azure, GCP e OCI)</strong>, com foco em postura de segurança (<strong>CSPM</strong>), implementação de <strong>guardrails</strong> preventivos/detetivos e <strong>automações</strong> com IaC e Python — certificado <strong>AWS Certified AI Practitioner</strong> e <strong>CLLMSP (LLM &amp; MCP Security)</strong>.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-glow">Explorar Projetos</a>
+                        <a href="#skills" class="btn btn-glass">Testar Teclado 3D ⌨️</a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub (@cesarscifoni)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/césar-grazina-scifoni-a84996252" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right visual slot reserved for 3D Keyboard in Hero -->
+                <div class="keyboard-stage-spacer hero-spacer" id="hero-spacer" aria-hidden="true"></div>
+            </div>
+
+            <a href="#skills" class="scroll-indicator" aria-label="Rolar para habilidades">
+                <span class="mouse-outline"><span class="mouse-wheel"></span></span>
+            </a>
+        </section>
+
+        <!-- ==================== SKILLS SECTION (3D KEYCAP INTERACTION) ==================== -->
+        <section id="skills" class="section skills-section">
+            <div class="section-heading-center">
+                <h2 class="display-heading">SKILLS</h2>
+                <p class="heading-hint">(dica: toque ou passe o mouse nas teclas 3D — ou use seu teclado físico)</p>
+            </div>
+
+            <div class="container split-grid skills-split">
+                <!-- Dynamic Skill Info Display (Left side, exact TikTok video interaction) -->
+                <div class="skill-readout" id="skill-readout" aria-live="polite">
+                    <div class="skill-meta-row">
+                        <span class="key-shortcut-pill" id="skill-key-badge">Tecla [1]</span>
+                        <span class="skill-category-tag" id="skill-category">Multicloud Security</span>
+                    </div>
+
+                    <div class="skill-title-row">
+                        <div class="skill-icon-badge" id="skill-icon-box" aria-hidden="true"></div>
+                        <h3 class="skill-active-title" id="skill-title">Amazon Web Services (AWS)</h3>
+                    </div>
+
+                    <p class="skill-creative-quote" id="skill-quote">
+                        Arquitetura segura em nuvem: guardrails, identidade restrita e automação de ponta a ponta.
+                    </p>
+
+                    <div class="skill-chips" id="skill-chips">
+                        <span>Postura de Segurança</span>
+                        <span>Misconfigurations</span>
+                        <span>Compliance Contínuo</span>
+                        <span>Redução de Risco Cloud</span>
+                    </div>
+
+                    <!-- Quick mobile/accessible key selector pills -->
+                    <div class="quick-key-bar" id="quick-key-bar" aria-label="Atalhos rápidos de habilidades"></div>
+                </div>
+
+                <!-- Right visual slot reserved for 3D Keyboard in Skills -->
+                <div class="keyboard-stage-spacer skills-spacer" id="skills-spacer" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT & TIMELINE SECTION ==================== -->
+        <section id="about" class="section about-section">
+            <div class="section-heading-center">
+                <h2 class="display-heading">TRAJETÓRIA</h2>
+                <p class="heading-hint">Segurança Multicloud orientada a postura (CSPM), guardrails e engenharia automatizada</p>
+            </div>
+
+            <div class="container about-layout">
+                <div class="glass-panel about-card">
+                    <div class="terminal-bar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-label">cesar@cloudsec:~/whoami</span>
+                    </div>
+                    <div class="about-body">
+                        <p>
+                            Atualmente atuo na frente de <strong>Cloud Security na RD Saúde</strong> em ambiente <strong>Multicloud (AWS, Azure, GCP e OCI)</strong>, trabalhando diretamente com gestão de postura de segurança (<strong>CSPM</strong>), implementação de <strong>guardrails</strong> preventivos e detetivos, visibilidade contínua e <strong>automações de segurança</strong>.
+                        </p>
+                        <p>
+                            Também foco na interseção entre <strong>Segurança em Nuvem e Segurança de IA/Agentes</strong>: possuo as certificações <strong>AWS Certified AI Practitioner (AIF-C01)</strong> e <strong>Certified LLM Security Professional (CLLMSP — Red Team Leaders)</strong>, aplicando defesas práticas para arquiteturas de IA, <strong>segurança de MCP (Model Context Protocol)</strong>, mitigação de <em>prompt injection</em>/<em>tool poisoning</em> e <em>OWASP Top 10 for LLMs</em>.
+                        </p>
+                        <p>
+                            Sou graduado em <strong>Análise e Desenvolvimento de Sistemas</strong> e curso <strong>Segurança da Informação</strong> na FATEC São Caetano do Sul (com base técnica anterior em Mecatrônica pela ETEC Jorge Street), unindo código (<strong>Terraform, Python e CI/CD</strong>) à governança técnica multicloud.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-grid">
+                    <article class="glass-panel timeline-card highlight-border">
+                        <div class="tl-header">
+                            <span class="tl-badge live">Atual • Jul 2025 – Presente</span>
+                            <span class="tl-org">RD Saúde</span>
+                        </div>
+                        <h3>Cloud Security (Multicloud) — Estágio em Segurança da Informação</h3>
+                        <p>Atuação dedicada à Segurança Cloud nos ambientes AWS, Azure, GCP e OCI: gestão de postura (CSPM), guardrails preventivos e detetivos, conformidade contínua e automações de segurança.</p>
+                    </article>
+
+                    <article class="glass-panel timeline-card highlight-border">
+                        <div class="tl-header">
+                            <span class="tl-badge live">Certificações</span>
+                            <span class="tl-org">AWS &amp; Red Team Leaders</span>
+                        </div>
+                        <h3>AWS Certified AI Practitioner &amp; CLLMSP</h3>
+                        <p><strong>AWS Certified AI Practitioner (AIF-C01)</strong> • <strong>Certified LLM Security Professional (CLLMSP)</strong> pela Red Team Leaders — foco em Segurança de MCP, Agentes de IA, Prompt Injection e OWASP LLM Top 10.</p>
+                    </article>
+
+                    <article class="glass-panel timeline-card">
+                        <div class="tl-header">
+                            <span class="tl-badge">2025 – 2027</span>
+                            <span class="tl-org">FATEC São Caetano do Sul</span>
+                        </div>
+                        <h3>Tecnólogo em Segurança da Informação</h3>
+                        <p>Graduação focada em defesa cibernética, segurança em nuvem, criptografia, segurança de redes e arquitetura segura.</p>
+                    </article>
+
+                    <article class="glass-panel timeline-card">
+                        <div class="tl-header">
+                            <span class="tl-badge">2022 – 2024 • Concluído</span>
+                            <span class="tl-org">FATEC São Caetano do Sul</span>
+                        </div>
+                        <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+                        <p>Base sólida em engenharia de software, Python, automação e ciclo de desenvolvimento seguro • Formação complementar em Data Science com Python, Networking Essentials e Mecatrônica (ETEC Jorge Street).</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS SECTION ==================== -->
+        <section id="projects" class="section projects-section">
+            <div class="section-heading-center">
+                <h2 class="display-heading">PROJECTS</h2>
+                <p class="heading-hint">Laboratórios práticos de Cloud Security, DevSecOps e Isolamento de Agentes de IA</p>
+            </div>
+
+            <div class="container projects-grid">
+                <!-- Project 1: AWS Secure Baseline -->
+                <article class="project-card" data-project="aws">
+                    <div class="project-visual aws-visual">
+                        <svg viewBox="0 0 400 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <rect width="400" height="185" fill="#090D16"/>
+                            <circle cx="330" cy="30" r="90" fill="url(#awsGlow)" opacity="0.35"/>
+                            <!-- Architecture Diagram Nodes -->
+                            <rect x="22" y="28" width="104" height="52" rx="8" fill="#111827" stroke="#FF9900" stroke-width="1.5"/>
+                            <text x="74" y="50" fill="#FF9900" font-family="JetBrains Mono" font-size="10" font-weight="700" text-anchor="middle">Terraform IaC</text>
+                            <text x="74" y="66" fill="#94A3B8" font-family="Inter" font-size="9" text-anchor="middle">CIS v1.2 + FSBP</text>
+
+                            <path d="M126 54 H162" stroke="#FF9900" stroke-width="1.5" stroke-dasharray="3 3"/>
+                            <path d="M126 54 C145 54, 145 128, 162 128" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+                            <rect x="162" y="20" width="108" height="66" rx="8" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+                            <text x="216" y="42" fill="#10B981" font-family="JetBrains Mono" font-size="10" font-weight="700" text-anchor="middle">GuardDuty</text>
+                            <text x="216" y="57" fill="#E2E8F0" font-family="Inter" font-size="9" text-anchor="middle">Security Hub</text>
+                            <text x="216" y="72" fill="#94A3B8" font-family="Inter" font-size="8.5" text-anchor="middle">EventBridge + SNS</text>
+
+                            <rect x="162" y="98" width="108" height="64" rx="8" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+                            <text x="216" y="119" fill="#38BDF8" font-family="JetBrains Mono" font-size="10" font-weight="700" text-anchor="middle">CloudTrail + S3</text>
+                            <text x="216" y="135" fill="#E2E8F0" font-family="Inter" font-size="9" text-anchor="middle">AWS Config (6 Rules)</text>
+                            <text x="216" y="150" fill="#94A3B8" font-family="Inter" font-size="8.5" text-anchor="middle">IAM Lockdown + MFA</text>
+
+                            <path d="M270 53 H296" stroke="#10B981" stroke-width="1.5"/>
+                            <path d="M270 130 H296" stroke="#38BDF8" stroke-width="1.5"/>
+
+                            <rect x="296" y="56" width="84" height="72" rx="10" fill="#131C2E" stroke="#A855F7" stroke-width="1.5"/>
+                            <text x="338" y="84" fill="#C084FC" font-family="JetBrains Mono" font-size="10" font-weight="700" text-anchor="middle">AWS Account</text>
+                            <text x="338" y="101" fill="#22C55E" font-family="JetBrains Mono" font-size="9" text-anchor="middle">HARDENED</text>
+                            <text x="338" y="116" fill="#94A3B8" font-family="Inter" font-size="8" text-anchor="middle">Zero Public S3</text>
+                            <defs>
+                                <radialGradient id="awsGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(330 30) scale(90)">
+                                    <stop stop-color="#FF9900"/>
+                                    <stop offset="1" stop-color="#FF9900" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                        <span class="project-badge">Cloud Security &amp; IaC</span>
+                    </div>
+
+                    <div class="project-body">
+                        <h3>AWS Secure Baseline</h3>
+                        <p>
+                            Arquitetura modular em <strong>Terraform</strong> para hardening automatizado de contas AWS, implementando controles do <strong>CIS AWS Foundations Benchmark v1.2</strong> e <strong>AWS FSBP</strong>.
+                        </p>
+                        <div class="project-tags">
+                            <span>Terraform</span>
+                            <span>GuardDuty</span>
+                            <span>Security Hub</span>
+                            <span>AWS Config</span>
+                            <span>CloudTrail</span>
+                        </div>
+                        <div class="project-footer">
+                            <button type="button" class="btn-text project-modal-btn" data-project="aws">Ver Arquitetura →</button>
+                            <a href="https://github.com/cesarscifoni/aws-secure-baseline" target="_blank" rel="noopener noreferrer" class="repo-link">GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Pipeline Security Gates -->
+                <article class="project-card" data-project="pipeline">
+                    <div class="project-visual pipeline-visual">
+                        <svg viewBox="0 0 400 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <rect width="400" height="185" fill="#090D16"/>
+                            <circle cx="200" cy="20" r="100" fill="url(#pipeGlow)" opacity="0.3"/>
+                            <!-- Shift-Left Pipeline Nodes -->
+                            <rect x="18" y="68" width="66" height="48" rx="8" fill="#111827" stroke="#64748B" stroke-width="1.4"/>
+                            <text x="51" y="90" fill="#F8FAFC" font-family="JetBrains Mono" font-size="9.5" font-weight="700" text-anchor="middle">git push</text>
+                            <text x="51" y="105" fill="#94A3B8" font-family="Inter" font-size="8.5" text-anchor="middle">CI Trigger</text>
+
+                            <path d="M84 92 H112" stroke="#38BDF8" stroke-width="1.5"/>
+
+                            <rect x="112" y="18" width="98" height="42" rx="7" fill="#111827" stroke="#EC4899" stroke-width="1.5"/>
+                            <text x="161" y="37" fill="#F472B6" font-family="JetBrains Mono" font-size="9.5" font-weight="700" text-anchor="middle">Gitleaks</text>
+                            <text x="161" y="51" fill="#94A3B8" font-family="Inter" font-size="8.5" text-anchor="middle">Secret Scanning</text>
+
+                            <rect x="112" y="71" width="98" height="42" rx="7" fill="#111827" stroke="#22C55E" stroke-width="1.5"/>
+                            <text x="161" y="90" fill="#4ADE80" font-family="JetBrains Mono" font-size="9.5" font-weight="700" text-anchor="middle">Checkov</text>
+                            <text x="161" y="104" fill="#94A3B8" font-family="Inter" font-size="8.5" text-anchor="middle">IaC CIS Policies</text>
+
+                            <rect x="112" y="124" width="98" height="42" rx="7" fill="#111827" stroke="#06B6D4" stroke-width="1.5"/>
+                            <text x="161" y="143" fill="#22D3EE" font-family="JetBrains Mono" font-size="9.5" font-weight="700" text-anchor="middle">Trivy</text>
+                            <text x="161" y="157" fill="#94A3B8" font-family="Inter" font-size="8.5" text-anchor="middle">Container CVEs</text>
+
+                            <path d="M210 39 L246 92" stroke="#EC4899" stroke-width="1.3"/>
+                            <path d="M210 92 H246" stroke="#22C55E" stroke-width="1.3"/>
+                            <path d="M210 145 L246 92" stroke="#06B6D4" stroke-width="1.3"/>
+
+                            <rect x="246" y="60" width="136" height="64" rx="10" fill="#0F172A" stroke="#3B82F6" stroke-width="1.6"/>
+                            <text x="314" y="83" fill="#60A5FA" font-family="JetBrains Mono" font-size="10" font-weight="700" text-anchor="middle">SECURITY GATE</text>
+                            <text x="314" y="100" fill="#22C55E" font-family="JetBrains Mono" font-size="9" text-anchor="middle">✓ PASS → Deploy</text>
+                            <text x="314" y="114" fill="#F43F5E" font-family="JetBrains Mono" font-size="8.5" text-anchor="middle">✕ FAIL → Block PR</text>
+                            <defs>
+                                <radialGradient id="pipeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 20) scale(100)">
+                                    <stop stop-color="#3B82F6"/>
+                                    <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                        <span class="project-badge">DevSecOps &amp; Shift-Left</span>
+                    </div>
+
+                    <div class="project-body">
+                        <h3>Pipeline CI/CD com Security Gates</h3>
+                        <p>
+                            Esteira DevSecOps aplicando <strong>Shift-Left Security</strong>: scanners paralelos no GitHub Actions inspecionam segredos, IaC e containers, bloqueando deploys vulneráveis.
+                        </p>
+                        <div class="project-tags">
+                            <span>GitHub Actions</span>
+                            <span>Gitleaks</span>
+                            <span>Checkov</span>
+                            <span>Trivy</span>
+                            <span>Docker</span>
+                        </div>
+                        <div class="project-footer">
+                            <button type="button" class="btn-text project-modal-btn" data-project="pipeline">Ver Arquitetura →</button>
+                            <a href="https://github.com/cesarscifoni/pipeline-security-gates" target="_blank" rel="noopener noreferrer" class="repo-link">GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: AI Linux VM Terminal -->
+                <article class="project-card" data-project="mcp">
+                    <div class="project-visual mcp-visual">
+                        <svg viewBox="0 0 400 185" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <rect width="400" height="185" fill="#090D16"/>
+                            <circle cx="80" cy="30" r="95" fill="url(#mcpGlow)" opacity="0.32"/>
+                            <rect x="20" y="58" width="90" height="68" rx="9" fill="#111827" stroke="#A855F7" stroke-width="1.5"/>
+                            <text x="65" y="84" fill="#C084FC" font-family="JetBrains Mono" font-size="10" font-weight="700" text-anchor="middle">AI Agent</text>
+                            <text x="65" y="100" fill="#94A3B8" font-family="Inter" font-size="8.5" text-anchor="middle">LLM Client</text>
+                            <text x="65" y="114" fill="#64748B" font-family="JetBrains Mono" font-size="8" text-anchor="middle">JSON-RPC 2.0</text>
+
+                            <path d="M110 92 H144" stroke="#A855F7" stroke-width="1.6"/>
+
+                            <rect x="144" y="46" width="110" height="92" rx="9" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+                            <text x="199" y="69" fill="#38BDF8" font-family="JetBrains Mono" font-size="9.5" font-weight="700" text-anchor="middle">MCP Server (PY)</text>
+                            <text x="199" y="86" fill="#E2E8F0" font-family="Inter" font-size="8.5" text-anchor="middle">Payload Guard</text>
+                            <text x="199" y="101" fill="#E2E8F0" font-family="Inter" font-size="8.5" text-anchor="middle">Exec Timeouts</text>
+                            <text x="199" y="116" fill="#22C55E" font-family="JetBrains Mono" font-size="8" text-anchor="middle">OpenSSH NAT</text>
+
+                            <path d="M254 92 H284" stroke="#22C55E" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+                            <rect x="284" y="36" width="98" height="112" rx="10" fill="#0D1520" stroke="#22C55E" stroke-width="1.6" stroke-dasharray="5 3"/>
+                            <text x="333" y="58" fill="#4ADE80" font-family="JetBrains Mono" font-size="9" font-weight="700" text-anchor="middle">SANDBOX VM</text>
+                            <text x="333" y="76" fill="#F8FAFC" font-family="JetBrains Mono" font-size="9" text-anchor="middle">Linux Guest</text>
+                            <text x="333" y="93" fill="#94A3B8" font-family="Inter" font-size="8" text-anchor="middle">VirtualBox</text>
+                            <text x="333" y="110" fill="#94A3B8" font-family="Inter" font-size="8" text-anchor="middle">Headless Boot</text>
+                            <text x="333" y="130" fill="#F59E0B" font-family="JetBrains Mono" font-size="8" text-anchor="middle">Host Isolated</text>
+                            <defs>
+                                <radialGradient id="mcpGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80 30) scale(95)">
+                                    <stop stop-color="#8B5CF6"/>
+                                    <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                        <span class="project-badge">AI Security &amp; Sandboxing</span>
+                    </div>
+
+                    <div class="project-body">
+                        <h3>AI Linux VM Terminal (MCP Server)</h3>
+                        <p>
+                            Servidor <strong>Model Context Protocol</strong> em Python que isola comandos executados por agentes de IA dentro de uma VM Linux hermética via VirtualBox e OpenSSH.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>MCP Protocol</span>
+                            <span>OpenSSH</span>
+                            <span>VirtualBox</span>
+                            <span>Linux Sandbox</span>
+                        </div>
+                        <div class="project-footer">
+                            <button type="button" class="btn-text project-modal-btn" data-project="mcp">Ver Arquitetura →</button>
+                            <a href="https://github.com/cesarscifoni/ai-linux-vm-terminal" target="_blank" rel="noopener noreferrer" class="repo-link">GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== SOCIAL NETWORKS CTA SECTION (LINKEDIN & GITHUB + 3D KEYBOARD) ==================== -->
+        <section id="redes" class="section socials-section">
+            <div class="section-heading-center">
+                <h2 class="display-heading">CONECTE-SE</h2>
+                <p class="heading-hint">Acompanhe meus projetos ou conecte-se comigo diretamente nas redes</p>
+            </div>
+
+            <div class="container split-grid contact-split">
+                <div class="socials-cta-stack">
+                    <a href="https://www.linkedin.com/in/césar-grazina-scifoni-a84996252" target="_blank" rel="noopener noreferrer" class="social-cta-btn linkedin-cta">
+                        <div class="social-cta-icon" aria-hidden="true">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                        </div>
+                        <div class="social-cta-info">
+                            <span class="social-cta-kicker">Rede Profissional</span>
+                            <strong class="social-cta-title">LinkedIn</strong>
+                            <span class="social-cta-desc">César Grazina Scifoni • Cloud &amp; AI Security</span>
+                        </div>
+                        <span class="social-cta-arrow" aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" class="social-cta-btn github-cta">
+                        <div class="social-cta-icon" aria-hidden="true">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                        </div>
+                        <div class="social-cta-info">
+                            <span class="social-cta-kicker">Repositórios &amp; Código</span>
+                            <strong class="social-cta-title">GitHub</strong>
+                            <span class="social-cta-desc">@cesarscifoni • Terraform, CI/CD Gates &amp; MCP</span>
+                        </div>
+                        <span class="social-cta-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+
+                <!-- Right visual slot reserved for 3D Keyboard -->
+                <div class="keyboard-stage-spacer contact-spacer" id="contact-spacer" aria-hidden="true"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 César Grazina Scifoni • Construído com foco em segurança e WebGL 3D.</p>
+            <div class="footer-links">
+                <a href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+                <a href="https://www.linkedin.com/in/césar-grazina-scifoni-a84996252" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Architecture Detail Modal -->
+    <div class="modal-backdrop" id="project-modal" hidden>
+        <div class="modal-card glass-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Fechar janela">✕</button>
+            <span class="project-badge modal-badge" id="modal-badge">Cloud Security</span>
+            <h3 id="modal-title">AWS Secure Baseline</h3>
+            <p id="modal-desc" class="modal-desc"></p>
+            <ul id="modal-bullets" class="modal-bullets"></ul>
+            <div id="modal-tags" class="project-tags modal-tags"></div>
+            <div class="modal-actions">
+                <a id="modal-repo-btn" href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" class="btn btn-glow">Abrir Repositório no GitHub ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Three.js WebGL Engine (Pinned with SHA-512 Subresource Integrity) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha512-dLxUelApnYxpLt6K2iomGngnHO83iUvZytA3YjDUCjT0HDOHKXnVYdf3hU4JjM8uEhxf9nD1/ey98U3t2vZ0qQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+</html>
