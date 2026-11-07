@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests;">
-    <title>César Grazina Scifoni | Multicloud Security — AWS, Azure, GCP &amp; OCI</title>
-    <meta name="description" content="Portfólio interativo 3D de César Grazina Scifoni — Multicloud Security (AWS, Azure, GCP e OCI), CSPM, Security Guardrails e Automações.">
+    <title>César Grazina Scifoni | Multicloud &amp; AI Security — AWS, Azure, GCP &amp; OCI</title>
+    <meta name="description" content="Portfólio interativo 3D de César Grazina Scifoni — Multicloud &amp; AI Security (AWS, Azure, GCP e OCI), CSPM, Security Guardrails, Automações e Segurança de LLM/MCP.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%230F172A' stroke='%2338BDF8' stroke-width='5' d='M32 6l22 9v16c0 14.5-9.4 24.6-22 29-12.6-4.4-22-14.5-22-29V15l22-9z'/%3E%3Cpath fill='none' stroke='%2338BDF8' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' d='M23 32l6 6 13-14'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,37 +36,42 @@
     <!-- Top Floating Glass Navbar -->
     <header class="navbar" id="navbar">
         <div class="nav-inner">
-            <a href="#hero" class="brand" aria-label="Início">
+            <a href="#hero" class="brand" aria-label="Início" data-i18n-aria="nav.homeAria">
                 <span class="brand-bracket">[</span>CGS<span class="brand-dot">.sec</span><span class="brand-bracket">]</span>
             </a>
 
-            <nav class="nav-links" aria-label="Navegação principal">
-                <a href="#skills">Skills</a>
-                <a href="#about">Trajetória</a>
-                <a href="#projects">Projetos</a>
-                <a href="#redes">Redes</a>
+            <nav class="nav-links" aria-label="Navegação principal" data-i18n-aria="nav.mainAria">
+                <a href="#skills" data-i18n="nav.skills">Skills</a>
+                <a href="#about" data-i18n="nav.about">Trajetória</a>
+                <a href="#projects" data-i18n="nav.projects">Projetos</a>
+                <a href="#redes" data-i18n="nav.socials">Redes</a>
             </nav>
 
             <div class="nav-actions">
+                <button type="button" id="lang-toggle" class="icon-pill lang-pill" title="Mudar idioma para Inglês (Switch to English)" aria-label="Mudar idioma para Inglês (Switch to English)">
+                    <span class="lang-code active" id="lang-pt">PT</span>
+                    <span class="lang-sep" aria-hidden="true">/</span>
+                    <span class="lang-code" id="lang-en">EN</span>
+                </button>
                 <button type="button" id="sound-toggle" class="icon-pill" title="Alternar som mecânico das teclas" aria-label="Alternar som mecânico das teclas">
                     <span id="sound-icon">🔊</span>
                     <span class="pill-label" id="sound-label">Clique 3D</span>
                 </button>
-                <a href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" class="icon-pill github-pill" aria-label="Perfil no GitHub">
+                <a href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" class="icon-pill github-pill" aria-label="Perfil no GitHub" data-i18n-aria="nav.githubAria">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
                     <span class="pill-label">GitHub</span>
                 </a>
-                <button type="button" id="mobile-menu-btn" class="icon-pill mobile-menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <button type="button" id="mobile-menu-btn" class="icon-pill mobile-menu-btn" aria-label="Alternar menu de navegação" data-i18n-aria="nav.mobileBtnAria" aria-expanded="false" aria-controls="mobile-nav-drawer">
                     <span id="mobile-menu-icon" aria-hidden="true">☰</span>
                 </button>
             </div>
         </div>
 
-        <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Menu mobile" hidden>
-            <a href="#skills">Skills 3D</a>
-            <a href="#about">Trajetória &amp; Certificações</a>
-            <a href="#projects">Projetos</a>
-            <a href="#redes">Redes</a>
+        <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Menu mobile" data-i18n-aria="nav.mobileDrawerAria" hidden>
+            <a href="#skills" data-i18n="navMob.skills">Skills 3D</a>
+            <a href="#about" data-i18n="navMob.about">Trajetória &amp; Certificações</a>
+            <a href="#projects" data-i18n="navMob.projects">Projetos</a>
+            <a href="#redes" data-i18n="navMob.socials">Redes</a>
         </nav>
     </header>
 
@@ -77,10 +82,10 @@
                 <div class="hero-copy">
                     <div class="status-badge">
                         <span class="pulse-dot"></span>
-                        <span>Multicloud Security @ RD Saúde • AWS, Azure, GCP &amp; OCI</span>
+                        <span data-i18n="hero.status">Multicloud Security @ RD Saúde • AWS, Azure, GCP &amp; OCI</span>
                     </div>
 
-                    <p class="hero-kicker">Olá, eu sou</p>
+                    <p class="hero-kicker" data-i18n="hero.kicker">Olá, eu sou</p>
                     <h1 class="hero-name">
                         César<br>
                         <span class="gradient-text">Scifoni</span>
@@ -88,16 +93,16 @@
 
                     <div class="hero-role">
                         <span class="mono-tag">&gt;_</span>
-                        <span>Cloud &amp; AI Security • CSPM Multicloud, Guardrails &amp; Automação</span>
+                        <span data-i18n="hero.role">Cloud &amp; AI Security • CSPM Multicloud, Guardrails &amp; Automação</span>
                     </div>
 
-                    <p class="hero-summary">
+                    <p class="hero-summary" data-i18n-rich="hero.summary">
                         Atuando em <strong>Segurança Cloud</strong> em ecossistemas <strong>Multicloud (AWS, Azure, GCP e OCI)</strong>, com foco em postura de segurança (<strong>CSPM</strong>), implementação de <strong>guardrails</strong> preventivos/detetivos e <strong>automações</strong> com IaC e Python — certificado <strong>AWS Certified AI Practitioner</strong> e <strong>CLLMSP (LLM &amp; MCP Security)</strong>.
                     </p>
 
                     <div class="hero-actions">
-                        <a href="#projects" class="btn btn-glow">Explorar Projetos</a>
-                        <a href="#skills" class="btn btn-glass">Testar Teclado 3D ⌨️</a>
+                        <a href="#projects" class="btn btn-glow" data-i18n="hero.ctaProjects">Explorar Projetos</a>
+                        <a href="#skills" class="btn btn-glass" data-i18n="hero.ctaKeyboard">Testar Teclado 3D ⌨️</a>
                     </div>
 
                     <div class="hero-socials">
@@ -114,7 +119,7 @@
                 <div class="keyboard-stage-spacer hero-spacer" id="hero-spacer" aria-hidden="true"></div>
             </div>
 
-            <a href="#skills" class="scroll-indicator" aria-label="Rolar para habilidades">
+            <a href="#skills" class="scroll-indicator" aria-label="Rolar para habilidades" data-i18n-aria="hero.scrollAria">
                 <span class="mouse-outline"><span class="mouse-wheel"></span></span>
             </a>
         </section>
@@ -122,16 +127,16 @@
         <!-- ==================== SKILLS SECTION (3D KEYCAP INTERACTION) ==================== -->
         <section id="skills" class="section skills-section">
             <div class="section-heading-center">
-                <h2 class="display-heading">SKILLS</h2>
-                <p class="heading-hint">(dica: toque ou passe o mouse nas teclas 3D — ou use seu teclado físico)</p>
+                <h2 class="display-heading" data-i18n="skills.heading">SKILLS</h2>
+                <p class="heading-hint" data-i18n="skills.hint">(dica: toque ou passe o mouse nas teclas 3D — ou use seu teclado físico)</p>
             </div>
 
             <div class="container split-grid skills-split">
-                <!-- Dynamic Skill Info Display (Left side, exact TikTok video interaction) -->
+                <!-- Dynamic 3D Keycap Skill Readout Panel -->
                 <div class="skill-readout" id="skill-readout" aria-live="polite">
                     <div class="skill-meta-row">
                         <span class="key-shortcut-pill" id="skill-key-badge">Tecla [1]</span>
-                        <span class="skill-category-tag" id="skill-category">Multicloud Security</span>
+                        <span class="skill-category-tag" id="skill-category">Segurança Multicloud • Amazon Web Services</span>
                     </div>
 
                     <div class="skill-title-row">
@@ -144,14 +149,14 @@
                     </p>
 
                     <div class="skill-chips" id="skill-chips">
-                        <span>Postura de Segurança</span>
-                        <span>Misconfigurations</span>
-                        <span>Compliance Contínuo</span>
-                        <span>Redução de Risco Cloud</span>
+                        <span>AWS IAM &amp; SCPs</span>
+                        <span>GuardDuty &amp; Config</span>
+                        <span>CloudTrail &amp; KMS</span>
+                        <span>CIS AWS Foundations</span>
                     </div>
 
                     <!-- Quick mobile/accessible key selector pills -->
-                    <div class="quick-key-bar" id="quick-key-bar" aria-label="Atalhos rápidos de habilidades"></div>
+                    <div class="quick-key-bar" id="quick-key-bar" aria-label="Atalhos rápidos de habilidades" data-i18n-aria="skills.quickAria"></div>
                 </div>
 
                 <!-- Right visual slot reserved for 3D Keyboard in Skills -->
@@ -162,8 +167,8 @@
         <!-- ==================== ABOUT & TIMELINE SECTION ==================== -->
         <section id="about" class="section about-section">
             <div class="section-heading-center">
-                <h2 class="display-heading">TRAJETÓRIA</h2>
-                <p class="heading-hint">Segurança Multicloud orientada a postura (CSPM), guardrails e engenharia automatizada</p>
+                <h2 class="display-heading" data-i18n="about.heading">TRAJETÓRIA</h2>
+                <p class="heading-hint" data-i18n="about.hint">Segurança Multicloud orientada a postura (CSPM), guardrails e engenharia automatizada</p>
             </div>
 
             <div class="container about-layout">
@@ -175,13 +180,13 @@
                         <span class="terminal-label">cesar@cloudsec:~/whoami</span>
                     </div>
                     <div class="about-body">
-                        <p>
+                        <p data-i18n-rich="about.p1">
                             Atualmente atuo na frente de <strong>Cloud Security na RD Saúde</strong> em ambiente <strong>Multicloud (AWS, Azure, GCP e OCI)</strong>, trabalhando diretamente com gestão de postura de segurança (<strong>CSPM</strong>), implementação de <strong>guardrails</strong> preventivos e detetivos, visibilidade contínua e <strong>automações de segurança</strong>.
                         </p>
-                        <p>
+                        <p data-i18n-rich="about.p2">
                             Também foco na interseção entre <strong>Segurança em Nuvem e Segurança de IA/Agentes</strong>: possuo as certificações <strong>AWS Certified AI Practitioner (AIF-C01)</strong> e <strong>Certified LLM Security Professional (CLLMSP — Red Team Leaders)</strong>, aplicando defesas práticas para arquiteturas de IA, <strong>segurança de MCP (Model Context Protocol)</strong>, mitigação de <em>prompt injection</em>/<em>tool poisoning</em> e <em>OWASP Top 10 for LLMs</em>.
                         </p>
-                        <p>
+                        <p data-i18n-rich="about.p3">
                             Sou graduado em <strong>Análise e Desenvolvimento de Sistemas</strong> e curso <strong>Segurança da Informação</strong> na FATEC São Caetano do Sul (com base técnica anterior em Mecatrônica pela ETEC Jorge Street), unindo código (<strong>Terraform, Python e CI/CD</strong>) à governança técnica multicloud.
                         </p>
                     </div>
@@ -190,38 +195,38 @@
                 <div class="timeline-grid">
                     <article class="glass-panel timeline-card highlight-border">
                         <div class="tl-header">
-                            <span class="tl-badge live">Atual • Jul 2025 – Presente</span>
+                            <span class="tl-badge live" data-i18n="about.tl1Badge">Atual • Jul 2025 – Presente</span>
                             <span class="tl-org">RD Saúde</span>
                         </div>
-                        <h3>Cloud Security (Multicloud) — Estágio em Segurança da Informação</h3>
-                        <p>Atuação dedicada à Segurança Cloud nos ambientes AWS, Azure, GCP e OCI: gestão de postura (CSPM), guardrails preventivos e detetivos, conformidade contínua e automações de segurança.</p>
+                        <h3 data-i18n="about.tl1Title">Cloud Security (Multicloud) — Estágio em Segurança da Informação</h3>
+                        <p data-i18n="about.tl1Desc">Atuação dedicada à Segurança Cloud nos ambientes AWS, Azure, GCP e OCI: gestão de postura (CSPM), guardrails preventivos e detetivos, conformidade contínua e automações de segurança.</p>
                     </article>
 
                     <article class="glass-panel timeline-card highlight-border">
                         <div class="tl-header">
-                            <span class="tl-badge live">Certificações</span>
+                            <span class="tl-badge live" data-i18n="about.tl2Badge">Certificações</span>
                             <span class="tl-org">AWS &amp; Red Team Leaders</span>
                         </div>
-                        <h3>AWS Certified AI Practitioner &amp; CLLMSP</h3>
-                        <p><strong>AWS Certified AI Practitioner (AIF-C01)</strong> • <strong>Certified LLM Security Professional (CLLMSP)</strong> pela Red Team Leaders — foco em Segurança de MCP, Agentes de IA, Prompt Injection e OWASP LLM Top 10.</p>
+                        <h3 data-i18n="about.tl2Title">AWS Certified AI Practitioner &amp; CLLMSP</h3>
+                        <p data-i18n-rich="about.tl2Desc"><strong>AWS Certified AI Practitioner (AIF-C01)</strong> • <strong>Certified LLM Security Professional (CLLMSP)</strong> pela Red Team Leaders — foco em Segurança de MCP, Agentes de IA, Prompt Injection e OWASP LLM Top 10.</p>
                     </article>
 
                     <article class="glass-panel timeline-card">
                         <div class="tl-header">
-                            <span class="tl-badge">2025 – 2027</span>
+                            <span class="tl-badge" data-i18n="about.tl3Badge">2025 – 2026 • Em andamento</span>
                             <span class="tl-org">FATEC São Caetano do Sul</span>
                         </div>
-                        <h3>Tecnólogo em Segurança da Informação</h3>
-                        <p>Graduação focada em defesa cibernética, segurança em nuvem, criptografia, segurança de redes e arquitetura segura.</p>
+                        <h3 data-i18n="about.tl3Title">Tecnólogo em Segurança da Informação</h3>
+                        <p data-i18n="about.tl3Desc">Graduação focada em defesa cibernética, segurança em nuvem, criptografia, segurança de redes e arquitetura segura.</p>
                     </article>
 
                     <article class="glass-panel timeline-card">
                         <div class="tl-header">
-                            <span class="tl-badge">2022 – 2024 • Concluído</span>
+                            <span class="tl-badge" data-i18n="about.tl4Badge">2022 – 2024 • Concluído</span>
                             <span class="tl-org">FATEC São Caetano do Sul</span>
                         </div>
-                        <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
-                        <p>Base sólida em engenharia de software, Python, automação e ciclo de desenvolvimento seguro • Formação complementar em Data Science com Python, Networking Essentials e Mecatrônica (ETEC Jorge Street).</p>
+                        <h3 data-i18n="about.tl4Title">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+                        <p data-i18n="about.tl4Desc">Base sólida em engenharia de software, Python, automação e ciclo de desenvolvimento seguro • Formação complementar em Data Science com Python, Networking Essentials e Mecatrônica (ETEC Jorge Street).</p>
                     </article>
                 </div>
             </div>
@@ -230,8 +235,8 @@
         <!-- ==================== PROJECTS SECTION ==================== -->
         <section id="projects" class="section projects-section">
             <div class="section-heading-center">
-                <h2 class="display-heading">PROJECTS</h2>
-                <p class="heading-hint">Laboratórios práticos de Cloud Security, DevSecOps e Isolamento de Agentes de IA</p>
+                <h2 class="display-heading" data-i18n="projects.heading">PROJETOS</h2>
+                <p class="heading-hint" data-i18n="projects.hint">Laboratórios práticos de Cloud Security, DevSecOps e Isolamento de Agentes de IA</p>
             </div>
 
             <div class="container projects-grid">
@@ -273,12 +278,12 @@
                                 </radialGradient>
                             </defs>
                         </svg>
-                        <span class="project-badge">Cloud Security &amp; IaC</span>
+                        <span class="project-badge" data-i18n="projects.p1Badge">Segurança Cloud &amp; IaC</span>
                     </div>
 
                     <div class="project-body">
-                        <h3>AWS Secure Baseline</h3>
-                        <p>
+                        <h3 data-i18n="projects.p1Title">AWS Secure Baseline</h3>
+                        <p data-i18n-rich="projects.p1Desc">
                             Arquitetura modular em <strong>Terraform</strong> para hardening automatizado de contas AWS, implementando controles do <strong>CIS AWS Foundations Benchmark v1.2</strong> e <strong>AWS FSBP</strong>.
                         </p>
                         <div class="project-tags">
@@ -289,7 +294,7 @@
                             <span>CloudTrail</span>
                         </div>
                         <div class="project-footer">
-                            <button type="button" class="btn-text project-modal-btn" data-project="aws">Ver Arquitetura →</button>
+                            <button type="button" class="btn-text project-modal-btn" data-project="aws" data-i18n="projects.archBtn">Ver Arquitetura →</button>
                             <a href="https://github.com/cesarscifoni/aws-secure-baseline" target="_blank" rel="noopener noreferrer" class="repo-link">GitHub ↗</a>
                         </div>
                     </div>
@@ -335,12 +340,12 @@
                                 </radialGradient>
                             </defs>
                         </svg>
-                        <span class="project-badge">DevSecOps &amp; Shift-Left</span>
+                        <span class="project-badge" data-i18n="projects.p2Badge">DevSecOps &amp; Shift-Left</span>
                     </div>
 
                     <div class="project-body">
-                        <h3>Pipeline CI/CD com Security Gates</h3>
-                        <p>
+                        <h3 data-i18n="projects.p2Title">Pipeline CI/CD com Security Gates</h3>
+                        <p data-i18n-rich="projects.p2Desc">
                             Esteira DevSecOps aplicando <strong>Shift-Left Security</strong>: scanners paralelos no GitHub Actions inspecionam segredos, IaC e containers, bloqueando deploys vulneráveis.
                         </p>
                         <div class="project-tags">
@@ -351,7 +356,7 @@
                             <span>Docker</span>
                         </div>
                         <div class="project-footer">
-                            <button type="button" class="btn-text project-modal-btn" data-project="pipeline">Ver Arquitetura →</button>
+                            <button type="button" class="btn-text project-modal-btn" data-project="pipeline" data-i18n="projects.archBtn">Ver Arquitetura →</button>
                             <a href="https://github.com/cesarscifoni/pipeline-security-gates" target="_blank" rel="noopener noreferrer" class="repo-link">GitHub ↗</a>
                         </div>
                     </div>
@@ -391,13 +396,13 @@
                                 </radialGradient>
                             </defs>
                         </svg>
-                        <span class="project-badge">AI Security &amp; Sandboxing</span>
+                        <span class="project-badge" data-i18n="projects.p3Badge">Segurança de IA &amp; Sandbox</span>
                     </div>
 
                     <div class="project-body">
-                        <h3>AI Linux VM Terminal (MCP Server)</h3>
-                        <p>
-                            Servidor <strong>Model Context Protocol</strong> em Python que isola comandos executados por agentes de IA dentro de uma VM Linux hermética via VirtualBox e OpenSSH.
+                        <h3 data-i18n="projects.p3Title">AI Linux VM Terminal (MCP Server)</h3>
+                        <p data-i18n-rich="projects.p3Desc">
+                            Servidor <strong>Model Context Protocol</strong> em Python que isola comandos executados por agentes de IA em uma sandbox VM Linux via VirtualBox e OpenSSH.
                         </p>
                         <div class="project-tags">
                             <span>Python</span>
@@ -407,7 +412,7 @@
                             <span>Linux Sandbox</span>
                         </div>
                         <div class="project-footer">
-                            <button type="button" class="btn-text project-modal-btn" data-project="mcp">Ver Arquitetura →</button>
+                            <button type="button" class="btn-text project-modal-btn" data-project="mcp" data-i18n="projects.archBtn">Ver Arquitetura →</button>
                             <a href="https://github.com/cesarscifoni/ai-linux-vm-terminal" target="_blank" rel="noopener noreferrer" class="repo-link">GitHub ↗</a>
                         </div>
                     </div>
@@ -418,8 +423,8 @@
         <!-- ==================== SOCIAL NETWORKS CTA SECTION (LINKEDIN & GITHUB + 3D KEYBOARD) ==================== -->
         <section id="redes" class="section socials-section">
             <div class="section-heading-center">
-                <h2 class="display-heading">CONECTE-SE</h2>
-                <p class="heading-hint">Acompanhe meus projetos ou conecte-se comigo diretamente nas redes</p>
+                <h2 class="display-heading" data-i18n="socials.heading">CONECTE-SE</h2>
+                <p class="heading-hint" data-i18n="socials.hint">Acompanhe meus projetos ou conecte-se comigo diretamente nas redes</p>
             </div>
 
             <div class="container split-grid contact-split">
@@ -429,7 +434,7 @@
                             <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
                         </div>
                         <div class="social-cta-info">
-                            <span class="social-cta-kicker">Rede Profissional</span>
+                            <span class="social-cta-kicker" data-i18n="socials.linkedinKicker">Rede Profissional</span>
                             <strong class="social-cta-title">LinkedIn</strong>
                             <span class="social-cta-desc">César Grazina Scifoni • Cloud &amp; AI Security</span>
                         </div>
@@ -441,7 +446,7 @@
                             <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
                         </div>
                         <div class="social-cta-info">
-                            <span class="social-cta-kicker">Repositórios &amp; Código</span>
+                            <span class="social-cta-kicker" data-i18n="socials.githubKicker">Repositórios &amp; Código</span>
                             <strong class="social-cta-title">GitHub</strong>
                             <span class="social-cta-desc">@cesarscifoni • Terraform, CI/CD Gates &amp; MCP</span>
                         </div>
@@ -458,7 +463,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-inner">
-            <p>&copy; 2026 César Grazina Scifoni • Construído com foco em segurança e WebGL 3D.</p>
+            <p data-i18n="footer.copy">&copy; 2026 César Grazina Scifoni • Construído com foco em segurança e WebGL 3D.</p>
             <div class="footer-links">
                 <a href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
                 <a href="https://www.linkedin.com/in/césar-grazina-scifoni-a84996252" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
@@ -469,14 +474,14 @@
     <!-- Project Architecture Detail Modal -->
     <div class="modal-backdrop" id="project-modal" hidden>
         <div class="modal-card glass-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-            <button type="button" class="modal-close" id="modal-close" aria-label="Fechar janela">✕</button>
+            <button type="button" class="modal-close" id="modal-close" aria-label="Fechar janela" data-i18n-aria="modal.closeAria">✕</button>
             <span class="project-badge modal-badge" id="modal-badge">Cloud Security</span>
             <h3 id="modal-title">AWS Secure Baseline</h3>
             <p id="modal-desc" class="modal-desc"></p>
             <ul id="modal-bullets" class="modal-bullets"></ul>
             <div id="modal-tags" class="project-tags modal-tags"></div>
             <div class="modal-actions">
-                <a id="modal-repo-btn" href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" class="btn btn-glow">Abrir Repositório no GitHub ↗</a>
+                <a id="modal-repo-btn" href="https://github.com/cesarscifoni" target="_blank" rel="noopener noreferrer" class="btn btn-glow" data-i18n="modal.repoBtn">Abrir Repositório no GitHub ↗</a>
             </div>
         </div>
     </div>

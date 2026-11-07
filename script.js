@@ -70,46 +70,76 @@
         {
             id: 'aws', key: '1', code: 'Digit1', label: 'AWS',
             color: '#FF9900', capColor: '#232F3E',
-            category: 'Multicloud Security • Amazon Web Services',
+            category: 'Segurança Multicloud • Amazon Web Services',
             title: 'Amazon Web Services (AWS)',
             quote: 'Arquitetura segura em nuvem: guardrails, identidade restrita e automação de ponta a ponta.',
             chips: ['AWS IAM & SCPs', 'GuardDuty & Config', 'CloudTrail & KMS', 'CIS AWS Foundations'],
+            en: {
+                category: 'Multicloud Security • Amazon Web Services',
+                title: 'Amazon Web Services (AWS)',
+                quote: 'Secure cloud architecture: guardrails, least-privilege identity, and end-to-end security automation.',
+                chips: ['AWS IAM & SCPs', 'GuardDuty & Config', 'CloudTrail & KMS', 'CIS AWS Foundations']
+            },
             icon: 'aws'
         },
         {
             id: 'azure', key: '2', code: 'Digit2', label: 'AZURE',
             color: '#0089D6', capColor: '#132848',
-            category: 'Multicloud Security • Microsoft Azure',
+            category: 'Segurança Multicloud • Microsoft Azure',
             title: 'Microsoft Azure Security',
             quote: 'Governança de Subscriptions, políticas preventivas, RBAC restrito e identidade blindada no Entra ID.',
             chips: ['Azure Policy', 'Entra ID & RBAC', 'Management Groups', 'Network Security Groups'],
+            en: {
+                category: 'Multicloud Security • Microsoft Azure',
+                title: 'Microsoft Azure Security',
+                quote: 'Subscription governance, preventive policies, strict RBAC, and hardened identity in Entra ID.',
+                chips: ['Azure Policy', 'Entra ID & RBAC', 'Management Groups', 'Network Security Groups']
+            },
             icon: 'azure'
         },
         {
             id: 'gcp', key: '3', code: 'Digit3', label: 'GCP',
             color: '#4285F4', capColor: '#1B263B',
-            category: 'Multicloud Security • Google Cloud',
+            category: 'Segurança Multicloud • Google Cloud',
             title: 'Google Cloud (GCP) Security',
             quote: 'Hierarquia de projetos, Organization Policies e controle rigoroso de Service Accounts e IAM.',
             chips: ['Organization Policies', 'GCP IAM', 'Service Accounts', 'VPC Firewall Rules'],
+            en: {
+                category: 'Multicloud Security • Google Cloud',
+                title: 'Google Cloud (GCP) Security',
+                quote: 'Resource hierarchy governance, Organization Policies, and strict IAM & Service Account controls.',
+                chips: ['Organization Policies', 'GCP IAM', 'Service Accounts', 'VPC Firewall Rules']
+            },
             icon: 'gcp'
         },
         {
             id: 'oci', key: '4', code: 'Digit4', label: 'OCI',
             color: '#F80000', capColor: '#2D1418',
-            category: 'Multicloud Security • Oracle Cloud',
+            category: 'Segurança Multicloud • Oracle Cloud',
             title: 'Oracle Cloud (OCI) Security',
             quote: 'Isolamento por Compartments, políticas granulares de acesso e postura segura para workloads corporativos.',
             chips: ['OCI Compartments', 'OCI IAM Policies', 'Security Lists & NSGs', 'VCN Isolation'],
+            en: {
+                category: 'Multicloud Security • Oracle Cloud',
+                title: 'Oracle Cloud (OCI) Security',
+                quote: 'Compartment isolation, granular IAM policies, and hardened posture for enterprise workloads.',
+                chips: ['OCI Compartments', 'OCI IAM Policies', 'Security Lists & NSGs', 'VCN Isolation']
+            },
             icon: 'oci'
         },
         {
             id: 'cspm', key: '5', code: 'Digit5', label: 'CSPM',
             color: '#0EA5E9', capColor: '#074C75',
-            category: 'Cloud Security Posture Management',
+            category: 'Gestão de Postura em Nuvem (CSPM)',
             title: 'CSPM Multicloud',
             quote: 'Visibilidade unificada de postura nas 4 nuvens: caçando misconfigurations em AWS, Azure, GCP e OCI antes que virem incidente.',
             chips: ['Postura Multicloud', 'AWS • Azure • GCP • OCI', 'Misconfigurations', 'Compliance Contínuo'],
+            en: {
+                category: 'Cloud Security Posture Management (CSPM)',
+                title: 'Multicloud CSPM',
+                quote: 'Unified posture visibility across all 4 clouds: hunting misconfigurations in AWS, Azure, GCP, and OCI before they become incidents.',
+                chips: ['Multicloud Posture', 'AWS • Azure • GCP • OCI', 'Misconfigurations', 'Continuous Compliance']
+            },
             icon: 'cspm'
         },
 
@@ -117,46 +147,76 @@
         {
             id: 'guardrails', key: 'Q', code: 'KeyQ', label: 'GRDL',
             color: '#6366F1', capColor: '#312E81',
-            category: 'Preventive & Detective Controls',
+            category: 'Controles Preventivos & Detetivos',
             title: 'Guardrails & Org Policies',
             quote: 'Trilhos preventivos na raiz das organizações: bloqueando ações perigosas e regiões não autorizadas.',
             chips: ['SCPs & Org Policies', 'Azure Policy', 'Region Lockdown', 'Governança Multi-Account'],
+            en: {
+                category: 'Preventive & Detective Controls',
+                title: 'Guardrails & Org Policies',
+                quote: 'Preventive guardrails at the organization root: blocking risky actions and unauthorized regions.',
+                chips: ['SCPs & Org Policies', 'Azure Policy', 'Region Lockdown', 'Multi-Account Governance']
+            },
             icon: 'guardrails'
         },
         {
             id: 'sechub', key: 'W', code: 'KeyW', label: 'SHUB',
             color: '#F43F5E', capColor: '#881337',
-            category: 'AWS Baseline & Posture Lab',
+            category: 'Baseline AWS & Postura de Segurança',
             title: 'AWS Security Hub & Config',
             quote: 'Centralizando findings e regras de conformidade CIS/FSBP na arquitetura do AWS Secure Baseline.',
             chips: ['AWS Security Hub', 'AWS Config Rules', 'CIS Benchmark', 'AWS FSBP'],
+            en: {
+                category: 'AWS Baseline & Security Posture',
+                title: 'AWS Security Hub & Config',
+                quote: 'Centralizing security findings and CIS/FSBP compliance rules in the AWS Secure Baseline architecture.',
+                chips: ['AWS Security Hub', 'AWS Config Rules', 'CIS Benchmark', 'AWS FSBP']
+            },
             icon: 'sechub'
         },
         {
             id: 'iam', key: 'E', code: 'KeyE', label: 'IAM',
             color: '#EF4444', capColor: '#7F1D1D',
-            category: 'Cloud Identity & Zero Trust',
+            category: 'Identidade em Nuvem & Zero Trust',
             title: 'Cloud IAM & Least Privilege',
             quote: 'Na nuvem, identidade é o perímetro — privilégio mínimo em Roles, Policies e Service Accounts.',
             chips: ['Least Privilege', 'Zero Trust Identity', 'MFA & Federação', 'Revisão de Acessos'],
+            en: {
+                category: 'Cloud Identity & Zero Trust',
+                title: 'Cloud IAM & Least Privilege',
+                quote: 'In the cloud, identity is the perimeter — enforcing least privilege across Roles, Policies, and Service Accounts.',
+                chips: ['Least Privilege', 'Zero Trust Identity', 'MFA & Federation', 'Access Reviews']
+            },
             icon: 'iam'
         },
         {
             id: 'guardduty', key: 'R', code: 'KeyR', label: 'GD',
             color: '#10B981', capColor: '#064E3B',
-            category: 'Cloud Threat Detection',
+            category: 'Detecção de Ameaças em Nuvem',
             title: 'Amazon GuardDuty',
             quote: 'Guardrails detetivos monitorando chamadas suspeitas de API e comportamentos anômalos 24/7.',
             chips: ['Threat Detection', 'Análise Comportamental', 'Alertas Críticos', 'Detecção em Tempo Real'],
+            en: {
+                category: 'Cloud Threat Detection',
+                title: 'Amazon GuardDuty',
+                quote: 'Detective guardrails continuously monitoring suspicious API calls and anomalous behavior 24/7.',
+                chips: ['Threat Detection', 'Behavioral Analysis', 'Critical Alerts', 'Real-Time Detection']
+            },
             icon: 'guardduty'
         },
         {
             id: 'kms', key: 'T', code: 'KeyT', label: 'KMS',
             color: '#8B5CF6', capColor: '#4C1D95',
-            category: 'Data Protection & Audit Trails',
+            category: 'Proteção de Dados & Trilhas de Auditoria',
             title: 'KMS, CloudTrail & Storage Seguro',
             quote: 'Criptografia gerenciada, trilhas imutáveis de auditoria e zero buckets públicos expostos.',
             chips: ['AWS KMS', 'CloudTrail Multi-Region', 'Block Public Access', 'Rotação de Chaves'],
+            en: {
+                category: 'Data Protection & Audit Trails',
+                title: 'KMS, CloudTrail & Secure Storage',
+                quote: 'Managed key encryption, immutable multi-region audit trails, and zero publicly exposed buckets.',
+                chips: ['AWS KMS', 'Multi-Region CloudTrail', 'Block Public Access', 'Key Rotation']
+            },
             icon: 'kms'
         },
 
@@ -164,28 +224,46 @@
         {
             id: 'terraform', key: 'A', code: 'KeyA', label: 'TF',
             color: '#8B5CF6', capColor: '#3B1D7A',
-            category: 'Security as Code (IaC)',
+            category: 'Segurança como Código (IaC)',
             title: 'Terraform (Security as Code)',
             quote: 'Guardrails e baselines multicloud codificados em HCL: padronizados, auditáveis e sem drift manual.',
             chips: ['Terraform (HCL)', 'Baselines de Segurança', 'Infra Imutável', 'Prevenção de Drift'],
+            en: {
+                category: 'Security as Code (IaC)',
+                title: 'Terraform (Security as Code)',
+                quote: 'Multicloud guardrails and security baselines codified in HCL: standardized, auditable, and drift-free.',
+                chips: ['Terraform (HCL)', 'Security Baselines', 'Immutable Infra', 'Drift Prevention']
+            },
             icon: 'terraform'
         },
         {
             id: 'python', key: 'S', code: 'KeyS', label: 'PY',
             color: '#3776AB', capColor: '#16283E',
-            category: 'Cloud Security Automation',
+            category: 'Automação de Segurança em Nuvem',
             title: 'Automações CloudSec em Python',
             quote: 'Scripts e integrações via APIs automatizando checagens de postura, remediações e indicadores.',
             chips: ['Python', 'SDKs & APIs Cloud', 'Automação de Postura', 'Análise com Pandas'],
+            en: {
+                category: 'Cloud Security Automation',
+                title: 'Python CloudSec Automation',
+                quote: 'Custom scripts and API integrations automating posture checks, remediations, and security metrics.',
+                chips: ['Python', 'Cloud SDKs & APIs', 'Posture Automation', 'Data Analysis (Pandas)']
+            },
             icon: 'python'
         },
         {
             id: 'eventbridge', key: 'D', code: 'KeyD', label: 'EVNT',
             color: '#EC4899', capColor: '#831843',
-            category: 'Event-Driven Security Automation',
+            category: 'Automação Orientada a Eventos',
             title: 'EventBridge & Resposta Automática',
             quote: 'Desvio crítico detectado? Automação orientada a eventos dispara alertas e fluxos em segundos.',
             chips: ['Amazon EventBridge', 'Alertas SNS', 'Event-Driven SecOps', 'Resposta Automatizada'],
+            en: {
+                category: 'Event-Driven Security Automation',
+                title: 'EventBridge & Auto-Response',
+                quote: 'Critical drift detected? Event-driven security workflows trigger alerts and automated flows in seconds.',
+                chips: ['Amazon EventBridge', 'SNS Alerts', 'Event-Driven SecOps', 'Automated Response']
+            },
             icon: 'eventbridge'
         },
         {
@@ -195,15 +273,27 @@
             title: 'Checkov (Policy-as-Code)',
             quote: 'Guardrail preventivo antes do deploy: barrando código Terraform inseguro ainda no Pull Request.',
             chips: ['Checkov', 'Policy-as-Code', 'IaC Security Scan', 'Shift-Left Cloud'],
+            en: {
+                category: 'Policy-as-Code & Shift-Left',
+                title: 'Checkov (Policy-as-Code)',
+                quote: 'Preventive shift-left guardrail: blocking insecure Terraform configurations right at the Pull Request.',
+                chips: ['Checkov', 'Policy-as-Code', 'IaC Security Scan', 'Shift-Left Cloud']
+            },
             icon: 'checkov'
         },
         {
             id: 'cicd', key: 'G', code: 'KeyG', label: 'CI/CD',
             color: '#2088FF', capColor: '#152C5B',
-            category: 'Automated Security Gates',
+            category: 'Security Gates Automatizados',
             title: 'GitHub Actions & Security Gates',
             quote: 'Esteiras DevSecOps em paralelo bloqueando automaticamente deploys com segredos ou falhas.',
             chips: ['GitHub Actions', 'Security Gates', 'Gitleaks + Checkov + Trivy', 'DevSecOps'],
+            en: {
+                category: 'Automated Security Gates',
+                title: 'GitHub Actions & Security Gates',
+                quote: 'Parallel DevSecOps pipelines automatically blocking deployments containing leaked secrets or flaws.',
+                chips: ['GitHub Actions', 'Security Gates', 'Gitleaks + Checkov + Trivy', 'DevSecOps']
+            },
             icon: 'githubactions'
         },
 
@@ -211,28 +301,46 @@
         {
             id: 'secgroup', key: 'Z', code: 'KeyZ', label: 'SG',
             color: '#3B82F6', capColor: '#172554',
-            category: 'Stateful Firewall & Microsegmentation',
+            category: 'Firewall Stateful & Microssegmentação',
             title: 'Security Groups & NSGs',
             quote: 'Controle stateful de tráfego nas nuvens: zero portas críticas (SSH/RDP) expostas para 0.0.0.0/0 e regras restritas por menor privilégio.',
-            chips: ['AWS Security Groups', 'Azure & OCI NSGs', 'Zero 0.0.0.0/0 Exposto', 'Microssegmentação'],
+            chips: ['AWS Security Groups', 'Azure & OCI NSGs', 'GCP Firewall Rules', 'Zero 0.0.0.0/0 Exposto'],
+            en: {
+                category: 'Stateful Firewall & Microsegmentation',
+                title: 'Security Groups & NSGs',
+                quote: 'Stateful traffic control across clouds: zero critical ports (SSH/RDP) exposed to 0.0.0.0/0 and strict least-privilege rules.',
+                chips: ['AWS Security Groups', 'Azure & OCI NSGs', 'GCP Firewall Rules', 'Zero 0.0.0.0/0 Exposed']
+            },
             icon: 'secgroup'
         },
         {
             id: 'trivy', key: 'X', code: 'KeyX', label: 'TRIVY',
             color: '#06B6D4', capColor: '#0E4F63',
-            category: 'Container & Artifact Scanning',
+            category: 'Varredura de Containers & Artefatos',
             title: 'Aqua Trivy Scanner',
             quote: 'Varredura automatizada barrando imagens com CVEs críticas ou altas antes da produção.',
             chips: ['Aqua Trivy', 'Container Vuln Scan', 'SBOM & Pacotes OS', 'Bloqueio em Pipeline'],
+            en: {
+                category: 'Container & Artifact Scanning',
+                title: 'Aqua Trivy Scanner',
+                quote: 'Automated container image scanning blocking critical or high CVEs before production.',
+                chips: ['Aqua Trivy', 'Container Vuln Scan', 'SBOM & OS Packages', 'Pipeline Gate']
+            },
             icon: 'trivy'
         },
         {
             id: 'linux', key: 'C', code: 'KeyC', label: 'LINUX',
             color: '#94A3B8', capColor: '#1E293B',
-            category: 'Host Hardening, SSH & Sandboxing',
+            category: 'Hardening de Hosts, SSH & Sandbox',
             title: 'Linux, OpenSSH & Gitleaks',
             quote: 'Hardening de instâncias Linux, execução isolada em VM via SSH e proteção contra vazamento de chaves.',
             chips: ['Linux Hardening', 'OpenSSH & Sandbox', 'Gitleaks Secret Scan', 'Zero Portas Expostas'],
+            en: {
+                category: 'Host Hardening, SSH & Sandboxing',
+                title: 'Linux, OpenSSH & Gitleaks',
+                quote: 'Linux instance hardening, isolated VM execution over SSH, and continuous protection against leaked keys.',
+                chips: ['Linux Hardening', 'OpenSSH & Sandbox', 'Gitleaks Secret Scan', 'Zero Exposed Ports']
+            },
             icon: 'linux'
         },
         {
@@ -241,7 +349,13 @@
             category: 'Certificação Oficial • Amazon Web Services',
             title: 'AWS Certified AI Practitioner',
             quote: 'Certificação oficial AIF-C01: segurança, governança responsável e arquiteturas de IA Generativa na AWS.',
-            chips: ['AWS Certified (AIF-C01)', 'Amazon Bedrock & GenAI', 'Segurança de Modelos', 'Responsible AI'],
+            chips: ['AWS Certified (AIF-C01)', 'Amazon Bedrock & GenAI', 'Segurança de Modelos', 'IA Responsável'],
+            en: {
+                category: 'Official Certification • Amazon Web Services',
+                title: 'AWS Certified AI Practitioner',
+                quote: 'Official AIF-C01 credential: AI security, responsible governance, and Generative AI architectures on AWS.',
+                chips: ['AWS Certified (AIF-C01)', 'Amazon Bedrock & GenAI', 'Model Security', 'Responsible AI']
+            },
             icon: 'awsAiCert'
         },
         {
@@ -250,14 +364,20 @@
             category: 'Certificação Oficial • Red Team Leaders',
             title: 'CLLMSP — LLM & MCP Security',
             quote: 'Blindando agentes de IA e servidores MCP contra prompt injection, tool poisoning e riscos do OWASP LLM Top 10.',
-            chips: ['CLLMSP Certified', 'MCP Security', 'OWASP Top 10 for LLMs', 'Prompt Injection & Agents'],
+            chips: ['Certificado CLLMSP', 'Segurança de MCP', 'OWASP Top 10 for LLMs', 'Prompt Injection & Agentes'],
+            en: {
+                category: 'Official Certification • Red Team Leaders',
+                title: 'CLLMSP — LLM & MCP Security',
+                quote: 'Hardening AI agents and MCP servers against prompt injection, tool poisoning, and OWASP LLM Top 10 risks.',
+                chips: ['CLLMSP Certified', 'MCP Security', 'OWASP Top 10 for LLMs', 'Prompt Injection & Agents']
+            },
             icon: 'cllmsp'
         }
     ];
 
     const PROJECT_DETAILS = {
         aws: {
-            badge: 'Cloud Security & IaC Hardening',
+            badge: 'Segurança Cloud & Hardening IaC',
             title: 'AWS Secure Baseline',
             desc: 'Arquitetura modular em Terraform para hardening automatizado de contas AWS, aplicando na prática os controles fundamentais do CIS AWS Foundations Benchmark v1.2 e do AWS Foundational Security Best Practices (FSBP).',
             bullets: [
@@ -265,11 +385,21 @@
                 'Detecção & Resposta: Amazon GuardDuty integrado ao EventBridge e SNS para alertas imediatos de findings críticos, além do AWS Security Hub habilitado.',
                 'Governança & IAM Baseline: Política de senha forte (14+ caracteres, rotação em 90 dias), bloqueio de acesso público ao S3 em nível de conta, Region Lockdown via IAM Policy e alertas de orçamento (AWS Budgets).'
             ],
+            en: {
+                badge: 'Cloud Security & IaC Hardening',
+                title: 'AWS Secure Baseline',
+                desc: 'Modular Terraform architecture for automated AWS account hardening, enforcing core controls from the CIS AWS Foundations Benchmark v1.2 and AWS Foundational Security Best Practices (FSBP).',
+                bullets: [
+                    'Audit & Compliance: Multi-region CloudTrail with log file integrity validation in encrypted S3 and AWS Config with 6 active rules (blocking exposed SSH/RDP, root MFA, EBS encryption, and private S3).',
+                    'Detection & Response: Amazon GuardDuty integrated with EventBridge and SNS for instant critical finding alerts, alongside AWS Security Hub.',
+                    'Governance & IAM Baseline: Strong IAM password policy (14+ chars, 90-day rotation), account-level S3 Block Public Access, Region Lockdown via IAM Policy, and AWS Budgets alerts.'
+                ]
+            },
             tags: ['Terraform (HCL)', 'AWS Security Hub', 'GuardDuty', 'AWS Config', 'CloudTrail', 'IAM & KMS', 'CIS Benchmark'],
             url: 'https://github.com/cesarscifoni/aws-secure-baseline'
         },
         pipeline: {
-            badge: 'DevSecOps & Shift-Left CI/CD',
+            badge: 'DevSecOps & CI/CD Shift-Left',
             title: 'Pipeline CI/CD com Security Gates',
             desc: 'Esteira DevSecOps aplicando o conceito de Shift-Left Security: verificações automatizadas rodam em paralelo a cada push e bloqueiam imediatamente o deploy caso qualquer camada detecte falhas.',
             bullets: [
@@ -277,29 +407,306 @@
                 'IaC Static Analysis (Checkov): Validação estática de recursos Terraform contra políticas CIS (garantindo KMS encryption, versioning, access logging e replicação cross-region no S3).',
                 'Container Vulnerability Scan (Trivy): Varredura automatizada de imagens Docker bloqueando builds com CVEs críticas ou altas que possuam correção disponível.'
             ],
+            en: {
+                badge: 'DevSecOps & Shift-Left CI/CD',
+                title: 'CI/CD Pipeline with Security Gates',
+                desc: 'DevSecOps workflow applying Shift-Left Security: automated checks run in parallel on every push and immediately block deployment if any security layer detects flaws.',
+                bullets: [
+                    'Secret Scanning (Gitleaks): Continuous inspection of full commit history to prevent leaks of AWS keys, tokens, passwords, or private certificates.',
+                    'IaC Static Analysis (Checkov): Static validation of Terraform resources against CIS policies (enforcing KMS encryption, versioning, access logging, and cross-region S3 replication).',
+                    'Container Vulnerability Scan (Trivy): Automated Docker image scanning blocking builds containing fixable Critical or High CVEs.'
+                ]
+            },
             tags: ['GitHub Actions', 'Gitleaks', 'Checkov', 'Trivy', 'Terraform', 'Docker', 'AWS KMS & S3'],
             url: 'https://github.com/cesarscifoni/pipeline-security-gates'
         },
         mcp: {
-            badge: 'AI Security & Sandboxed Execution',
+            badge: 'Segurança de IA & Execução Isolada',
             title: 'AI Linux VM Terminal (MCP Server)',
-            desc: 'Servidor Model Context Protocol (MCP) independente em Python que permite a agentes de IA operarem uma máquina virtual Linux no VirtualBox via OpenSSH dentro de uma sandbox hermética.',
+            desc: 'Servidor Model Context Protocol (MCP) independente em Python que permite a agentes de IA operarem uma máquina virtual Linux no VirtualBox via OpenSSH dentro de uma sandbox isolada.',
             bullets: [
                 'Isolamento Estrito do Host: Garante que comandos Linux executados por agentes de IA rodem isolados na VM via NAT Port Forwarding, protegendo o sistema operacional hospedeiro.',
                 'Controles de Segurança Ativos: Validação de tamanho máximo de payload, timeouts de execução, truncamento seguro de saídas e zero credenciais ou caminhos hardcoded.',
                 'Ferramentas MCP Nativas: Disponibiliza vm_status, vm_start (boot headless com verificação ativa de SSH) e vm_terminal com sessão persistente.'
             ],
+            en: {
+                badge: 'AI Security & Sandboxed Execution',
+                title: 'AI Linux VM Terminal (MCP Server)',
+                desc: 'Standalone Python Model Context Protocol (MCP) server enabling AI agents to operate a VirtualBox Linux VM over OpenSSH inside an isolated sandbox.',
+                bullets: [
+                    'Strict Host Isolation: Ensures Linux commands executed by AI agents run isolated inside the guest VM via NAT Port Forwarding, protecting the host OS.',
+                    'Active Security Controls: Maximum payload size validation, execution timeouts, safe output truncation, and zero hardcoded credentials or paths.',
+                    'Native MCP Tools: Exposes vm_status, vm_start (headless boot with active SSH readiness probe), and persistent session vm_terminal.'
+                ]
+            },
             tags: ['Python', 'MCP (JSON-RPC 2.0)', 'OpenSSH', 'VirtualBox', 'Linux Sandbox'],
             url: 'https://github.com/cesarscifoni/ai-linux-vm-terminal'
         }
     };
 
+    const I18N = {
+        pt: {
+            metaTitle: 'César Grazina Scifoni | Multicloud & AI Security — AWS, Azure, GCP & OCI',
+            metaDesc: 'Portfólio interativo 3D de César Grazina Scifoni — Multicloud & AI Security (AWS, Azure, GCP e OCI), CSPM, Security Guardrails, Automações e Segurança de LLM/MCP.',
+            langSwitchAria: 'Mudar idioma para Inglês (Switch to English)',
+            soundToggleAria: 'Alternar som mecânico das teclas',
+            soundOn: 'Clique 3D',
+            soundOff: 'Mudo',
+            keyWord: 'Tecla',
+            text: {
+                'nav.skills': 'Skills',
+                'nav.about': 'Trajetória',
+                'nav.projects': 'Projetos',
+                'nav.socials': 'Redes',
+                'navMob.skills': 'Skills 3D',
+                'navMob.about': 'Trajetória & Certificações',
+                'navMob.projects': 'Projetos',
+                'navMob.socials': 'Redes',
+                'hero.status': 'Multicloud Security @ RD Saúde • AWS, Azure, GCP & OCI',
+                'hero.kicker': 'Olá, eu sou',
+                'hero.role': 'Cloud & AI Security • CSPM Multicloud, Guardrails & Automação',
+                'hero.ctaProjects': 'Explorar Projetos',
+                'hero.ctaKeyboard': 'Testar Teclado 3D ⌨️',
+                'skills.heading': 'SKILLS',
+                'skills.hint': '(dica: toque ou passe o mouse nas teclas 3D — ou use seu teclado físico)',
+                'about.heading': 'TRAJETÓRIA',
+                'about.hint': 'Segurança Multicloud orientada a postura (CSPM), guardrails e engenharia automatizada',
+                'about.tl1Badge': 'Atual • Jul 2025 – Presente',
+                'about.tl1Title': 'Cloud Security (Multicloud) — Estágio em Segurança da Informação',
+                'about.tl1Desc': 'Atuação dedicada à Segurança Cloud nos ambientes AWS, Azure, GCP e OCI: gestão de postura (CSPM), guardrails preventivos e detetivos, conformidade contínua e automações de segurança.',
+                'about.tl2Badge': 'Certificações',
+                'about.tl2Title': 'AWS Certified AI Practitioner & CLLMSP',
+                'about.tl3Badge': '2025 – 2026 • Em andamento',
+                'about.tl3Title': 'Tecnólogo em Segurança da Informação',
+                'about.tl3Desc': 'Graduação focada em defesa cibernética, segurança em nuvem, criptografia, segurança de redes e arquitetura segura.',
+                'about.tl4Badge': '2022 – 2024 • Concluído',
+                'about.tl4Title': 'Tecnólogo em Análise e Desenvolvimento de Sistemas',
+                'about.tl4Desc': 'Base sólida em engenharia de software, Python, automação e ciclo de desenvolvimento seguro • Formação complementar em Data Science com Python, Networking Essentials e Mecatrônica (ETEC Jorge Street).',
+                'projects.heading': 'PROJETOS',
+                'projects.hint': 'Laboratórios práticos de Cloud Security, DevSecOps e Isolamento de Agentes de IA',
+                'projects.p1Badge': 'Segurança Cloud & IaC',
+                'projects.p1Title': 'AWS Secure Baseline',
+                'projects.p2Badge': 'DevSecOps & Shift-Left',
+                'projects.p2Title': 'Pipeline CI/CD com Security Gates',
+                'projects.p3Badge': 'Segurança de IA & Sandbox',
+                'projects.p3Title': 'AI Linux VM Terminal (MCP Server)',
+                'projects.archBtn': 'Ver Arquitetura →',
+                'socials.heading': 'CONECTE-SE',
+                'socials.hint': 'Acompanhe meus projetos ou conecte-se comigo diretamente nas redes',
+                'socials.linkedinKicker': 'Rede Profissional',
+                'socials.githubKicker': 'Repositórios & Código',
+                'footer.copy': '© 2026 César Grazina Scifoni • Construído com foco em segurança e WebGL 3D.',
+                'modal.repoBtn': 'Abrir Repositório no GitHub ↗'
+            },
+            aria: {
+                'nav.homeAria': 'Início',
+                'nav.mainAria': 'Navegação principal',
+                'nav.githubAria': 'Perfil no GitHub',
+                'nav.mobileBtnAria': 'Alternar menu de navegação',
+                'nav.mobileDrawerAria': 'Menu mobile',
+                'hero.scrollAria': 'Rolar para habilidades',
+                'skills.quickAria': 'Atalhos rápidos de habilidades',
+                'modal.closeAria': 'Fechar janela'
+            },
+            rich: {
+                'hero.summary': [
+                    'Atuando em ', ['b', 'Segurança Cloud'], ' em ecossistemas ', ['b', 'Multicloud (AWS, Azure, GCP e OCI)'],
+                    ', com foco em postura de segurança (', ['b', 'CSPM'], '), implementação de ', ['b', 'guardrails'],
+                    ' preventivos/detetivos e ', ['b', 'automações'], ' com IaC e Python — certificado ',
+                    ['b', 'AWS Certified AI Practitioner'], ' e ', ['b', 'CLLMSP (LLM & MCP Security)'], '.'
+                ],
+                'about.p1': [
+                    'Atualmente atuo na frente de ', ['b', 'Cloud Security na RD Saúde'], ' em ambiente ',
+                    ['b', 'Multicloud (AWS, Azure, GCP e OCI)'], ', trabalhando diretamente com gestão de postura de segurança (',
+                    ['b', 'CSPM'], '), implementação de ', ['b', 'guardrails'],
+                    ' preventivos e detetivos, visibilidade contínua e ', ['b', 'automações de segurança'], '.'
+                ],
+                'about.p2': [
+                    'Também foco na interseção entre ', ['b', 'Segurança em Nuvem e Segurança de IA/Agentes'],
+                    ': possuo as certificações ', ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' e ',
+                    ['b', 'Certified LLM Security Professional (CLLMSP — Red Team Leaders)'],
+                    ', aplicando defesas práticas para arquiteturas de IA, ', ['b', 'segurança de MCP (Model Context Protocol)'],
+                    ', mitigação de ', ['i', 'prompt injection'], '/', ['i', 'tool poisoning'], ' e ', ['i', 'OWASP Top 10 for LLMs'], '.'
+                ],
+                'about.p3': [
+                    'Sou graduado em ', ['b', 'Análise e Desenvolvimento de Sistemas'], ' e curso ',
+                    ['b', 'Segurança da Informação'], ' na FATEC São Caetano do Sul (com base técnica anterior em Mecatrônica pela ETEC Jorge Street), unindo código (',
+                    ['b', 'Terraform, Python e CI/CD'], ') à governança técnica multicloud.'
+                ],
+                'about.tl2Desc': [
+                    ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' • ', ['b', 'Certified LLM Security Professional (CLLMSP)'],
+                    ' pela Red Team Leaders — foco em Segurança de MCP, Agentes de IA, Prompt Injection e OWASP LLM Top 10.'
+                ],
+                'projects.p1Desc': [
+                    'Arquitetura modular em ', ['b', 'Terraform'], ' para hardening automatizado de contas AWS, implementando controles do ',
+                    ['b', 'CIS AWS Foundations Benchmark v1.2'], ' e ', ['b', 'AWS FSBP'], '.'
+                ],
+                'projects.p2Desc': [
+                    'Esteira DevSecOps aplicando ', ['b', 'Shift-Left Security'],
+                    ': scanners paralelos no GitHub Actions inspecionam segredos, IaC e containers, bloqueando deploys vulneráveis.'
+                ],
+                'projects.p3Desc': [
+                    'Servidor ', ['b', 'Model Context Protocol'],
+                    ' em Python que isola comandos executados por agentes de IA em uma sandbox VM Linux via VirtualBox e OpenSSH.'
+                ]
+            }
+        },
+        en: {
+            metaTitle: 'César Grazina Scifoni | Multicloud & AI Security — AWS, Azure, GCP & OCI',
+            metaDesc: 'Interactive 3D portfolio of César Grazina Scifoni — Multicloud & AI Security (AWS, Azure, GCP & OCI), CSPM, Security Guardrails, Automation & LLM/MCP Security.',
+            langSwitchAria: 'Switch language to Portuguese (Mudar para Português)',
+            soundToggleAria: 'Toggle 3D mechanical key sound',
+            soundOn: '3D Click',
+            soundOff: 'Muted',
+            keyWord: 'Key',
+            text: {
+                'nav.skills': 'Skills',
+                'nav.about': 'Journey',
+                'nav.projects': 'Projects',
+                'nav.socials': 'Connect',
+                'navMob.skills': '3D Skills',
+                'navMob.about': 'Journey & Certifications',
+                'navMob.projects': 'Projects',
+                'navMob.socials': 'Connect',
+                'hero.status': 'Multicloud Security @ RD Saúde • AWS, Azure, GCP & OCI',
+                'hero.kicker': 'Hi, I am',
+                'hero.role': 'Cloud & AI Security • Multicloud CSPM, Guardrails & Automation',
+                'hero.ctaProjects': 'Explore Projects',
+                'hero.ctaKeyboard': 'Try 3D Keyboard ⌨️',
+                'skills.heading': 'SKILLS',
+                'skills.hint': '(hint: tap or hover over the 3D keys — or press keys on your physical keyboard)',
+                'about.heading': 'JOURNEY',
+                'about.hint': 'Posture-driven Multicloud Security (CSPM), guardrails, and automated security engineering',
+                'about.tl1Badge': 'Current • Jul 2025 – Present',
+                'about.tl1Title': 'Cloud Security (Multicloud) — Information Security Intern',
+                'about.tl1Desc': 'Dedicated to Cloud Security across AWS, Azure, GCP, and OCI environments: posture management (CSPM), preventive and detective guardrails, continuous compliance, and security automation.',
+                'about.tl2Badge': 'Certifications',
+                'about.tl2Title': 'AWS Certified AI Practitioner & CLLMSP',
+                'about.tl3Badge': '2025 – 2026 • In Progress',
+                'about.tl3Title': 'Higher Technology Degree (CST) in Information Security',
+                'about.tl3Desc': 'Undergraduate technology degree focused on cyber defense, cloud security, cryptography, network security, and secure architecture.',
+                'about.tl4Badge': '2022 – 2024 • Completed',
+                'about.tl4Title': 'Higher Technology Degree (CST) in Systems Analysis & Development',
+                'about.tl4Desc': 'Solid foundation in software engineering, Python, automation, and secure SDLC • Additional training in Python for Data Science, Networking Essentials, and Mechatronics (ETEC Jorge Street).',
+                'projects.heading': 'PROJECTS',
+                'projects.hint': 'Hands-on labs in Cloud Security, DevSecOps, and AI Agent Sandboxing',
+                'projects.p1Badge': 'Cloud Security & IaC',
+                'projects.p1Title': 'AWS Secure Baseline',
+                'projects.p2Badge': 'DevSecOps & Shift-Left',
+                'projects.p2Title': 'CI/CD Pipeline with Security Gates',
+                'projects.p3Badge': 'AI Security & Sandboxing',
+                'projects.p3Title': 'AI Linux VM Terminal (MCP Server)',
+                'projects.archBtn': 'View Architecture →',
+                'socials.heading': 'LET\'S CONNECT',
+                'socials.hint': 'Follow my security labs or connect with me directly on social networks',
+                'socials.linkedinKicker': 'Professional Network',
+                'socials.githubKicker': 'Repositories & Code',
+                'footer.copy': '© 2026 César Grazina Scifoni • Built with a security-first mindset & 3D WebGL.',
+                'modal.repoBtn': 'Open Repository on GitHub ↗'
+            },
+            aria: {
+                'nav.homeAria': 'Home',
+                'nav.mainAria': 'Main navigation',
+                'nav.githubAria': 'GitHub Profile',
+                'nav.mobileBtnAria': 'Toggle navigation menu',
+                'nav.mobileDrawerAria': 'Mobile menu',
+                'hero.scrollAria': 'Scroll to skills',
+                'skills.quickAria': 'Quick skill shortcuts',
+                'modal.closeAria': 'Close modal'
+            },
+            rich: {
+                'hero.summary': [
+                    'Working in ', ['b', 'Cloud Security'], ' across ', ['b', 'Multicloud ecosystems (AWS, Azure, GCP & OCI)'],
+                    ', focused on security posture management (', ['b', 'CSPM'], '), preventive & detective ', ['b', 'guardrails'],
+                    ', and security ', ['b', 'automation'], ' with IaC and Python — ',
+                    ['b', 'AWS Certified AI Practitioner'], ' & ', ['b', 'CLLMSP (LLM & MCP Security)'], ' certified.'
+                ],
+                'about.p1': [
+                    'I currently work in ', ['b', 'Cloud Security at RD Saúde'], ' across a ',
+                    ['b', 'Multicloud environment (AWS, Azure, GCP & OCI)'], ', focusing directly on Cloud Security Posture Management (',
+                    ['b', 'CSPM'], '), preventive and detective ', ['b', 'guardrails'],
+                    ', continuous visibility, and ', ['b', 'security automation'], '.'
+                ],
+                'about.p2': [
+                    'I also focus on the intersection of ', ['b', 'Cloud Security and AI/Agent Security'],
+                    ': I hold both the ', ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' and ',
+                    ['b', 'Certified LLM Security Professional (CLLMSP — Red Team Leaders)'],
+                    ' certifications, applying practical defenses across AI architectures, ', ['b', 'MCP (Model Context Protocol) security'],
+                    ', ', ['i', 'prompt injection'], '/', ['i', 'tool poisoning'], ' mitigation, and the ', ['i', 'OWASP Top 10 for LLMs'], '.'
+                ],
+                'about.p3': [
+                    'I hold a Higher Technology Degree in ', ['b', 'Systems Analysis and Development'], ' and am pursuing a second degree in ',
+                    ['b', 'Information Security'], ' at FATEC São Caetano do Sul (with a prior technical background in Mechatronics from ETEC Jorge Street), bridging code (',
+                    ['b', 'Terraform, Python & CI/CD'], ') with multicloud security engineering.'
+                ],
+                'about.tl2Desc': [
+                    ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' • ', ['b', 'Certified LLM Security Professional (CLLMSP)'],
+                    ' by Red Team Leaders — focused on MCP Security, AI Agents, Prompt Injection, and OWASP LLM Top 10.'
+                ],
+                'projects.p1Desc': [
+                    'Modular ', ['b', 'Terraform'], ' architecture for automated AWS account hardening, implementing controls from the ',
+                    ['b', 'CIS AWS Foundations Benchmark v1.2'], ' and ', ['b', 'AWS FSBP'], '.'
+                ],
+                'projects.p2Desc': [
+                    'DevSecOps pipeline enforcing ', ['b', 'Shift-Left Security'],
+                    ': parallel GitHub Actions scanners inspect secrets, IaC, and containers, blocking vulnerable deployments.'
+                ],
+                'projects.p3Desc': [
+                    'Python ', ['b', 'Model Context Protocol'],
+                    ' server that confines AI agent command execution to an isolated Linux VM via VirtualBox and OpenSSH.'
+                ]
+            }
+        }
+    };
+
+    function deepFreeze(obj) {
+        if (!obj || typeof obj !== 'object' || Object.isFrozen(obj)) return obj;
+        Object.freeze(obj);
+        Object.keys(obj).forEach(k => deepFreeze(obj[k]));
+        return obj;
+    }
+
     // Runtime immutability guard against prototype/object tampering
-    Object.freeze(SVG_ICONS);
-    SKILLS.forEach(s => { Object.freeze(s.chips); Object.freeze(s); });
-    Object.freeze(SKILLS);
-    Object.values(PROJECT_DETAILS).forEach(p => { Object.freeze(p.bullets); Object.freeze(p.tags); Object.freeze(p); });
-    Object.freeze(PROJECT_DETAILS);
+    deepFreeze(SVG_ICONS);
+    deepFreeze(SKILLS);
+    deepFreeze(PROJECT_DETAILS);
+    deepFreeze(I18N);
+
+    let currentLang = 'pt';
+    try {
+        const savedLang = window.localStorage.getItem('cgs_lang');
+        if (savedLang === 'en' || savedLang === 'pt') {
+            currentLang = savedLang;
+        }
+    } catch (_) {}
+
+    function getSkillLocale(sk) {
+        return (currentLang === 'en' && sk.en) ? sk.en : sk;
+    }
+
+    function getProjectLocale(data) {
+        return (currentLang === 'en' && data.en) ? data.en : data;
+    }
+
+    function renderRichSegments(container, segments) {
+        if (!container || !Array.isArray(segments)) return;
+        const frag = document.createDocumentFragment();
+        segments.forEach(seg => {
+            if (typeof seg === 'string') {
+                frag.appendChild(document.createTextNode(seg));
+            } else if (Array.isArray(seg) && seg.length === 2) {
+                const tag = seg[0] === 'b' ? 'strong' : (seg[0] === 'i' ? 'em' : null);
+                if (tag) {
+                    const el = document.createElement(tag);
+                    el.textContent = seg[1];
+                    frag.appendChild(el);
+                } else {
+                    frag.appendChild(document.createTextNode(seg[1]));
+                }
+            }
+        });
+        container.replaceChildren(frag);
+    }
 
     // ==================== 3. WEB AUDIO MECHANICAL SWITCH SYNTHESIZER ====================
     let audioCtx = null;
@@ -367,11 +774,23 @@
     const soundToggleBtn = document.getElementById('sound-toggle');
     const soundIcon = document.getElementById('sound-icon');
     const soundLabel = document.getElementById('sound-label');
+
+    function syncSoundButtonLabels() {
+        const dict = I18N[currentLang];
+        if (soundLabel) {
+            soundLabel.textContent = soundEnabled ? dict.soundOn : dict.soundOff;
+        }
+        if (soundToggleBtn) {
+            soundToggleBtn.title = dict.soundToggleAria;
+            soundToggleBtn.setAttribute('aria-label', dict.soundToggleAria);
+        }
+    }
+
     if (soundToggleBtn) {
         soundToggleBtn.addEventListener('click', () => {
             soundEnabled = !soundEnabled;
             soundIcon.textContent = soundEnabled ? '🔊' : '🔇';
-            soundLabel.textContent = soundEnabled ? 'Clique 3D' : 'Mudo';
+            syncSoundButtonLabels();
             soundToggleBtn.classList.toggle('muted', !soundEnabled);
             if (soundEnabled) playKeySound(0.9);
         });
@@ -775,7 +1194,8 @@
         btn.type = 'button';
         btn.className = 'quick-key-btn' + (idx === 0 ? ' active' : '');
         btn.textContent = sk.label;
-        btn.title = `${sk.title} [Tecla ${sk.key}]`;
+        const loc = getSkillLocale(sk);
+        btn.title = `${loc.title} [${I18N[currentLang].keyWord} ${sk.key}]`;
         btn.addEventListener('click', () => {
             triggerKeyPress(idx, true);
         });
@@ -791,9 +1211,10 @@
             floatingHud.hidden = true;
             return;
         }
+        const loc = getSkillLocale(sk);
         hudKey.textContent = `[${sk.key}]`;
-        hudTitle.textContent = sk.title;
-        hudQuote.textContent = sk.quote;
+        hudTitle.textContent = loc.title;
+        hudQuote.textContent = loc.quote;
         floatingHud.hidden = false;
         clearTimeout(hudTimer);
         hudTimer = setTimeout(() => {
@@ -805,13 +1226,14 @@
         if (idx < 0 || idx >= SKILLS.length) return;
         selectedKeyIndex = idx;
         const sk = SKILLS[idx];
+        const loc = getSkillLocale(sk);
         const kc = keycapObjects[idx];
 
         document.documentElement.style.setProperty('--accent-active', sk.color);
-        skillKeyBadge.textContent = `Tecla [${sk.key}]`;
-        skillCategory.textContent = sk.category;
-        skillTitle.textContent = sk.title;
-        skillQuote.textContent = sk.quote;
+        skillKeyBadge.textContent = `${I18N[currentLang].keyWord} [${sk.key}]`;
+        skillCategory.textContent = loc.category;
+        skillTitle.textContent = loc.title;
+        skillQuote.textContent = loc.quote;
 
         if (skillIconBox && Object.prototype.hasOwnProperty.call(SVG_ICONS, sk.icon)) {
             const svgDoc = new DOMParser().parseFromString(SVG_ICONS[sk.icon], 'image/svg+xml');
@@ -824,7 +1246,7 @@
         }
 
         skillChips.textContent = '';
-        sk.chips.forEach(ch => {
+        loc.chips.forEach(ch => {
             const span = document.createElement('span');
             span.textContent = ch;
             skillChips.appendChild(span);
@@ -1201,7 +1623,7 @@
         setTimeout(() => handleViewportResize(true), 120);
     });
 
-    // ==================== 10. MODAL & CONTACT INTERACTIONS ====================
+    // ==================== 10. MODAL & LANGUAGE TOGGLE (PT / EN) INTERACTIONS ====================
     const modalBackdrop = document.getElementById('project-modal');
     const modalClose = document.getElementById('modal-close');
     const modalBadge = document.getElementById('modal-badge');
@@ -1210,17 +1632,21 @@
     const modalBullets = document.getElementById('modal-bullets');
     const modalTags = document.getElementById('modal-tags');
     const modalRepoBtn = document.getElementById('modal-repo-btn');
+    let activeModalProjectKey = null;
 
     function openProjectModal(key) {
         if (!Object.prototype.hasOwnProperty.call(PROJECT_DETAILS, key)) return;
         const data = PROJECT_DETAILS[key];
         if (!data || !modalBackdrop) return;
-        modalBadge.textContent = data.badge;
-        modalTitle.textContent = data.title;
-        modalDesc.textContent = data.desc;
+        activeModalProjectKey = key;
+        const loc = getProjectLocale(data);
+
+        modalBadge.textContent = loc.badge;
+        modalTitle.textContent = loc.title;
+        modalDesc.textContent = loc.desc;
 
         modalBullets.textContent = '';
-        data.bullets.forEach(b => {
+        loc.bullets.forEach(b => {
             const li = document.createElement('li');
             li.textContent = b;
             modalBullets.appendChild(li);
@@ -1264,6 +1690,81 @@
             if (e.key === 'Escape' && !modalBackdrop.hidden) modalBackdrop.hidden = true;
         });
     }
+
+    const langToggleBtn = document.getElementById('lang-toggle');
+    const langPtEl = document.getElementById('lang-pt');
+    const langEnEl = document.getElementById('lang-en');
+    const metaDescEl = document.querySelector('meta[name="description"]');
+
+    function applyLanguage(lang) {
+        currentLang = (lang === 'en') ? 'en' : 'pt';
+        try {
+            window.localStorage.setItem('cgs_lang', currentLang);
+        } catch (_) {}
+
+        const dict = I18N[currentLang];
+        document.documentElement.lang = (currentLang === 'en') ? 'en' : 'pt-BR';
+        document.title = dict.metaTitle;
+        if (metaDescEl) metaDescEl.setAttribute('content', dict.metaDesc);
+
+        if (langPtEl) langPtEl.classList.toggle('active', currentLang === 'pt');
+        if (langEnEl) langEnEl.classList.toggle('active', currentLang === 'en');
+        if (langToggleBtn) {
+            langToggleBtn.title = dict.langSwitchAria;
+            langToggleBtn.setAttribute('aria-label', dict.langSwitchAria);
+        }
+
+        syncSoundButtonLabels();
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const k = el.getAttribute('data-i18n');
+            if (k && Object.prototype.hasOwnProperty.call(dict.text, k)) {
+                el.textContent = dict.text[k];
+            }
+        });
+
+        document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+            const k = el.getAttribute('data-i18n-aria');
+            if (k && Object.prototype.hasOwnProperty.call(dict.aria, k)) {
+                el.setAttribute('aria-label', dict.aria[k]);
+            }
+        });
+
+        document.querySelectorAll('[data-i18n-rich]').forEach(el => {
+            const k = el.getAttribute('data-i18n-rich');
+            if (k && Object.prototype.hasOwnProperty.call(dict.rich, k)) {
+                renderRichSegments(el, dict.rich[k]);
+            }
+        });
+
+        quickButtons.forEach((btn, idx) => {
+            const sk = SKILLS[idx];
+            const loc = getSkillLocale(sk);
+            btn.title = `${loc.title} [${dict.keyWord} ${sk.key}]`;
+        });
+
+        selectSkill(selectedKeyIndex, false);
+
+        if (floatingHud && !floatingHud.hidden && SKILLS[selectedKeyIndex]) {
+            const loc = getSkillLocale(SKILLS[selectedKeyIndex]);
+            hudTitle.textContent = loc.title;
+            hudQuote.textContent = loc.quote;
+        }
+
+        if (modalBackdrop && !modalBackdrop.hidden && activeModalProjectKey) {
+            openProjectModal(activeModalProjectKey);
+        }
+    }
+
+    if (langToggleBtn) {
+        langToggleBtn.addEventListener('click', () => {
+            ensureAudio();
+            playKeySound(0.75);
+            applyLanguage(currentLang === 'pt' ? 'en' : 'pt');
+        });
+    }
+
+    applyLanguage(currentLang);
 
     // ==================== 11. MAIN 60FPS ANIMATION LOOP ====================
     function animate(time) {
