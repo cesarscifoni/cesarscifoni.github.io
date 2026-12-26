@@ -179,12 +179,12 @@
             color: '#EF4444', capColor: '#7F1D1D',
             category: 'Identidade em Nuvem & Zero Trust',
             title: 'Cloud IAM & Least Privilege',
-            quote: 'Na nuvem, identidade é o perímetro — privilégio mínimo em Roles, Policies e Service Accounts.',
+            quote: 'Na nuvem, identidade é o perímetro — privilégio mínimo em Roles, Policies e workloads (EKS, ECS, EC2 e S3).',
             chips: ['Least Privilege', 'Zero Trust Identity', 'MFA & Federação', 'Revisão de Acessos'],
             en: {
                 category: 'Cloud Identity & Zero Trust',
                 title: 'Cloud IAM & Least Privilege',
-                quote: 'In the cloud, identity is the perimeter — enforcing least privilege across Roles, Policies, and Service Accounts.',
+                quote: 'In the cloud, identity is the perimeter — enforcing least privilege across Roles, Policies, and workloads (EKS, ECS, EC2 & S3).',
                 chips: ['Least Privilege', 'Zero Trust Identity', 'MFA & Federation', 'Access Reviews']
             },
             icon: 'iam'
@@ -226,28 +226,28 @@
             color: '#8B5CF6', capColor: '#3B1D7A',
             category: 'Segurança como Código (IaC)',
             title: 'Terraform (Security as Code)',
-            quote: 'Guardrails e baselines multicloud codificados em HCL: padronizados, auditáveis e sem drift manual.',
-            chips: ['Terraform (HCL)', 'Baselines de Segurança', 'Infra Imutável', 'Prevenção de Drift'],
+            quote: 'Guardrails e baselines multicloud codificados em Terraform (HCL) e CloudFormation: padronizados, auditáveis e sem drift manual.',
+            chips: ['Terraform (HCL)', 'CloudFormation', 'Baselines de Segurança', 'Prevenção de Drift'],
             en: {
                 category: 'Security as Code (IaC)',
                 title: 'Terraform (Security as Code)',
-                quote: 'Multicloud guardrails and security baselines codified in HCL: standardized, auditable, and drift-free.',
-                chips: ['Terraform (HCL)', 'Security Baselines', 'Immutable Infra', 'Drift Prevention']
+                quote: 'Multicloud guardrails and security baselines codified in Terraform (HCL) and CloudFormation: standardized, auditable, and drift-free.',
+                chips: ['Terraform (HCL)', 'CloudFormation', 'Security Baselines', 'Drift Prevention']
             },
             icon: 'terraform'
         },
         {
             id: 'python', key: 'S', code: 'KeyS', label: 'PY',
             color: '#3776AB', capColor: '#16283E',
-            category: 'Automação de Segurança em Nuvem',
-            title: 'Automações CloudSec em Python',
-            quote: 'Scripts e integrações via APIs automatizando checagens de postura, remediações e indicadores.',
-            chips: ['Python', 'SDKs & APIs Cloud', 'Automação de Postura', 'Análise com Pandas'],
+            category: 'Automação CloudSec & IA/ML',
+            title: 'CloudSec & IA/ML em Python',
+            quote: 'Scripts, SDKs e automações com IA/ML acelerando checagens de postura, remediações e indicadores de segurança.',
+            chips: ['Python', 'Automação IA/ML', 'SDKs & APIs Cloud', 'Análise com Pandas'],
             en: {
-                category: 'Cloud Security Automation',
-                title: 'Python CloudSec Automation',
-                quote: 'Custom scripts and API integrations automating posture checks, remediations, and security metrics.',
-                chips: ['Python', 'Cloud SDKs & APIs', 'Posture Automation', 'Data Analysis (Pandas)']
+                category: 'CloudSec & AI/ML Automation',
+                title: 'Python CloudSec & AI/ML',
+                quote: 'Scripts, cloud SDKs, and AI/ML automation accelerating posture checks, remediations, and security metrics.',
+                chips: ['Python', 'AI/ML Automation', 'Cloud SDKs & APIs', 'Data Analysis (Pandas)']
             },
             icon: 'python'
         },
@@ -376,6 +376,28 @@
     ];
 
     const PROJECT_DETAILS = {
+        zerotrust: {
+            badge: '★ Destaque • Zero-Trust AWS & Terraform',
+            title: 'Arquitetura Zero-Trust na AWS (Finance App)',
+            desc: 'Arquitetura Zero-Trust provisionada em Terraform (>= 1.5.0) para uma aplicação financeira Flask/Waitress endurecida: rede privada com 0 Inbound Security Group, acesso exclusivo via Tailscale HTTPS, deploy SSH-less com SSM + KMS, backups automáticos via S3 VPC Endpoint e guardrails IAM/FinOps.',
+            bullets: [
+                'Rede Privada & Zero-Inbound: VPC 10.42.0.0/24 com sub-redes pública e privada, modo toggleável use_private_nat (NAT GW + EC2 sem IP público ou modo FinOps sem NAT), Security Group sem nenhuma regra de ingress, EC2 t4g.nano AL2023 ARM64 (IMDSv2 obrigatório, hop_limit=1, EBS gp3 8GB criptografado) e acesso exclusivamente por Tailscale HTTPS.',
+                'Deploy SSH-less, Backups & IAM Guardrails: Publicação via S3 SSE-AES256 + SSM AWS-RunShellScript com 4 parâmetros SecureString (KMS alias/aws/ssm), S3 Gateway VPC Endpoint com bucket privado (Block Public Access, versioning, SSE-AES256, lifecycle 30d), backup atômico SQLite+gzip via systemd timer (03:00 UTC), política deployer com IAM Explicit Deny (bloqueando AuthorizeSecurityGroupIngress e instâncias fora de t4g.nano/t3.micro) e AWS Budgets ($5/mês).',
+                'Hardening de Container & Aplicação: Docker python:3.12-slim com usuário não-root (appuser UID 1000), read_only: true, cap_drop: [ALL], no-new-privileges, tmpfs noexec/nosuid, mem_limit 256m e bind apenas em 127.0.0.1:5000; autenticação PBKDF2-SHA256 (600k iterações), hmac.compare_digest, LoginRateLimiter (6 falhas / 5 min) e 19 testes unitários.'
+            ],
+            en: {
+                badge: '★ Featured • Zero-Trust AWS & Terraform',
+                title: 'Zero-Trust AWS Architecture (Finance App)',
+                desc: 'Zero-Trust architecture provisioned in Terraform (>= 1.5.0) for a hardened Flask/Waitress finance app: private network with a 0-Inbound Security Group, Tailscale HTTPS-only access, SSH-less deploy via SSM + KMS, automated backups over S3 VPC Endpoint, and IAM/FinOps guardrails.',
+                bullets: [
+                    'Private Network & Zero-Inbound: VPC 10.42.0.0/24 with public and private subnets, toggleable use_private_nat (NAT GW + zero public IP EC2 or FinOps no-NAT mode), Security Group with zero ingress rules, t4g.nano AL2023 ARM64 EC2 (IMDSv2 enforced, hop_limit=1, encrypted 8GB gp3 EBS), and Tailscale HTTPS-only access.',
+                    'SSH-less Deploy, Backups & IAM Guardrails: Deployment via S3 SSE-AES256 + SSM AWS-RunShellScript using 4 SecureString params (KMS alias/aws/ssm), S3 Gateway VPC Endpoint to a private bucket (Block Public Access, versioning, SSE-AES256, 30d lifecycle), atomic SQLite+gzip backup via systemd timer (03:00 UTC), least-privilege deployer policy with Explicit Deny (blocking AuthorizeSecurityGroupIngress and instances outside t4g.nano/t3.micro), and AWS Budgets ($5/mo).',
+                    'Container & App Hardening: Hardened python:3.12-slim Docker container running non-root (appuser UID 1000), read_only: true, cap_drop: [ALL], no-new-privileges, noexec/nosuid tmpfs, 256m mem_limit, and 127.0.0.1:5000 bind; PBKDF2-SHA256 (600k iters), hmac.compare_digest, LoginRateLimiter (6 fails / 5 min), and 19 unit tests.'
+                ]
+            },
+            tags: ['Terraform', 'Zero-Trust', 'Tailscale HTTPS', 'SSM + KMS', 'S3 VPC Endpoint', 'IAM Explicit Deny', 'Docker Hardened', 'FinOps', 'Python'],
+            url: 'https://github.com/cesarscifoni/aws-zerotrust-finance-app'
+        },
         aws: {
             badge: 'Segurança Cloud & Hardening IaC',
             title: 'AWS Secure Baseline',
@@ -446,8 +468,8 @@
 
     const I18N = {
         pt: {
-            metaTitle: 'César Grazina Scifoni | Multicloud & AI Security — AWS, Azure, GCP & OCI',
-            metaDesc: 'Portfólio interativo 3D de César Grazina Scifoni — Multicloud & AI Security (AWS, Azure, GCP e OCI), CSPM, Security Guardrails, Automações e Segurança de LLM/MCP.',
+            metaTitle: 'César Grazina Scifoni | Cloud Security Engineer & AI Security — AWS, Azure, GCP & OCI',
+            metaDesc: 'Portfólio interativo 3D de César Grazina Scifoni — Cloud Security Engineer (AWS, Azure, GCP e OCI), CSPM, Security Guardrails, Zero-Trust, Automações com IA/ML e Segurança de LLM/MCP.',
             langSwitchAria: 'Mudar idioma para Inglês (Switch to English)',
             soundToggleAria: 'Alternar som mecânico das teclas',
             soundOn: 'Clique 3D',
@@ -462,28 +484,30 @@
                 'navMob.about': 'Trajetória & Certificações',
                 'navMob.projects': 'Projetos',
                 'navMob.socials': 'Redes',
-                'hero.status': 'Multicloud Security @ RD Saúde • AWS, Azure, GCP & OCI',
+                'hero.status': 'Cloud Security Engineer @ RD Saúde • AWS, Azure, GCP & OCI',
                 'hero.kicker': 'Olá, eu sou',
-                'hero.role': 'Cloud & AI Security • CSPM Multicloud, Guardrails & Automação',
+                'hero.role': 'Cloud Security Engineer | AI / ML Security | CSPM & Guardrails',
                 'hero.ctaProjects': 'Explorar Projetos',
                 'hero.ctaKeyboard': 'Testar Teclado 3D ⌨️',
                 'skills.heading': 'SKILLS',
                 'skills.hint': '(dica: toque ou passe o mouse nas teclas 3D — ou use seu teclado físico)',
                 'about.heading': 'TRAJETÓRIA',
                 'about.hint': 'Segurança Multicloud orientada a postura (CSPM), guardrails e engenharia automatizada',
-                'about.tl1Badge': 'Atual • Jul 2025 – Presente',
-                'about.tl1Title': 'Cloud Security (Multicloud) — Estágio em Segurança da Informação',
-                'about.tl1Desc': 'Atuação dedicada à Segurança Cloud nos ambientes AWS, Azure, GCP e OCI: gestão de postura (CSPM), guardrails preventivos e detetivos, conformidade contínua e automações de segurança.',
+                'about.tl1Badge': 'Atual • Nov 2026 – Presente',
+                'about.tl1Title': 'Analista Pleno de Cibersegurança (Cloud Security)',
+                'about.tl1Desc': 'Evolução de Estagiário em Cibersegurança (Jul 2025 – Nov 2026) para Analista Pleno na RD Saúde: engenharia Multicloud (AWS, Azure, GCP e OCI), CSPM, guardrails preventivos e detetivos, IAM e rede (EKS, ECS, EC2, S3), conformidade CIS Benchmarks e automações com IaC e IA/ML.',
                 'about.tl2Badge': 'Certificações',
                 'about.tl2Title': 'AWS Certified AI Practitioner & CLLMSP',
-                'about.tl3Badge': '2025 – 2026 • Em andamento',
+                'about.tl3Badge': '2025 – 2026 • Concluído',
                 'about.tl3Title': 'Tecnólogo em Segurança da Informação',
                 'about.tl3Desc': 'Graduação focada em defesa cibernética, segurança em nuvem, criptografia, segurança de redes e arquitetura segura.',
                 'about.tl4Badge': '2022 – 2024 • Concluído',
                 'about.tl4Title': 'Tecnólogo em Análise e Desenvolvimento de Sistemas',
-                'about.tl4Desc': 'Base sólida em engenharia de software, Python, automação e ciclo de desenvolvimento seguro • Formação complementar em Data Science com Python, Networking Essentials e Mecatrônica (ETEC Jorge Street).',
+                'about.tl4Desc': 'Base sólida em engenharia de software, Python, automação e ciclo de desenvolvimento seguro • Formação complementar em Data Science com Python, Networking Essentials e Mecatrônica (ETEC Jorge Street, 2019–2021).',
                 'projects.heading': 'PROJETOS',
                 'projects.hint': 'Laboratórios práticos de Cloud Security, DevSecOps e Isolamento de Agentes de IA',
+                'projects.p0Badge': '★ Destaque • Zero-Trust AWS',
+                'projects.p0Title': 'Arquitetura Zero-Trust na AWS (Finance App)',
                 'projects.p1Badge': 'Segurança Cloud & IaC',
                 'projects.p1Title': 'AWS Secure Baseline',
                 'projects.p2Badge': 'DevSecOps & Shift-Left',
@@ -510,32 +534,42 @@
             },
             rich: {
                 'hero.summary': [
-                    'Atuando em ', ['b', 'Segurança Cloud'], ' em ecossistemas ', ['b', 'Multicloud (AWS, Azure, GCP e OCI)'],
+                    'Atuando como ', ['b', 'Cloud Security Engineer'], ' em ecossistemas ', ['b', 'Multicloud (AWS, Azure, GCP e OCI)'],
                     ', com foco em postura de segurança (', ['b', 'CSPM'], '), implementação de ', ['b', 'guardrails'],
-                    ' preventivos/detetivos e ', ['b', 'automações'], ' com IaC e Python — certificado ',
+                    ' preventivos/detetivos, ', ['b', 'Security as Code (Terraform, CloudFormation)'], ' e ',
+                    ['b', 'automações com Python e IA/ML'], ' — certificado ',
                     ['b', 'AWS Certified AI Practitioner'], ' e ', ['b', 'CLLMSP (LLM & MCP Security)'], '.'
                 ],
                 'about.p1': [
-                    'Atualmente atuo na frente de ', ['b', 'Cloud Security na RD Saúde'], ' em ambiente ',
-                    ['b', 'Multicloud (AWS, Azure, GCP e OCI)'], ', trabalhando diretamente com gestão de postura de segurança (',
-                    ['b', 'CSPM'], '), implementação de ', ['b', 'guardrails'],
-                    ' preventivos e detetivos, visibilidade contínua e ', ['b', 'automações de segurança'], '.'
+                    'Atualmente atuo como ', ['b', 'Analista Pleno de Cibersegurança (Cloud Security Engineer) na RD Saúde'], ' em ambiente ',
+                    ['b', 'Multicloud (AWS, Azure, GCP e OCI)'], ', trabalhando com postura de segurança (',
+                    ['b', 'CSPM'], '), ', ['b', 'guardrails preventivos e detetivos'],
+                    ', IAM e guardrails de rede (', ['b', 'EKS, ECS, EC2 e S3'], '), IaC (',
+                    ['b', 'Terraform e CloudFormation'], ') e conformidade com ', ['b', 'CIS Benchmarks'], '.'
                 ],
                 'about.p2': [
-                    'Também foco na interseção entre ', ['b', 'Segurança em Nuvem e Segurança de IA/Agentes'],
+                    'Também atuo na interseção entre ', ['b', 'Segurança em Nuvem e Segurança de IA/ML & Agentes'],
                     ': possuo as certificações ', ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' e ',
                     ['b', 'Certified LLM Security Professional (CLLMSP — Red Team Leaders)'],
                     ', aplicando defesas práticas para arquiteturas de IA, ', ['b', 'segurança de MCP (Model Context Protocol)'],
-                    ', mitigação de ', ['i', 'prompt injection'], '/', ['i', 'tool poisoning'], ' e ', ['i', 'OWASP Top 10 for LLMs'], '.'
+                    ', mitigação de ', ['i', 'prompt injection'], '/', ['i', 'tool poisoning'], ', ',
+                    ['i', 'OWASP Top 10 for LLMs'], ' e ', ['b', 'automações orientadas por IA'], '.'
                 ],
                 'about.p3': [
-                    'Sou graduado em ', ['b', 'Análise e Desenvolvimento de Sistemas'], ' e curso ',
-                    ['b', 'Segurança da Informação'], ' na FATEC São Caetano do Sul (com base técnica anterior em Mecatrônica pela ETEC Jorge Street), unindo código (',
-                    ['b', 'Terraform, Python e CI/CD'], ') à governança técnica multicloud.'
+                    'Sou graduado em ', ['b', 'Segurança da Informação'], ' e em ',
+                    ['b', 'Análise e Desenvolvimento de Sistemas'], ' pela FATEC São Caetano do Sul (com base técnica anterior em Mecatrônica pela ETEC Jorge Street), unindo código (',
+                    ['b', 'Terraform, CloudFormation, Python e CI/CD'], ') à engenharia de segurança multicloud.'
                 ],
                 'about.tl2Desc': [
                     ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' • ', ['b', 'Certified LLM Security Professional (CLLMSP)'],
-                    ' pela Red Team Leaders — foco em Segurança de MCP, Agentes de IA, Prompt Injection e OWASP LLM Top 10.'
+                    ' pela Red Team Leaders • ', ['b', 'AWS Security Fundamentals (2nd Ed.)'],
+                    ' — foco em Segurança de MCP, Agentes de IA, Prompt Injection e OWASP LLM Top 10.'
+                ],
+                'projects.p0Desc': [
+                    'Arquitetura ', ['b', 'Zero-Trust na AWS em Terraform'], ': ',
+                    ['b', '0 Inbound Security Group'], ', EC2 privada ARM64 com ', ['b', 'Tailscale HTTPS'],
+                    ', deploy SSH-less via ', ['b', 'SSM + KMS'], ', S3 VPC Endpoint, ',
+                    ['b', 'IAM Explicit Deny'], ', Docker hardened (read-only, non-root) e FinOps.'
                 ],
                 'projects.p1Desc': [
                     'Arquitetura modular em ', ['b', 'Terraform'], ' para hardening automatizado de contas AWS, implementando controles do ',
@@ -552,8 +586,8 @@
             }
         },
         en: {
-            metaTitle: 'César Grazina Scifoni | Multicloud & AI Security — AWS, Azure, GCP & OCI',
-            metaDesc: 'Interactive 3D portfolio of César Grazina Scifoni — Multicloud & AI Security (AWS, Azure, GCP & OCI), CSPM, Security Guardrails, Automation & LLM/MCP Security.',
+            metaTitle: 'César Grazina Scifoni | Cloud Security Engineer & AI Security — AWS, Azure, GCP & OCI',
+            metaDesc: 'Interactive 3D portfolio of César Grazina Scifoni — Cloud Security Engineer (AWS, Azure, GCP & OCI), CSPM, Security Guardrails, Zero-Trust, AI/ML Automation & LLM/MCP Security.',
             langSwitchAria: 'Switch language to Portuguese (Mudar para Português)',
             soundToggleAria: 'Toggle 3D mechanical key sound',
             soundOn: '3D Click',
@@ -568,28 +602,30 @@
                 'navMob.about': 'Journey & Certifications',
                 'navMob.projects': 'Projects',
                 'navMob.socials': 'Connect',
-                'hero.status': 'Multicloud Security @ RD Saúde • AWS, Azure, GCP & OCI',
+                'hero.status': 'Cloud Security Engineer @ RD Saúde • AWS, Azure, GCP & OCI',
                 'hero.kicker': 'Hi, I am',
-                'hero.role': 'Cloud & AI Security • Multicloud CSPM, Guardrails & Automation',
+                'hero.role': 'Cloud Security Engineer | AI / ML Security | CSPM & Guardrails',
                 'hero.ctaProjects': 'Explore Projects',
                 'hero.ctaKeyboard': 'Try 3D Keyboard ⌨️',
                 'skills.heading': 'SKILLS',
                 'skills.hint': '(hint: tap or hover over the 3D keys — or press keys on your physical keyboard)',
                 'about.heading': 'JOURNEY',
                 'about.hint': 'Posture-driven Multicloud Security (CSPM), guardrails, and automated security engineering',
-                'about.tl1Badge': 'Current • Jul 2025 – Present',
-                'about.tl1Title': 'Cloud Security (Multicloud) — Information Security Intern',
-                'about.tl1Desc': 'Dedicated to Cloud Security across AWS, Azure, GCP, and OCI environments: posture management (CSPM), preventive and detective guardrails, continuous compliance, and security automation.',
+                'about.tl1Badge': 'Current • Nov 2026 – Present',
+                'about.tl1Title': 'Mid-Level Cybersecurity Analyst (Cloud Security Engineer)',
+                'about.tl1Desc': 'Promoted from Cybersecurity Intern (Jul 2025 – Nov 2026) to Mid-Level Analyst at RD Saúde: Multicloud engineering (AWS, Azure, GCP & OCI), CSPM, preventive and detective guardrails, IAM and network security (EKS, ECS, EC2, S3), CIS Benchmarks compliance, and IaC & AI/ML automation.',
                 'about.tl2Badge': 'Certifications',
                 'about.tl2Title': 'AWS Certified AI Practitioner & CLLMSP',
-                'about.tl3Badge': '2025 – 2026 • In Progress',
+                'about.tl3Badge': '2025 – 2026 • Completed',
                 'about.tl3Title': 'Higher Technology Degree (CST) in Information Security',
                 'about.tl3Desc': 'Undergraduate technology degree focused on cyber defense, cloud security, cryptography, network security, and secure architecture.',
                 'about.tl4Badge': '2022 – 2024 • Completed',
                 'about.tl4Title': 'Higher Technology Degree (CST) in Systems Analysis & Development',
-                'about.tl4Desc': 'Solid foundation in software engineering, Python, automation, and secure SDLC • Additional training in Python for Data Science, Networking Essentials, and Mechatronics (ETEC Jorge Street).',
+                'about.tl4Desc': 'Solid foundation in software engineering, Python, automation, and secure SDLC • Additional training in Python for Data Science, Networking Essentials, and Mechatronics (ETEC Jorge Street, 2019–2021).',
                 'projects.heading': 'PROJECTS',
                 'projects.hint': 'Hands-on labs in Cloud Security, DevSecOps, and AI Agent Sandboxing',
+                'projects.p0Badge': '★ Featured • Zero-Trust AWS',
+                'projects.p0Title': 'Zero-Trust AWS Architecture (Finance App)',
                 'projects.p1Badge': 'Cloud Security & IaC',
                 'projects.p1Title': 'AWS Secure Baseline',
                 'projects.p2Badge': 'DevSecOps & Shift-Left',
@@ -616,32 +652,42 @@
             },
             rich: {
                 'hero.summary': [
-                    'Working in ', ['b', 'Cloud Security'], ' across ', ['b', 'Multicloud ecosystems (AWS, Azure, GCP & OCI)'],
-                    ', focused on security posture management (', ['b', 'CSPM'], '), preventive & detective ', ['b', 'guardrails'],
-                    ', and security ', ['b', 'automation'], ' with IaC and Python — ',
+                    'Working as a ', ['b', 'Cloud Security Engineer'], ' across ', ['b', 'Multicloud ecosystems (AWS, Azure, GCP & OCI)'],
+                    ', focused on posture management (', ['b', 'CSPM'], '), preventive & detective ', ['b', 'guardrails'],
+                    ', ', ['b', 'Security as Code (Terraform, CloudFormation)'], ', and ',
+                    ['b', 'Python & AI/ML automation'], ' — ',
                     ['b', 'AWS Certified AI Practitioner'], ' & ', ['b', 'CLLMSP (LLM & MCP Security)'], ' certified.'
                 ],
                 'about.p1': [
-                    'I currently work in ', ['b', 'Cloud Security at RD Saúde'], ' across a ',
-                    ['b', 'Multicloud environment (AWS, Azure, GCP & OCI)'], ', focusing directly on Cloud Security Posture Management (',
-                    ['b', 'CSPM'], '), preventive and detective ', ['b', 'guardrails'],
-                    ', continuous visibility, and ', ['b', 'security automation'], '.'
+                    'I currently work as a ', ['b', 'Mid-Level Cybersecurity Analyst (Cloud Security Engineer) at RD Saúde'], ' across a ',
+                    ['b', 'Multicloud environment (AWS, Azure, GCP & OCI)'], ', focusing on posture management (',
+                    ['b', 'CSPM'], '), ', ['b', 'preventive and detective guardrails'],
+                    ', IAM and network guardrails (', ['b', 'EKS, ECS, EC2 & S3'], '), IaC (',
+                    ['b', 'Terraform & CloudFormation'], '), and compliance with ', ['b', 'CIS Benchmarks'], '.'
                 ],
                 'about.p2': [
-                    'I also focus on the intersection of ', ['b', 'Cloud Security and AI/Agent Security'],
-                    ': I hold both the ', ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' and ',
+                    'I also focus on the intersection of ', ['b', 'Cloud Security and AI/ML & Agent Security'],
+                    ': I hold the ', ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' and ',
                     ['b', 'Certified LLM Security Professional (CLLMSP — Red Team Leaders)'],
-                    ' certifications, applying practical defenses across AI architectures, ', ['b', 'MCP (Model Context Protocol) security'],
-                    ', ', ['i', 'prompt injection'], '/', ['i', 'tool poisoning'], ' mitigation, and the ', ['i', 'OWASP Top 10 for LLMs'], '.'
+                    ' certifications, applying practical defenses for AI architectures, ', ['b', 'MCP (Model Context Protocol) security'],
+                    ', ', ['i', 'prompt injection'], '/', ['i', 'tool poisoning'], ' mitigation, the ',
+                    ['i', 'OWASP Top 10 for LLMs'], ', and ', ['b', 'AI-driven automation'], '.'
                 ],
                 'about.p3': [
-                    'I hold a Higher Technology Degree in ', ['b', 'Systems Analysis and Development'], ' and am pursuing a second degree in ',
-                    ['b', 'Information Security'], ' at FATEC São Caetano do Sul (with a prior technical background in Mechatronics from ETEC Jorge Street), bridging code (',
-                    ['b', 'Terraform, Python & CI/CD'], ') with multicloud security engineering.'
+                    'I hold Higher Technology Degrees (CST) in ', ['b', 'Information Security'], ' and ',
+                    ['b', 'Systems Analysis and Development'], ' from FATEC São Caetano do Sul (with a prior technical background in Mechatronics from ETEC Jorge Street), bridging code (',
+                    ['b', 'Terraform, CloudFormation, Python & CI/CD'], ') with multicloud security engineering.'
                 ],
                 'about.tl2Desc': [
                     ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' • ', ['b', 'Certified LLM Security Professional (CLLMSP)'],
-                    ' by Red Team Leaders — focused on MCP Security, AI Agents, Prompt Injection, and OWASP LLM Top 10.'
+                    ' by Red Team Leaders • ', ['b', 'AWS Security Fundamentals (2nd Ed.)'],
+                    ' — focused on MCP Security, AI Agents, Prompt Injection, and OWASP LLM Top 10.'
+                ],
+                'projects.p0Desc': [
+                    ['b', 'Zero-Trust AWS architecture in Terraform'], ': ',
+                    ['b', '0-Inbound Security Group'], ', private ARM64 EC2 with ', ['b', 'Tailscale HTTPS'],
+                    ', SSH-less deploy via ', ['b', 'SSM + KMS'], ', S3 VPC Endpoint, ',
+                    ['b', 'IAM Explicit Deny'], ', hardened Docker (read-only, non-root), and FinOps.'
                 ],
                 'projects.p1Desc': [
                     'Modular ', ['b', 'Terraform'], ' architecture for automated AWS account hardening, implementing controls from the ',
