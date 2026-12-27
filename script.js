@@ -57,11 +57,9 @@
         // 18) Official Linux Tux Mascot (with subtle rim outline for dark slate visibility)
         linux: `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="-19.5 -6 295 302"><defs><linearGradient id="tuxBelly" x1="50%" x2="50%" y1="90%" y2="20%"><stop offset="0%" stop-color="#FFF5E6"/><stop offset="100%" stop-color="#CBD5E1"/></linearGradient><linearGradient id="tuxGold" x1="35%" x2="65%" y1="25%" y2="95%"><stop offset="0%" stop-color="#FFA63F"/><stop offset="100%" stop-color="#FACC15"/></linearGradient></defs><g fill="none"><path fill="#0F172A" stroke="#94A3B8" stroke-width="6" d="M63.213 215.474c-11.387-16.346-13.591-69.606 12.947-102.39C89.292 97.383 92.69 86.455 93.7 71.67c.734-16.805-11.846-66.851 35.537-70.616c48.027-3.857 45.364 43.526 45.088 68.596c-.183 21.12 15.52 33.15 26.355 49.68c19.927 30.303 18.274 82.461-3.765 110.745c-27.916 35.354-51.791 20.018-67.678 21.304c-29.752 1.745-30.762 17.54-66.024-35.905Z"/><path fill="#0F172A" stroke="#94A3B8" stroke-width="5" d="M176.805 117.86c13.59 11.02 38.292 49.587 2.204 74.748c-11.846 7.806 10.468 32.508 23.049 19.927c43.618-43.894-1.102-94.308-16.53-111.664c-13.774-15.151-25.987 3.49-8.723 16.989Z"/><path fill="#0F172A" stroke="#94A3B8" stroke-width="5" d="M79.925 122.727c-8.907 14.509-30.211 48.669-1.652 66.484c38.384 23.6 27.548 47.108-7.53 25.895c-49.404-29.568-5.97-89.257 13.774-112.03c22.59-25.529 4.316 4.683-4.592 19.65Z"/><path fill="url(#tuxBelly)" d="M81.027 145.684c6.52-14.785 20.386-40.772 20.662-60.883c0-15.978 47.843-19.835 51.7-3.856c3.856 15.978 13.59 39.853 19.834 51.424c6.245 11.478 24.335 48.118 5.051 80.074c-17.356 28.284-69.973 50.69-98.073-3.856c-9.55-18.917-7.806-42.333.826-62.903Z"/><ellipse cx="108" cy="55" rx="10" ry="15" fill="#FFFFFF"/><ellipse cx="141" cy="55" rx="13" ry="17" fill="#FFFFFF"/><circle cx="110" cy="57" r="5.5" fill="#0F172A"/><circle cx="139" cy="57" r="6.5" fill="#0F172A"/><path fill="url(#tuxGold)" stroke="#D97706" stroke-width="5" d="M61.835 258.542c-20.57-10.928-50.414 2.112-39.578-27.457c2.204-6.704-3.214-16.805.275-23.325c4.133-7.989 13.04-6.244 18.366-11.57c5.234-5.51 8.54-15.06 18.366-13.59c9.734 1.468 16.254 13.406 23.049 28.099c5.05 10.468 22.865 25.253 21.672 37.007c-1.47 17.998-21.948 21.396-42.15 10.836Z"/><path fill="url(#tuxGold)" stroke="#D97706" stroke-width="5" d="M204.445 253.49c15.06-18.273 48.578-14.508 25.988-39.577c-4.775-5.418-3.306-16.989-9.183-21.947c-6.887-6.061-14.509-1.102-21.488-4.224c-6.979-3.398-14.325-9.918-22.865-5.327c-8.54 4.684-9.459 16.805-10.285 32.783c-.735 11.479-11.203 30.671-5.602 41.231c8.081 16.346 29.11 14.142 43.435-2.938Z"/><path fill="url(#tuxGold)" stroke="#D97706" stroke-width="4" d="M107.107 66.344c3.673-3.398 12.58-13.774 29.477-2.939c3.122 2.02 5.693 2.204 11.662 4.775c12.03 4.96 6.336 16.897-6.52 20.937c-5.51 1.745-10.468 8.449-20.386 7.806c-8.54-.46-10.744-6.06-15.978-9.091c-9.275-5.234-10.652-12.305-5.602-16.07c5.051-3.765 6.98-5.143 7.347-5.418Z"/></g></svg>`,
 
-        // 19) AWS Certified AI Practitioner (AIF-C01) Hexagonal Credential Badge + AI Sparkle & Smile
-        awsAiCert: `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="aifHex" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#0F172A"/></linearGradient></defs><g fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="128,18 222,72 222,184 128,238 34,184 34,72" fill="url(#aifHex)" stroke="#CBD5E1" stroke-width="12"/><polygon points="128,36 206,81 206,175 128,220 50,175 50,81" stroke="#38BDF8" stroke-width="4" stroke-opacity="0.65"/><path fill="#38BDF8" d="M128 56l11 27 27 11-27 11-11 27-11-27-27-11 27-11z"/><circle cx="176" cy="76" r="6" fill="#FF9900"/><circle cx="80" cy="126" r="5" fill="#FFFFFF"/><path stroke="#FF9900" stroke-width="12" d="M78 168c30 22 70 22 100 0"/><path stroke="#FF9900" stroke-width="10" d="M164 164l18 2-4 18"/></g></svg>`,
-
-        // 20) Certified LLM Security Professional (CLLMSP - Red Team Leaders) Shield + MCP/LLM Nodes
-        cllmsp: `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="rtlShield" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#DC2626"/><stop offset="100%" stop-color="#7F1D1D"/></linearGradient></defs><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path fill="url(#rtlShield)" stroke="#FCA5A5" stroke-width="12" d="M128 22l82 32v62c0 52.4-34.6 88.8-82 108-47.4-19.2-82-55.6-82-108V54l82-32z"/><path stroke="#FFFFFF" stroke-width="9" d="M128 74l-42 26v46l42 26 42-26v-46z"/><path stroke="#FCA5A5" stroke-width="7" d="M86 100l42 24 42-24M128 124v48"/><circle cx="128" cy="74" r="9" fill="#FFFFFF"/><circle cx="86" cy="100" r="8" fill="#FFFFFF"/><circle cx="170" cy="100" r="8" fill="#FFFFFF"/><circle cx="128" cy="124" r="11" fill="#FDE047"/><circle cx="86" cy="146" r="8" fill="#FFFFFF"/><circle cx="170" cy="146" r="8" fill="#FFFFFF"/><circle cx="128" cy="172" r="9" fill="#FFFFFF"/></g></svg>`
+        // Certificate artwork comes from the same images as the credential cards.
+        awsAiCert: document.querySelector('[data-icon="awsAiCert"]').src,
+        cllmsp: document.querySelector('[data-icon="cllmsp"]').src
     };
 
     // ==================== 2. 20 MULTICLOUD SECURITY, CSPM, GUARDRAILS & AUTOMATION KEYCAPS ====================
@@ -376,93 +374,116 @@
     ];
 
     const PROJECT_DETAILS = {
-        zerotrust: {
-            badge: '★ Destaque • Zero-Trust AWS & Terraform',
-            title: 'Arquitetura Zero-Trust na AWS (Finance App)',
-            desc: 'Arquitetura Zero-Trust provisionada em Terraform (>= 1.5.0) para uma aplicação financeira Flask/Waitress endurecida: rede privada com 0 Inbound Security Group, acesso exclusivo via Tailscale HTTPS, deploy SSH-less com SSM + KMS, backups automáticos via S3 VPC Endpoint e guardrails IAM/FinOps.',
-            bullets: [
-                'Rede Privada & Zero-Inbound: VPC 10.42.0.0/24 com sub-redes pública e privada, modo toggleável use_private_nat (NAT GW + EC2 sem IP público ou modo FinOps sem NAT), Security Group sem nenhuma regra de ingress, EC2 t4g.nano AL2023 ARM64 (IMDSv2 obrigatório, hop_limit=1, EBS gp3 8GB criptografado) e acesso exclusivamente por Tailscale HTTPS.',
-                'Deploy SSH-less, Backups & IAM Guardrails: Publicação via S3 SSE-AES256 + SSM AWS-RunShellScript com 4 parâmetros SecureString (KMS alias/aws/ssm), S3 Gateway VPC Endpoint com bucket privado (Block Public Access, versioning, SSE-AES256, lifecycle 30d), backup atômico SQLite+gzip via systemd timer (03:00 UTC), política deployer com IAM Explicit Deny (bloqueando AuthorizeSecurityGroupIngress e instâncias fora de t4g.nano/t3.micro) e AWS Budgets ($5/mês).',
-                'Hardening de Container & Aplicação: Docker python:3.12-slim com usuário não-root (appuser UID 1000), read_only: true, cap_drop: [ALL], no-new-privileges, tmpfs noexec/nosuid, mem_limit 256m e bind apenas em 127.0.0.1:5000; autenticação PBKDF2-SHA256 (600k iterações), hmac.compare_digest, LoginRateLimiter (6 falhas / 5 min) e 19 testes unitários.'
+        "zerotrust": {
+            "badge": "★ Destaque • Zero Trust",
+            "title": "Controle financeiro com acesso privado na AWS",
+            "desc": "Usei Terraform para criar a infraestrutura de uma aplicação financeira na AWS. O acesso dos usuários, a publicação de versões e os backups seguem caminhos distintos.",
+            "bullets": [
+                "Acesso a aplicação por HTTPS pela rede privada do Tailscale. Para publicar novas versões, uso o AWS Systems Manager, sem abrir uma porta SSH na instância.",
+                "A política de IAM impede que a identidade usada no deploy adicione regras de entrada ao grupo de segurança. Os backups do SQLite chegam ao S3 por um endpoint da VPC.",
+                "O projeto oferece duas configurações de rede. A padrão usa uma sub-rede privada com NAT Gateway. A alternativa reduz o custo ao dispensar o NAT e atribui um IP público à instância, mantendo o grupo de segurança sem regras de entrada."
             ],
-            en: {
-                badge: '★ Featured • Zero-Trust AWS & Terraform',
-                title: 'Zero-Trust AWS Architecture (Finance App)',
-                desc: 'Zero-Trust architecture provisioned in Terraform (>= 1.5.0) for a hardened Flask/Waitress finance app: private network with a 0-Inbound Security Group, Tailscale HTTPS-only access, SSH-less deploy via SSM + KMS, automated backups over S3 VPC Endpoint, and IAM/FinOps guardrails.',
-                bullets: [
-                    'Private Network & Zero-Inbound: VPC 10.42.0.0/24 with public and private subnets, toggleable use_private_nat (NAT GW + zero public IP EC2 or FinOps no-NAT mode), Security Group with zero ingress rules, t4g.nano AL2023 ARM64 EC2 (IMDSv2 enforced, hop_limit=1, encrypted 8GB gp3 EBS), and Tailscale HTTPS-only access.',
-                    'SSH-less Deploy, Backups & IAM Guardrails: Deployment via S3 SSE-AES256 + SSM AWS-RunShellScript using 4 SecureString params (KMS alias/aws/ssm), S3 Gateway VPC Endpoint to a private bucket (Block Public Access, versioning, SSE-AES256, 30d lifecycle), atomic SQLite+gzip backup via systemd timer (03:00 UTC), least-privilege deployer policy with Explicit Deny (blocking AuthorizeSecurityGroupIngress and instances outside t4g.nano/t3.micro), and AWS Budgets ($5/mo).',
-                    'Container & App Hardening: Hardened python:3.12-slim Docker container running non-root (appuser UID 1000), read_only: true, cap_drop: [ALL], no-new-privileges, noexec/nosuid tmpfs, 256m mem_limit, and 127.0.0.1:5000 bind; PBKDF2-SHA256 (600k iters), hmac.compare_digest, LoginRateLimiter (6 fails / 5 min), and 19 unit tests.'
+            "en": {
+                "badge": "★ Featured • Zero Trust",
+                "title": "Private access to a personal finance app on AWS",
+                "desc": "I used Terraform to provision the AWS infrastructure for a personal finance app. User access, deployments and backups follow separate paths.",
+                "bullets": [
+                    "I access the app over HTTPS through a private Tailscale network. I deploy updates through AWS Systems Manager without opening an SSH port on the instance.",
+                    "An IAM policy prevents the deployment identity from adding inbound rules to the security group. SQLite backups reach S3 through a VPC endpoint.",
+                    "The project supports two network configurations. The default uses a private subnet with a NAT gateway. The lower-cost option drops the NAT gateway and assigns a public IP to the instance while keeping the security group free of inbound rules."
                 ]
             },
-            tags: ['Terraform', 'Zero-Trust', 'Tailscale HTTPS', 'SSM + KMS', 'S3 VPC Endpoint', 'IAM Explicit Deny', 'Docker Hardened', 'FinOps', 'Python'],
-            url: 'https://github.com/cesarscifoni/aws-zerotrust-finance-app'
+            "tags": [
+                "Terraform",
+                "Tailscale",
+                "AWS Systems Manager",
+                "IAM",
+                "Amazon S3"
+            ],
+            "url": "https://github.com/cesarscifoni/aws-zerotrust-finance-app"
         },
-        aws: {
-            badge: 'Segurança Cloud & Hardening IaC',
-            title: 'AWS Secure Baseline',
-            desc: 'Arquitetura modular em Terraform para hardening automatizado de contas AWS, aplicando na prática os controles fundamentais do CIS AWS Foundations Benchmark v1.2 e do AWS Foundational Security Best Practices (FSBP).',
-            bullets: [
-                'Auditoria & Compliance: CloudTrail multi-region com validação de integridade em S3 criptografado e AWS Config com 6 regras ativas (bloqueio de SSH/RDP expostos, MFA em root, EBS encryption e S3 privado).',
-                'Detecção & Resposta: Amazon GuardDuty integrado ao EventBridge e SNS para alertas imediatos de findings críticos, além do AWS Security Hub habilitado.',
-                'Governança & IAM Baseline: Política de senha forte (14+ caracteres, rotação em 90 dias), bloqueio de acesso público ao S3 em nível de conta, Region Lockdown via IAM Policy e alertas de orçamento (AWS Budgets).'
+        "mcp": {
+            "badge": "Segurança de IA",
+            "title": "Terminal Linux para agentes de IA",
+            "desc": "O servidor MCP encaminha os comandos do agente por OpenSSH para uma máquina virtual Linux no VirtualBox. Assim, o agente trabalha no ambiente da VM e mantém o contexto entre chamadas.",
+            "bullets": [
+                "O agente pode consultar o estado da máquina virtual, iniciá-la e usar o terminal por meio de três ferramentas MCP.",
+                "O servidor define o destino da conexão SSH. Na configuração padrão, o agente não pode trocar o host, o usuário, a porta ou o caminho da chave.",
+                "A sessão persistente mantém o diretório de trabalho entre as chamadas. O servidor limita o tamanho dos comandos, o tempo de execução e o volume de saída."
             ],
-            en: {
-                badge: 'Cloud Security & IaC Hardening',
-                title: 'AWS Secure Baseline',
-                desc: 'Modular Terraform architecture for automated AWS account hardening, enforcing core controls from the CIS AWS Foundations Benchmark v1.2 and AWS Foundational Security Best Practices (FSBP).',
-                bullets: [
-                    'Audit & Compliance: Multi-region CloudTrail with log file integrity validation in encrypted S3 and AWS Config with 6 active rules (blocking exposed SSH/RDP, root MFA, EBS encryption, and private S3).',
-                    'Detection & Response: Amazon GuardDuty integrated with EventBridge and SNS for instant critical finding alerts, alongside AWS Security Hub.',
-                    'Governance & IAM Baseline: Strong IAM password policy (14+ chars, 90-day rotation), account-level S3 Block Public Access, Region Lockdown via IAM Policy, and AWS Budgets alerts.'
+            "en": {
+                "badge": "AI security",
+                "title": "A Linux terminal for AI agents",
+                "desc": "The MCP server forwards the agent’s commands over OpenSSH to a Linux VM in VirtualBox. The agent works inside the guest environment and retains context between calls.",
+                "bullets": [
+                    "Three MCP tools let the agent check the VM’s status, start it and use its terminal.",
+                    "The server defines the SSH destination. By default, the agent cannot change the host, username, port or key path.",
+                    "A persistent session preserves the working directory between calls. The server limits command length, execution time and output size."
                 ]
             },
-            tags: ['Terraform (HCL)', 'AWS Security Hub', 'GuardDuty', 'AWS Config', 'CloudTrail', 'IAM & KMS', 'CIS Benchmark'],
-            url: 'https://github.com/cesarscifoni/aws-secure-baseline'
+            "tags": [
+                "Python",
+                "MCP",
+                "Linux",
+                "VirtualBox",
+                "OpenSSH"
+            ],
+            "url": "https://github.com/cesarscifoni/ai-linux-vm-terminal"
         },
-        pipeline: {
-            badge: 'DevSecOps & CI/CD Shift-Left',
-            title: 'Pipeline CI/CD com Security Gates',
-            desc: 'Esteira DevSecOps aplicando o conceito de Shift-Left Security: verificações automatizadas rodam em paralelo a cada push e bloqueiam imediatamente o deploy caso qualquer camada detecte falhas.',
-            bullets: [
-                'Secret Scanning (Gitleaks): Inspeção contínua de todo o histórico de commits para impedir vazamento de chaves AWS, tokens, senhas ou certificados privados.',
-                'IaC Static Analysis (Checkov): Validação estática de recursos Terraform contra políticas CIS (garantindo KMS encryption, versioning, access logging e replicação cross-region no S3).',
-                'Container Vulnerability Scan (Trivy): Varredura automatizada de imagens Docker bloqueando builds com CVEs críticas ou altas que possuam correção disponível.'
+        "aws": {
+            "badge": "Segurança em nuvem",
+            "title": "AWS Secure Baseline",
+            "desc": "Transformei a configuração de segurança de uma conta AWS em módulos reutilizáveis. Separei os controles que previnem exposição daqueles que registram atividades e apontam desvios.",
+            "bullets": [
+                "A configuração bloqueia o acesso público ao S3 no nível da conta e ativa a criptografia padrão de volumes EBS na região configurada.",
+                "As seis regras do AWS Config avaliam acesso público ao S3, exposição de SSH e RDP, MFA da conta raiz e criptografia padrão do EBS.",
+                "O CloudTrail registra atividades em várias regiões, e o GuardDuty envia alertas via EventBridge e SNS. O Terraform habilita o Security Hub. Em seguida, ativo manualmente os padrões CIS e AWS FSBP."
             ],
-            en: {
-                badge: 'DevSecOps & Shift-Left CI/CD',
-                title: 'CI/CD Pipeline with Security Gates',
-                desc: 'DevSecOps workflow applying Shift-Left Security: automated checks run in parallel on every push and immediately block deployment if any security layer detects flaws.',
-                bullets: [
-                    'Secret Scanning (Gitleaks): Continuous inspection of full commit history to prevent leaks of AWS keys, tokens, passwords, or private certificates.',
-                    'IaC Static Analysis (Checkov): Static validation of Terraform resources against CIS policies (enforcing KMS encryption, versioning, access logging, and cross-region S3 replication).',
-                    'Container Vulnerability Scan (Trivy): Automated Docker image scanning blocking builds containing fixable Critical or High CVEs.'
+            "en": {
+                "badge": "Cloud security",
+                "title": "AWS Secure Baseline",
+                "desc": "I turned the account’s security setup into reusable modules, separating preventive controls from activity logging and compliance checks.",
+                "bullets": [
+                    "The configuration blocks public access to S3 at the account level and enables EBS encryption by default in the configured region.",
+                    "Six AWS Config rules check public S3 access, SSH and RDP exposure, root account MFA and default EBS encryption.",
+                    "CloudTrail logs activity across regions, and GuardDuty alerts flow through EventBridge and SNS. Terraform enables Security Hub. I then enable the CIS and AWS FSBP standards manually."
                 ]
             },
-            tags: ['GitHub Actions', 'Gitleaks', 'Checkov', 'Trivy', 'Terraform', 'Docker', 'AWS KMS & S3'],
-            url: 'https://github.com/cesarscifoni/pipeline-security-gates'
+            "tags": [
+                "Terraform",
+                "AWS Config",
+                "GuardDuty",
+                "CloudTrail",
+                "Security Hub"
+            ],
+            "url": "https://github.com/cesarscifoni/aws-secure-baseline"
         },
-        mcp: {
-            badge: 'Segurança de IA & Execução Isolada',
-            title: 'AI Linux VM Terminal (MCP Server)',
-            desc: 'Servidor Model Context Protocol (MCP) independente em Python que permite a agentes de IA operarem uma máquina virtual Linux no VirtualBox via OpenSSH dentro de uma sandbox isolada.',
-            bullets: [
-                'Isolamento Estrito do Host: Garante que comandos Linux executados por agentes de IA rodem isolados na VM via NAT Port Forwarding, protegendo o sistema operacional hospedeiro.',
-                'Controles de Segurança Ativos: Validação de tamanho máximo de payload, timeouts de execução, truncamento seguro de saídas e zero credenciais ou caminhos hardcoded.',
-                'Ferramentas MCP Nativas: Disponibiliza vm_status, vm_start (boot headless com verificação ativa de SSH) e vm_terminal com sessão persistente.'
+        "pipeline": {
+            "badge": "Segurança de CI/CD",
+            "title": "Pipeline CI/CD com Security Gates",
+            "desc": "Montei um laboratório para demonstrar como uma falha de segurança interrompe uma entrega. Registrei duas execuções do pipeline, uma com falhas intencionais e outra após as correções.",
+            "bullets": [
+                "O Gitleaks verifica o histórico de commits, o Checkov avalia a infraestrutura em Terraform e o Trivy analisa a imagem Docker.",
+                "No primeiro teste, o Checkov apontou sete falhas e o Trivy sinalizou problemas na imagem. A etapa de deploy não foi executada.",
+                "Após os ajustes no S3 e a atualização da imagem, as três verificações passaram. Em um push para a branch principal, o fluxo simula a autorização do deploy."
             ],
-            en: {
-                badge: 'AI Security & Sandboxed Execution',
-                title: 'AI Linux VM Terminal (MCP Server)',
-                desc: 'Standalone Python Model Context Protocol (MCP) server enabling AI agents to operate a VirtualBox Linux VM over OpenSSH inside an isolated sandbox.',
-                bullets: [
-                    'Strict Host Isolation: Ensures Linux commands executed by AI agents run isolated inside the guest VM via NAT Port Forwarding, protecting the host OS.',
-                    'Active Security Controls: Maximum payload size validation, execution timeouts, safe output truncation, and zero hardcoded credentials or paths.',
-                    'Native MCP Tools: Exposes vm_status, vm_start (headless boot with active SSH readiness probe), and persistent session vm_terminal.'
+            "en": {
+                "badge": "CI/CD security",
+                "title": "CI/CD pipeline with security gates",
+                "desc": "I built a lab to show how a failed security check stops a release. I documented two pipeline runs, one with intentional issues and one after fixing them.",
+                "bullets": [
+                    "Gitleaks checks the commit history, Checkov evaluates the Terraform configuration and Trivy inspects the Docker image.",
+                    "In the first run, Checkov reported seven failed checks and Trivy flagged issues in the image. The deployment step did not run.",
+                    "After I updated the S3 configuration and the image, all three checks passed. On a push to the main branch, the workflow simulates deployment approval."
                 ]
             },
-            tags: ['Python', 'MCP (JSON-RPC 2.0)', 'OpenSSH', 'VirtualBox', 'Linux Sandbox'],
-            url: 'https://github.com/cesarscifoni/ai-linux-vm-terminal'
+            "tags": [
+                "GitHub Actions",
+                "Gitleaks",
+                "Checkov",
+                "Trivy"
+            ],
+            "url": "https://github.com/cesarscifoni/pipeline-security-gates"
         }
     };
 
@@ -476,51 +497,36 @@
             soundOff: 'Mudo',
             keyWord: 'Tecla',
             text: {
+                'nav.certifications': "Certificações",
+                'hero.keyHint': "Explore as habilidades com as teclas",
+                'cert.heading': "Certificações",
                 'nav.skills': 'Skills',
-                'nav.about': 'Trajetória',
                 'nav.projects': 'Projetos',
-                'nav.socials': 'Redes',
-                'navMob.skills': 'Skills 3D',
-                'navMob.about': 'Trajetória & Certificações',
-                'navMob.projects': 'Projetos',
-                'navMob.socials': 'Redes',
-                'hero.status': 'Cloud Security Engineer @ RD Saúde • AWS, Azure, GCP & OCI',
+                'nav.socials': "Contato",
+                'hero.status': "AWS • Azure • GCP • OCI",
                 'hero.kicker': 'Olá, eu sou',
-                'hero.role': 'Cloud Security Engineer | AI / ML Security | CSPM & Guardrails',
-                'hero.ctaProjects': 'Explorar Projetos',
-                'hero.ctaKeyboard': 'Testar Teclado 3D ⌨️',
+                'hero.role': "Cloud Security Engineer",
+                'hero.ctaProjects': "Explorar projetos",
+                'hero.ctaKeyboard': "Testar teclado 3D",
                 'skills.heading': 'SKILLS',
-                'skills.hint': '(dica: toque ou passe o mouse nas teclas 3D — ou use seu teclado físico)',
-                'about.heading': 'TRAJETÓRIA',
-                'about.hint': 'Segurança Multicloud orientada a postura (CSPM), guardrails e engenharia automatizada',
-                'about.tl1Badge': 'Atual • Nov 2026 – Presente',
-                'about.tl1Title': 'Analista Pleno de Cibersegurança (Cloud Security)',
-                'about.tl1Desc': 'Evolução de Estagiário em Cibersegurança (Jul 2025 – Nov 2026) para Analista Pleno na RD Saúde: engenharia Multicloud (AWS, Azure, GCP e OCI), CSPM, guardrails preventivos e detetivos, IAM e rede (EKS, ECS, EC2, S3), conformidade CIS Benchmarks e automações com IaC e IA/ML.',
-                'about.tl2Badge': 'Certificações',
-                'about.tl2Title': 'AWS Certified AI Practitioner & CLLMSP',
-                'about.tl3Badge': '2025 – 2026 • Concluído',
-                'about.tl3Title': 'Tecnólogo em Segurança da Informação',
-                'about.tl3Desc': 'Graduação focada em defesa cibernética, segurança em nuvem, criptografia, segurança de redes e arquitetura segura.',
-                'about.tl4Badge': '2022 – 2024 • Concluído',
-                'about.tl4Title': 'Tecnólogo em Análise e Desenvolvimento de Sistemas',
-                'about.tl4Desc': 'Base sólida em engenharia de software, Python, automação e ciclo de desenvolvimento seguro • Formação complementar em Data Science com Python, Networking Essentials e Mecatrônica (ETEC Jorge Street, 2019–2021).',
+                'skills.hint': "Toque nas teclas ou use o teclado físico para explorar cada tecnologia.",
                 'projects.heading': 'PROJETOS',
-                'projects.hint': 'Laboratórios práticos de Cloud Security, DevSecOps e Isolamento de Agentes de IA',
-                'projects.p0Badge': '★ Destaque • Zero-Trust AWS',
-                'projects.p0Title': 'Arquitetura Zero-Trust na AWS (Finance App)',
-                'projects.p1Badge': 'Segurança Cloud & IaC',
-                'projects.p1Title': 'AWS Secure Baseline',
-                'projects.p2Badge': 'DevSecOps & Shift-Left',
-                'projects.p2Title': 'Pipeline CI/CD com Security Gates',
-                'projects.p3Badge': 'Segurança de IA & Sandbox',
-                'projects.p3Title': 'AI Linux VM Terminal (MCP Server)',
-                'projects.archBtn': 'Ver Arquitetura →',
-                'socials.heading': 'CONECTE-SE',
-                'socials.hint': 'Acompanhe meus projetos ou conecte-se comigo diretamente nas redes',
+                'projects.hint': "Segurança em nuvem, agentes de IA e automação de controles",
+                'projects.zerotrust.badge': PROJECT_DETAILS.zerotrust.badge,
+                'projects.zerotrust.title': PROJECT_DETAILS.zerotrust.title,
+                'projects.mcp.badge': PROJECT_DETAILS.mcp.badge,
+                'projects.mcp.title': PROJECT_DETAILS.mcp.title,
+                'projects.aws.badge': PROJECT_DETAILS.aws.badge,
+                'projects.aws.title': PROJECT_DETAILS.aws.title,
+                'projects.pipeline.badge': PROJECT_DETAILS.pipeline.badge,
+                'projects.pipeline.title': PROJECT_DETAILS.pipeline.title,
+                'projects.detailsBtn': "Ver detalhes →",
+                'socials.heading': "Contato",
+                'socials.hint': "Conecte-se comigo no LinkedIn ou acompanhe meus projetos no GitHub.",
                 'socials.linkedinKicker': 'Rede Profissional',
                 'socials.githubKicker': 'Repositórios & Código',
                 'footer.copy': '© 2026 César Grazina Scifoni • Construído com foco em segurança e WebGL 3D.',
-                'modal.repoBtn': 'Abrir Repositório no GitHub ↗'
+                'modal.repoBtn': "Ver no GitHub ↗"
             },
             aria: {
                 'nav.homeAria': 'Início',
@@ -528,61 +534,18 @@
                 'nav.githubAria': 'Perfil no GitHub',
                 'nav.mobileBtnAria': 'Alternar menu de navegação',
                 'nav.mobileDrawerAria': 'Menu mobile',
-                'hero.scrollAria': 'Rolar para habilidades',
+                'hero.scrollAria': 'Rolar para projetos',
                 'skills.quickAria': 'Atalhos rápidos de habilidades',
                 'modal.closeAria': 'Fechar janela'
             },
             rich: {
-                'hero.summary': [
-                    'Atuando como ', ['b', 'Cloud Security Engineer'], ' em ecossistemas ', ['b', 'Multicloud (AWS, Azure, GCP e OCI)'],
-                    ', com foco em postura de segurança (', ['b', 'CSPM'], '), implementação de ', ['b', 'guardrails'],
-                    ' preventivos/detetivos, ', ['b', 'Security as Code (Terraform, CloudFormation)'], ' e ',
-                    ['b', 'automações com Python e IA/ML'], ' — certificado ',
-                    ['b', 'AWS Certified AI Practitioner'], ' e ', ['b', 'CLLMSP (LLM & MCP Security)'], '.'
-                ],
-                'about.p1': [
-                    'Atualmente atuo como ', ['b', 'Analista Pleno de Cibersegurança (Cloud Security Engineer) na RD Saúde'], ' em ambiente ',
-                    ['b', 'Multicloud (AWS, Azure, GCP e OCI)'], ', trabalhando com postura de segurança (',
-                    ['b', 'CSPM'], '), ', ['b', 'guardrails preventivos e detetivos'],
-                    ', IAM e guardrails de rede (', ['b', 'EKS, ECS, EC2 e S3'], '), IaC (',
-                    ['b', 'Terraform e CloudFormation'], ') e conformidade com ', ['b', 'CIS Benchmarks'], '.'
-                ],
-                'about.p2': [
-                    'Também atuo na interseção entre ', ['b', 'Segurança em Nuvem e Segurança de IA/ML & Agentes'],
-                    ': possuo as certificações ', ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' e ',
-                    ['b', 'Certified LLM Security Professional (CLLMSP — Red Team Leaders)'],
-                    ', aplicando defesas práticas para arquiteturas de IA, ', ['b', 'segurança de MCP (Model Context Protocol)'],
-                    ', mitigação de ', ['i', 'prompt injection'], '/', ['i', 'tool poisoning'], ', ',
-                    ['i', 'OWASP Top 10 for LLMs'], ' e ', ['b', 'automações orientadas por IA'], '.'
-                ],
-                'about.p3': [
-                    'Sou graduado em ', ['b', 'Segurança da Informação'], ' e em ',
-                    ['b', 'Análise e Desenvolvimento de Sistemas'], ' pela FATEC São Caetano do Sul (com base técnica anterior em Mecatrônica pela ETEC Jorge Street), unindo código (',
-                    ['b', 'Terraform, CloudFormation, Python e CI/CD'], ') à engenharia de segurança multicloud.'
-                ],
-                'about.tl2Desc': [
-                    ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' • ', ['b', 'Certified LLM Security Professional (CLLMSP)'],
-                    ' pela Red Team Leaders • ', ['b', 'AWS Security Fundamentals (2nd Ed.)'],
-                    ' — foco em Segurança de MCP, Agentes de IA, Prompt Injection e OWASP LLM Top 10.'
-                ],
-                'projects.p0Desc': [
-                    'Arquitetura ', ['b', 'Zero-Trust na AWS em Terraform'], ': ',
-                    ['b', '0 Inbound Security Group'], ', EC2 privada ARM64 com ', ['b', 'Tailscale HTTPS'],
-                    ', deploy SSH-less via ', ['b', 'SSM + KMS'], ', S3 VPC Endpoint, ',
-                    ['b', 'IAM Explicit Deny'], ', Docker hardened (read-only, non-root) e FinOps.'
-                ],
-                'projects.p1Desc': [
-                    'Arquitetura modular em ', ['b', 'Terraform'], ' para hardening automatizado de contas AWS, implementando controles do ',
-                    ['b', 'CIS AWS Foundations Benchmark v1.2'], ' e ', ['b', 'AWS FSBP'], '.'
-                ],
-                'projects.p2Desc': [
-                    'Esteira DevSecOps aplicando ', ['b', 'Shift-Left Security'],
-                    ': scanners paralelos no GitHub Actions inspecionam segredos, IaC e containers, bloqueando deploys vulneráveis.'
-                ],
-                'projects.p3Desc': [
-                    'Servidor ', ['b', 'Model Context Protocol'],
-                    ' em Python que isola comandos executados por agentes de IA em uma sandbox VM Linux via VirtualBox e OpenSSH.'
-                ]
+                'hero.p1': ["Sou ", ["b", "Analista Pleno de Cibersegurança"], ", com foco em Cloud Security e experiência na proteção de ambientes multicloud em AWS, Azure, GCP e OCI."],
+                'hero.p2': ["Minha atuação envolve a gestão de postura de segurança (", ["b", "CSPM"], "), governança de identidades e acessos (", ["b", "IAM"], "), gerenciamento de permissões e chaves de acesso, implementação de guardrails preventivos e de detecção, além da conformidade com boas práticas de segurança em nuvem."],
+                'hero.p3': ["Com formação em Desenvolvimento de Sistemas e Segurança da Informação, utilizo ", ["b", "Python, Terraform e CloudFormation"], " para automatizar controles e incorporar segurança à infraestrutura. Paralelamente, desenvolvo projetos voltados à segurança de LLMs, MCP e agentes de inteligência artificial."],
+                'projects.zerotrust.desc': ["Desenvolvi e implantei na AWS uma aplicação de finanças pessoais com ", ["b", "acesso privado via Tailscale"], ". Na configuração padrão, a instância EC2 fica sem IP público e sem regras de entrada no grupo de segurança."],
+                'projects.mcp.desc': ["Criei um ", ["b", "servidor MCP em Python"], " que envia comandos de agentes de IA para uma máquina virtual Linux. Por padrão, o agente só pode usar o destino SSH definido no servidor."],
+                'projects.aws.desc': ["Automatizei com ", ["b", "Terraform"], " a configuração inicial de segurança de uma conta AWS. Os módulos bloqueiam o acesso público ao S3 e usam seis regras do AWS Config para identificar desvios."],
+                'projects.pipeline.desc': ["Configurei o GitHub Actions para verificar ", ["b", "credenciais expostas, código Terraform e imagens Docker"], " em paralelo. O deploy simulado só avança se as três verificações passarem."]
             }
         },
         en: {
@@ -594,51 +557,36 @@
             soundOff: 'Muted',
             keyWord: 'Key',
             text: {
+                'nav.certifications': "Certifications",
+                'hero.keyHint': "Press a key to explore my skills",
+                'cert.heading': "Certifications",
                 'nav.skills': 'Skills',
-                'nav.about': 'Journey',
                 'nav.projects': 'Projects',
-                'nav.socials': 'Connect',
-                'navMob.skills': '3D Skills',
-                'navMob.about': 'Journey & Certifications',
-                'navMob.projects': 'Projects',
-                'navMob.socials': 'Connect',
-                'hero.status': 'Cloud Security Engineer @ RD Saúde • AWS, Azure, GCP & OCI',
+                'nav.socials': "Contact",
+                'hero.status': "AWS • Azure • GCP • OCI",
                 'hero.kicker': 'Hi, I am',
-                'hero.role': 'Cloud Security Engineer | AI / ML Security | CSPM & Guardrails',
-                'hero.ctaProjects': 'Explore Projects',
-                'hero.ctaKeyboard': 'Try 3D Keyboard ⌨️',
+                'hero.role': "Cloud Security Engineer",
+                'hero.ctaProjects': "Explore projects",
+                'hero.ctaKeyboard': "Try the 3D keyboard",
                 'skills.heading': 'SKILLS',
-                'skills.hint': '(hint: tap or hover over the 3D keys — or press keys on your physical keyboard)',
-                'about.heading': 'JOURNEY',
-                'about.hint': 'Posture-driven Multicloud Security (CSPM), guardrails, and automated security engineering',
-                'about.tl1Badge': 'Current • Nov 2026 – Present',
-                'about.tl1Title': 'Mid-Level Cybersecurity Analyst (Cloud Security Engineer)',
-                'about.tl1Desc': 'Promoted from Cybersecurity Intern (Jul 2025 – Nov 2026) to Mid-Level Analyst at RD Saúde: Multicloud engineering (AWS, Azure, GCP & OCI), CSPM, preventive and detective guardrails, IAM and network security (EKS, ECS, EC2, S3), CIS Benchmarks compliance, and IaC & AI/ML automation.',
-                'about.tl2Badge': 'Certifications',
-                'about.tl2Title': 'AWS Certified AI Practitioner & CLLMSP',
-                'about.tl3Badge': '2025 – 2026 • Completed',
-                'about.tl3Title': 'Higher Technology Degree (CST) in Information Security',
-                'about.tl3Desc': 'Undergraduate technology degree focused on cyber defense, cloud security, cryptography, network security, and secure architecture.',
-                'about.tl4Badge': '2022 – 2024 • Completed',
-                'about.tl4Title': 'Higher Technology Degree (CST) in Systems Analysis & Development',
-                'about.tl4Desc': 'Solid foundation in software engineering, Python, automation, and secure SDLC • Additional training in Python for Data Science, Networking Essentials, and Mechatronics (ETEC Jorge Street, 2019–2021).',
+                'skills.hint': "Tap a key or use your keyboard to explore each technology.",
                 'projects.heading': 'PROJECTS',
-                'projects.hint': 'Hands-on labs in Cloud Security, DevSecOps, and AI Agent Sandboxing',
-                'projects.p0Badge': '★ Featured • Zero-Trust AWS',
-                'projects.p0Title': 'Zero-Trust AWS Architecture (Finance App)',
-                'projects.p1Badge': 'Cloud Security & IaC',
-                'projects.p1Title': 'AWS Secure Baseline',
-                'projects.p2Badge': 'DevSecOps & Shift-Left',
-                'projects.p2Title': 'CI/CD Pipeline with Security Gates',
-                'projects.p3Badge': 'AI Security & Sandboxing',
-                'projects.p3Title': 'AI Linux VM Terminal (MCP Server)',
-                'projects.archBtn': 'View Architecture →',
-                'socials.heading': 'LET\'S CONNECT',
-                'socials.hint': 'Follow my security labs or connect with me directly on social networks',
+                'projects.hint': "Cloud security, AI agents and automated security checks",
+                'projects.zerotrust.badge': PROJECT_DETAILS.zerotrust.en.badge,
+                'projects.zerotrust.title': PROJECT_DETAILS.zerotrust.en.title,
+                'projects.mcp.badge': PROJECT_DETAILS.mcp.en.badge,
+                'projects.mcp.title': PROJECT_DETAILS.mcp.en.title,
+                'projects.aws.badge': PROJECT_DETAILS.aws.en.badge,
+                'projects.aws.title': PROJECT_DETAILS.aws.en.title,
+                'projects.pipeline.badge': PROJECT_DETAILS.pipeline.en.badge,
+                'projects.pipeline.title': PROJECT_DETAILS.pipeline.en.title,
+                'projects.detailsBtn': "View details →",
+                'socials.heading': "Contact",
+                'socials.hint': "Connect with me on LinkedIn or follow my work on GitHub.",
                 'socials.linkedinKicker': 'Professional Network',
                 'socials.githubKicker': 'Repositories & Code',
                 'footer.copy': '© 2026 César Grazina Scifoni • Built with a security-first mindset & 3D WebGL.',
-                'modal.repoBtn': 'Open Repository on GitHub ↗'
+                'modal.repoBtn': "View on GitHub ↗"
             },
             aria: {
                 'nav.homeAria': 'Home',
@@ -646,61 +594,18 @@
                 'nav.githubAria': 'GitHub Profile',
                 'nav.mobileBtnAria': 'Toggle navigation menu',
                 'nav.mobileDrawerAria': 'Mobile menu',
-                'hero.scrollAria': 'Scroll to skills',
+                'hero.scrollAria': 'Scroll to projects',
                 'skills.quickAria': 'Quick skill shortcuts',
                 'modal.closeAria': 'Close modal'
             },
             rich: {
-                'hero.summary': [
-                    'Working as a ', ['b', 'Cloud Security Engineer'], ' across ', ['b', 'Multicloud ecosystems (AWS, Azure, GCP & OCI)'],
-                    ', focused on posture management (', ['b', 'CSPM'], '), preventive & detective ', ['b', 'guardrails'],
-                    ', ', ['b', 'Security as Code (Terraform, CloudFormation)'], ', and ',
-                    ['b', 'Python & AI/ML automation'], ' — ',
-                    ['b', 'AWS Certified AI Practitioner'], ' & ', ['b', 'CLLMSP (LLM & MCP Security)'], ' certified.'
-                ],
-                'about.p1': [
-                    'I currently work as a ', ['b', 'Mid-Level Cybersecurity Analyst (Cloud Security Engineer) at RD Saúde'], ' across a ',
-                    ['b', 'Multicloud environment (AWS, Azure, GCP & OCI)'], ', focusing on posture management (',
-                    ['b', 'CSPM'], '), ', ['b', 'preventive and detective guardrails'],
-                    ', IAM and network guardrails (', ['b', 'EKS, ECS, EC2 & S3'], '), IaC (',
-                    ['b', 'Terraform & CloudFormation'], '), and compliance with ', ['b', 'CIS Benchmarks'], '.'
-                ],
-                'about.p2': [
-                    'I also focus on the intersection of ', ['b', 'Cloud Security and AI/ML & Agent Security'],
-                    ': I hold the ', ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' and ',
-                    ['b', 'Certified LLM Security Professional (CLLMSP — Red Team Leaders)'],
-                    ' certifications, applying practical defenses for AI architectures, ', ['b', 'MCP (Model Context Protocol) security'],
-                    ', ', ['i', 'prompt injection'], '/', ['i', 'tool poisoning'], ' mitigation, the ',
-                    ['i', 'OWASP Top 10 for LLMs'], ', and ', ['b', 'AI-driven automation'], '.'
-                ],
-                'about.p3': [
-                    'I hold Higher Technology Degrees (CST) in ', ['b', 'Information Security'], ' and ',
-                    ['b', 'Systems Analysis and Development'], ' from FATEC São Caetano do Sul (with a prior technical background in Mechatronics from ETEC Jorge Street), bridging code (',
-                    ['b', 'Terraform, CloudFormation, Python & CI/CD'], ') with multicloud security engineering.'
-                ],
-                'about.tl2Desc': [
-                    ['b', 'AWS Certified AI Practitioner (AIF-C01)'], ' • ', ['b', 'Certified LLM Security Professional (CLLMSP)'],
-                    ' by Red Team Leaders • ', ['b', 'AWS Security Fundamentals (2nd Ed.)'],
-                    ' — focused on MCP Security, AI Agents, Prompt Injection, and OWASP LLM Top 10.'
-                ],
-                'projects.p0Desc': [
-                    ['b', 'Zero-Trust AWS architecture in Terraform'], ': ',
-                    ['b', '0-Inbound Security Group'], ', private ARM64 EC2 with ', ['b', 'Tailscale HTTPS'],
-                    ', SSH-less deploy via ', ['b', 'SSM + KMS'], ', S3 VPC Endpoint, ',
-                    ['b', 'IAM Explicit Deny'], ', hardened Docker (read-only, non-root), and FinOps.'
-                ],
-                'projects.p1Desc': [
-                    'Modular ', ['b', 'Terraform'], ' architecture for automated AWS account hardening, implementing controls from the ',
-                    ['b', 'CIS AWS Foundations Benchmark v1.2'], ' and ', ['b', 'AWS FSBP'], '.'
-                ],
-                'projects.p2Desc': [
-                    'DevSecOps pipeline enforcing ', ['b', 'Shift-Left Security'],
-                    ': parallel GitHub Actions scanners inspect secrets, IaC, and containers, blocking vulnerable deployments.'
-                ],
-                'projects.p3Desc': [
-                    'Python ', ['b', 'Model Context Protocol'],
-                    ' server that confines AI agent command execution to an isolated Linux VM via VirtualBox and OpenSSH.'
-                ]
+                'hero.p1': ["I’m a ", ["b", "mid-level cybersecurity analyst"], " specializing in cloud security, with experience protecting environments across AWS, Azure, GCP and OCI."],
+                'hero.p2': ["My work spans cloud security posture management (", ["b", "CSPM"], ") and identity and access management (", ["b", "IAM"], "), including permissions and access keys. I implement preventive and detective guardrails and assess environments against cloud security best practices."],
+                'hero.p3': ["With a background in systems development and information security, I use ", ["b", "Python, Terraform and CloudFormation"], " to automate controls and build security into infrastructure. My personal projects explore the security of large language models, MCP and AI agents."],
+                'projects.zerotrust.desc': ["I built and deployed a personal finance app on AWS with ", ["b", "private access through Tailscale"], ". In the default setup, the EC2 instance has no public IP address and its security group has no inbound rules."],
+                'projects.mcp.desc': ["I built a ", ["b", "Python MCP server"], " that directs AI agents’ commands to a Linux virtual machine. By default, the agent can only use the SSH destination configured on the server."],
+                'projects.aws.desc': ["I used ", ["b", "Terraform"], " to automate the initial security setup for an AWS account. The modules block public access to S3 and use six AWS Config rules to flag configuration drift."],
+                'projects.pipeline.desc': ["I set up GitHub Actions to check for ", ["b", "exposed credentials, Terraform misconfigurations and Docker image vulnerabilities"], " in parallel. The simulated deployment proceeds only if all three checks pass."]
             }
         }
     };
@@ -990,7 +895,8 @@
                 loadedImg = img;
                 paintSurface();
             };
-            img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgMarkup);
+            img.src = svgMarkup.startsWith('<svg') ?
+                'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgMarkup) : svgMarkup;
         }
 
         legendRefreshCallbacks.push(paintSurface);
@@ -1003,218 +909,229 @@
         }).catch(() => {});
     }
 
-    // ==================== 6. THREE.JS 3D MECHANICAL KEYBOARD SCENE ====================
-    const webglCanvas = document.getElementById('webgl-canvas');
-    const renderer = new THREE.WebGLRenderer({
-        canvas: webglCanvas,
-        antialias: true,
-        alpha: true,
-        powerPreference: 'high-performance'
-    });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-    renderer.setSize(window.innerWidth, window.innerHeight);
-    renderer.outputEncoding = THREE.sRGBEncoding;
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 0.96;
+    function createKeyboardScene() {
+        // ==================== 6. THREE.JS 3D MECHANICAL KEYBOARD SCENE ====================
+        const webglCanvas = document.getElementById('webgl-canvas');
+        const renderer = new THREE.WebGLRenderer({
+            canvas: webglCanvas,
+            antialias: true,
+            alpha: true,
+            powerPreference: 'high-performance'
+        });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.outputEncoding = THREE.sRGBEncoding;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 0.96;
 
-    const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 100);
-    camera.position.set(0, 0, 12.5);
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.1, 100);
+        camera.position.set(0, 0, 12.5);
 
-    // Balanced Matte Studio Lighting (zero top-face specular blowout)
-    const hemiLight = new THREE.HemisphereLight(0xe2e8f0, 0x090d16, 0.55);
-    scene.add(hemiLight);
+        // Balanced Matte Studio Lighting (zero top-face specular blowout)
+        const hemiLight = new THREE.HemisphereLight(0xe2e8f0, 0x090d16, 0.55);
+        scene.add(hemiLight);
 
-    const mainDirLight = new THREE.DirectionalLight(0xffffff, 0.95);
-    mainDirLight.position.set(-5, 9, 3);
-    scene.add(mainDirLight);
+        const mainDirLight = new THREE.DirectionalLight(0xffffff, 0.95);
+        mainDirLight.position.set(-5, 9, 3);
+        scene.add(mainDirLight);
 
-    const cyanRimLight = new THREE.DirectionalLight(0x38bdf8, 0.72);
-    cyanRimLight.position.set(-8, 3, -6);
-    scene.add(cyanRimLight);
+        const cyanRimLight = new THREE.DirectionalLight(0x38bdf8, 0.72);
+        cyanRimLight.position.set(-8, 3, -6);
+        scene.add(cyanRimLight);
 
-    const violetRimLight = new THREE.DirectionalLight(0xa855f7, 0.55);
-    violetRimLight.position.set(7, -5, -5);
-    scene.add(violetRimLight);
+        const violetRimLight = new THREE.DirectionalLight(0xa855f7, 0.55);
+        violetRimLight.position.set(7, -5, -5);
+        scene.add(violetRimLight);
 
-    // Subtle under-switch glow (positioned underneath keycaps so it never washes out legends)
-    const activeKeyLight = new THREE.PointLight(0xff9900, 0.95, 3.2);
-    activeKeyLight.position.set(0, -0.22, 0);
+        // Subtle under-switch glow (positioned underneath keycaps so it never washes out legends)
+        const activeKeyLight = new THREE.PointLight(0xff9900, 0.95, 3.2);
+        activeKeyLight.position.set(0, -0.22, 0);
 
-    function makeRoundedRectShape(w, d, radius) {
-        const shape = new THREE.Shape();
-        const x = -w / 2;
-        const y = -d / 2;
-        shape.moveTo(x + radius, y);
-        shape.lineTo(x + w - radius, y);
-        shape.quadraticCurveTo(x + w, y, x + w, y + radius);
-        shape.lineTo(x + w, y + d - radius);
-        shape.quadraticCurveTo(x + w, y + d, x + w - radius, y + d);
-        shape.lineTo(x + radius, y + d);
-        shape.quadraticCurveTo(x, y + d, x, y + d - radius);
-        shape.lineTo(x, y + radius);
-        shape.quadraticCurveTo(x, y, x + radius, y);
-        return shape;
-    }
-
-    function createSculptedKeycapGeometry() {
-        const baseShape = makeRoundedRectShape(0.88, 0.88, 0.16);
-        const extrudeSettings = {
-            depth: 0.48,
-            bevelEnabled: true,
-            bevelThickness: 0.11,
-            bevelSize: 0.09,
-            bevelSegments: 6,
-            curveSegments: 10
-        };
-        const geom = new THREE.ExtrudeGeometry(baseShape, extrudeSettings);
-        geom.rotateX(-Math.PI / 2);
-        geom.center();
-
-        geom.computeBoundingBox();
-        const minY = geom.boundingBox.min.y;
-        const maxY = geom.boundingBox.max.y;
-        const spanY = maxY - minY;
-
-        const pos = geom.attributes.position;
-        for (let i = 0; i < pos.count; i++) {
-            const vx = pos.getX(i);
-            const vy = pos.getY(i);
-            const vz = pos.getZ(i);
-            const t = (vy - minY) / spanY;
-            const taper = 1.0 - 0.175 * Math.pow(t, 0.92);
-            pos.setXYZ(i, vx * taper, vy, vz * taper);
+        function makeRoundedRectShape(w, d, radius) {
+            const shape = new THREE.Shape();
+            const x = -w / 2;
+            const y = -d / 2;
+            shape.moveTo(x + radius, y);
+            shape.lineTo(x + w - radius, y);
+            shape.quadraticCurveTo(x + w, y, x + w, y + radius);
+            shape.lineTo(x + w, y + d - radius);
+            shape.quadraticCurveTo(x + w, y + d, x + w - radius, y + d);
+            shape.lineTo(x + radius, y + d);
+            shape.quadraticCurveTo(x, y + d, x, y + d - radius);
+            shape.lineTo(x, y + radius);
+            shape.quadraticCurveTo(x, y, x + radius, y);
+            return shape;
         }
-        pos.needsUpdate = true;
-        geom.computeVertexNormals();
-        geom.computeBoundingBox();
-        return geom;
+
+        function createSculptedKeycapGeometry() {
+            const baseShape = makeRoundedRectShape(0.88, 0.88, 0.16);
+            const extrudeSettings = {
+                depth: 0.48,
+                bevelEnabled: true,
+                bevelThickness: 0.11,
+                bevelSize: 0.09,
+                bevelSegments: 6,
+                curveSegments: 10
+            };
+            const geom = new THREE.ExtrudeGeometry(baseShape, extrudeSettings);
+            geom.rotateX(-Math.PI / 2);
+            geom.center();
+
+            geom.computeBoundingBox();
+            const minY = geom.boundingBox.min.y;
+            const maxY = geom.boundingBox.max.y;
+            const spanY = maxY - minY;
+
+            const pos = geom.attributes.position;
+            for (let i = 0; i < pos.count; i++) {
+                const vx = pos.getX(i);
+                const vy = pos.getY(i);
+                const vz = pos.getZ(i);
+                const t = (vy - minY) / spanY;
+                const taper = 1.0 - 0.175 * Math.pow(t, 0.92);
+                pos.setXYZ(i, vx * taper, vy, vz * taper);
+            }
+            pos.needsUpdate = true;
+            geom.computeVertexNormals();
+            geom.computeBoundingBox();
+            return geom;
+        }
+
+        function createKeyboardChassisGeometry(w, d, h, radius) {
+            const shape = makeRoundedRectShape(w, d, radius);
+            const geom = new THREE.ExtrudeGeometry(shape, {
+                depth: h,
+                bevelEnabled: true,
+                bevelThickness: 0.1,
+                bevelSize: 0.1,
+                bevelSegments: 5,
+                curveSegments: 10
+            });
+            geom.rotateX(-Math.PI / 2);
+            geom.center();
+            geom.computeVertexNormals();
+            return geom;
+        }
+
+        const keyboardRig = new THREE.Group();
+        keyboardRig.rotation.order = 'YXZ';
+        scene.add(keyboardRig);
+
+        const keyboardModel = new THREE.Group();
+        keyboardRig.add(keyboardModel);
+        keyboardModel.add(activeKeyLight);
+
+        const COLS = 5;
+        const ROWS = 4;
+        const SPACING = 1.18;
+
+        // CNC Matte Dark Aluminum Base Case
+        const chassisW = COLS * SPACING + 0.55;
+        const chassisD = ROWS * SPACING + 0.55;
+        const chassisGeom = createKeyboardChassisGeometry(chassisW, chassisD, 0.42, 0.34);
+        const chassisMat = new THREE.MeshStandardMaterial({
+            color: 0x0b0e17,
+            roughness: 0.36,
+            metalness: 0.78
+        });
+        const chassisMesh = new THREE.Mesh(chassisGeom, chassisMat);
+        chassisMesh.position.y = -0.52;
+        keyboardModel.add(chassisMesh);
+
+        // Subtle dark switch plate inlay
+        const plateGeom = new THREE.BoxGeometry(COLS * SPACING + 0.12, 0.08, ROWS * SPACING + 0.12);
+        const plateMat = new THREE.MeshStandardMaterial({
+            color: 0x05070c,
+            roughness: 0.7,
+            metalness: 0.3
+        });
+        const plateMesh = new THREE.Mesh(plateGeom, plateMat);
+        plateMesh.position.y = -0.26;
+        keyboardModel.add(plateMesh);
+
+        // Build all 20 Sculpted Keycaps
+        const sharedKeyGeom = createSculptedKeycapGeometry();
+        const keyTopY = sharedKeyGeom.boundingBox.max.y;
+        const legendGeom = new THREE.PlaneGeometry(0.76, 0.76);
+        const switchStemGeom = new THREE.BoxGeometry(0.56, 0.22, 0.56);
+        const maxAniso = renderer.capabilities.getMaxAnisotropy();
+
+        const keycapObjects = [];
+        const pickableMeshes = [];
+
+        SKILLS.forEach((skill, idx) => {
+            const col = idx % COLS;
+            const row = Math.floor(idx / COLS);
+            const x = (col - (COLS - 1) / 2) * SPACING;
+            const z = (row - (ROWS - 1) / 2) * SPACING;
+
+            const keyGroup = new THREE.Group();
+            keyGroup.position.set(x, 0, z);
+
+            // Glowing RGB under-switch housing
+            const stemMat = new THREE.MeshBasicMaterial({
+                color: new THREE.Color(skill.color),
+                transparent: true,
+                opacity: 0.22
+            });
+            const stemMesh = new THREE.Mesh(switchStemGeom, stemMat);
+            stemMesh.position.set(x, -0.22, z);
+            keyboardModel.add(stemMesh);
+
+            // Sculpted matte PBT keycap skirt (tinted with capColor or brand color)
+            const skirtHex = skill.capColor || skill.color;
+            const baseCol = new THREE.Color(skirtHex).lerp(new THREE.Color(skill.color), 0.22).multiplyScalar(0.88);
+            const bodyMat = new THREE.MeshStandardMaterial({
+                color: baseCol,
+                roughness: 0.74,
+                metalness: 0.05
+            });
+            const bodyMesh = new THREE.Mesh(sharedKeyGeom, bodyMat);
+
+            // High-DPI anti-glare official icon top decal
+            const legendTex = createKeycapLegendTexture(skill, maxAniso);
+            const legendMat = new THREE.MeshBasicMaterial({
+                map: legendTex,
+                transparent: true,
+                depthWrite: false,
+                toneMapped: false
+            });
+            const legendMesh = new THREE.Mesh(legendGeom, legendMat);
+            legendMesh.rotation.x = -Math.PI / 2;
+            legendMesh.position.y = keyTopY + 0.005;
+
+            keyGroup.add(bodyMesh);
+            keyGroup.add(legendMesh);
+            keyboardModel.add(keyGroup);
+
+            bodyMesh.userData.keyIndex = idx;
+            legendMesh.userData.keyIndex = idx;
+            pickableMeshes.push(bodyMesh, legendMesh);
+
+            keycapObjects.push({
+                index: idx,
+                skill,
+                group: keyGroup,
+                bodyMat,
+                stemMat,
+                baseX: x,
+                baseZ: z,
+                currentY: 0,
+                targetY: 0,
+                pressImpulse: 0
+            });
+        });
+        return {renderer, camera, keyboardRig, scene, activeKeyLight, keycapObjects, pickableMeshes};
     }
 
-    function createKeyboardChassisGeometry(w, d, h, radius) {
-        const shape = makeRoundedRectShape(w, d, radius);
-        const geom = new THREE.ExtrudeGeometry(shape, {
-            depth: h,
-            bevelEnabled: true,
-            bevelThickness: 0.1,
-            bevelSize: 0.1,
-            bevelSegments: 5,
-            curveSegments: 10
-        });
-        geom.rotateX(-Math.PI / 2);
-        geom.center();
-        geom.computeVertexNormals();
-        return geom;
+    let view;
+    if (window.THREE) {
+        try { view = createKeyboardScene(); }
+        catch (error) { console.warn('WebGL unavailable. Use the skill shortcuts.', error); }
     }
-
-    const keyboardRig = new THREE.Group();
-    keyboardRig.rotation.order = 'YXZ';
-    scene.add(keyboardRig);
-
-    const keyboardModel = new THREE.Group();
-    keyboardRig.add(keyboardModel);
-    keyboardModel.add(activeKeyLight);
-
-    const COLS = 5;
-    const ROWS = 4;
-    const SPACING = 1.18;
-
-    // CNC Matte Dark Aluminum Base Case
-    const chassisW = COLS * SPACING + 0.55;
-    const chassisD = ROWS * SPACING + 0.55;
-    const chassisGeom = createKeyboardChassisGeometry(chassisW, chassisD, 0.42, 0.34);
-    const chassisMat = new THREE.MeshStandardMaterial({
-        color: 0x0b0e17,
-        roughness: 0.36,
-        metalness: 0.78
-    });
-    const chassisMesh = new THREE.Mesh(chassisGeom, chassisMat);
-    chassisMesh.position.y = -0.52;
-    keyboardModel.add(chassisMesh);
-
-    // Subtle dark switch plate inlay
-    const plateGeom = new THREE.BoxGeometry(COLS * SPACING + 0.12, 0.08, ROWS * SPACING + 0.12);
-    const plateMat = new THREE.MeshStandardMaterial({
-        color: 0x05070c,
-        roughness: 0.7,
-        metalness: 0.3
-    });
-    const plateMesh = new THREE.Mesh(plateGeom, plateMat);
-    plateMesh.position.y = -0.26;
-    keyboardModel.add(plateMesh);
-
-    // Build all 20 Sculpted Keycaps
-    const sharedKeyGeom = createSculptedKeycapGeometry();
-    const keyTopY = sharedKeyGeom.boundingBox.max.y;
-    const legendGeom = new THREE.PlaneGeometry(0.76, 0.76);
-    const switchStemGeom = new THREE.BoxGeometry(0.56, 0.22, 0.56);
-    const maxAniso = renderer.capabilities.getMaxAnisotropy();
-
-    const keycapObjects = [];
-    const pickableMeshes = [];
-
-    SKILLS.forEach((skill, idx) => {
-        const col = idx % COLS;
-        const row = Math.floor(idx / COLS);
-        const x = (col - (COLS - 1) / 2) * SPACING;
-        const z = (row - (ROWS - 1) / 2) * SPACING;
-
-        const keyGroup = new THREE.Group();
-        keyGroup.position.set(x, 0, z);
-
-        // Glowing RGB under-switch housing
-        const stemMat = new THREE.MeshBasicMaterial({
-            color: new THREE.Color(skill.color),
-            transparent: true,
-            opacity: 0.22
-        });
-        const stemMesh = new THREE.Mesh(switchStemGeom, stemMat);
-        stemMesh.position.set(x, -0.22, z);
-        keyboardModel.add(stemMesh);
-
-        // Sculpted matte PBT keycap skirt (tinted with capColor or brand color)
-        const skirtHex = skill.capColor || skill.color;
-        const baseCol = new THREE.Color(skirtHex).lerp(new THREE.Color(skill.color), 0.22).multiplyScalar(0.88);
-        const bodyMat = new THREE.MeshStandardMaterial({
-            color: baseCol,
-            roughness: 0.74,
-            metalness: 0.05
-        });
-        const bodyMesh = new THREE.Mesh(sharedKeyGeom, bodyMat);
-
-        // High-DPI anti-glare official icon top decal
-        const legendTex = createKeycapLegendTexture(skill, maxAniso);
-        const legendMat = new THREE.MeshBasicMaterial({
-            map: legendTex,
-            transparent: true,
-            depthWrite: false,
-            toneMapped: false
-        });
-        const legendMesh = new THREE.Mesh(legendGeom, legendMat);
-        legendMesh.rotation.x = -Math.PI / 2;
-        legendMesh.position.y = keyTopY + 0.005;
-
-        keyGroup.add(bodyMesh);
-        keyGroup.add(legendMesh);
-        keyboardModel.add(keyGroup);
-
-        bodyMesh.userData.keyIndex = idx;
-        legendMesh.userData.keyIndex = idx;
-        pickableMeshes.push(bodyMesh, legendMesh);
-
-        keycapObjects.push({
-            index: idx,
-            skill,
-            group: keyGroup,
-            bodyMat,
-            stemMat,
-            baseX: x,
-            baseZ: z,
-            currentY: 0,
-            targetY: 0,
-            pressImpulse: 0
-        });
-    });
+    const {renderer, camera, keyboardRig, scene, activeKeyLight, keycapObjects = [], pickableMeshes} = view || {};
+    document.body.classList.toggle('no-webgl', !view);
 
     // ==================== 7. SKILL READOUT UI (WITH OFFICIAL SVG BADGE) & QUICK KEY BAR ====================
     const skillKeyBadge = document.getElementById('skill-key-badge');
@@ -1282,11 +1199,11 @@
         skillQuote.textContent = loc.quote;
 
         if (skillIconBox && Object.prototype.hasOwnProperty.call(SVG_ICONS, sk.icon)) {
-            const svgDoc = new DOMParser().parseFromString(SVG_ICONS[sk.icon], 'image/svg+xml');
-            const svgEl = svgDoc.documentElement;
-            if (svgEl && svgEl.tagName.toLowerCase() === 'svg' && !svgEl.querySelector('script')) {
-                skillIconBox.replaceChildren(document.importNode(svgEl, true));
-            }
+            const icon = new Image();
+            icon.alt = '';
+            const src = SVG_ICONS[sk.icon];
+            icon.src = src.startsWith('<svg') ? 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(src) : src;
+            skillIconBox.replaceChildren(icon);
             skillIconBox.style.borderColor = `${sk.color}66`;
             skillIconBox.style.background = `radial-gradient(circle at 30% 25%, ${sk.color}28, rgba(15, 23, 42, 0.85))`;
         }
@@ -1299,8 +1216,10 @@
         });
 
         skillReadout.style.borderColor = `${sk.color}55`;
-        activeKeyLight.color.set(sk.color);
-        activeKeyLight.position.set(kc.baseX, -0.22, kc.baseZ);
+        if (kc) {
+            activeKeyLight.color.set(sk.color);
+            activeKeyLight.position.set(kc.baseX, -0.22, kc.baseZ);
+        }
 
         quickButtons.forEach((b, i) => b.classList.toggle('active', i === idx));
 
@@ -1321,7 +1240,7 @@
     function triggerKeyPress(idx, withSound = true) {
         selectSkill(idx, true);
         const kc = keycapObjects[idx];
-        kc.pressImpulse = -0.26;
+        if (kc) kc.pressImpulse = -0.26;
         if (withSound) playKeySound(1.0);
     }
 
@@ -1360,8 +1279,8 @@
         });
     }
 
-    const raycaster = new THREE.Raycaster();
-    const pointerNDC = new THREE.Vector2(-99, -99);
+    const raycaster = view && new THREE.Raycaster();
+    const pointerNDC = view && new THREE.Vector2(-99, -99);
     const mouseSmooth = { x: 0, y: 0, tx: 0, ty: 0 };
     let hoveredKeyIndex = -1;
 
@@ -1374,15 +1293,20 @@
 
     function isOverInteractiveDOM(target) {
         if (!target || !(target instanceof Element)) return false;
-        return Boolean(target.closest('a, button, input, textarea, .project-card, .modal-card, .navbar, .mobile-nav-drawer, .skill-readout, .about-card, .timeline-card, .social-cta-btn'));
+        return Boolean(target.closest('a, button, input, textarea, .project-card, .modal-card, .navbar, .mobile-nav-drawer, .skill-readout, .hero-copy, .credential, .social-cta-btn'));
     }
 
     window.addEventListener('pointermove', (e) => {
         if (e.pointerType === 'touch') {
-            pointerNDC.set(-99, -99);
+            pointerNDC?.set(-99, -99);
             return;
         }
 
+        if (!document.body.classList.contains('pointer-active')) {
+            document.body.classList.add('pointer-active');
+            ringX = e.clientX;
+            ringY = e.clientY;
+        }
         cursorX = e.clientX;
         cursorY = e.clientY;
         if (cursorDot) {
@@ -1394,18 +1318,24 @@
         mouseSmooth.ty = -(e.clientY / window.innerHeight) * 2 + 1;
 
         if (isOverInteractiveDOM(e.target)) {
-            pointerNDC.set(-99, -99);
+            pointerNDC?.set(-99, -99);
             if (cursorRing) cursorRing.classList.toggle('active', Boolean(e.target.closest('a, button, .project-card')));
             document.body.style.cursor = '';
             return;
         }
 
-        pointerNDC.set(mouseSmooth.tx, mouseSmooth.ty);
+        pointerNDC?.set(mouseSmooth.tx, mouseSmooth.ty);
     }, { passive: true });
+
+    document.documentElement.addEventListener('pointerleave', () => {
+        document.body.classList.remove('pointer-active');
+        pointerNDC?.set(-99, -99);
+    });
 
     const touchTapState = { x: 0, y: 0, time: 0, overUI: false, active: false };
 
     function raycastKeyAtClientPos(clientX, clientY) {
+        if (!view || !keyboardInteractive || !modalBackdrop.hidden) return -1;
         const nx = (clientX / Math.max(1, window.innerWidth)) * 2 - 1;
         const ny = -(clientY / Math.max(1, window.innerHeight)) * 2 + 1;
         raycaster.setFromCamera({ x: nx, y: ny }, camera);
@@ -1424,7 +1354,7 @@
             return;
         }
 
-        if (isOverInteractiveDOM(e.target)) return;
+        if (isOverInteractiveDOM(e.target) || !modalBackdrop.hidden) return;
         const idx = raycastKeyAtClientPos(e.clientX, e.clientY);
         if (idx !== -1) {
             triggerKeyPress(idx, true);
@@ -1451,6 +1381,7 @@
     const codeMap = new Map(SKILLS.map((s, i) => [s.code, i]));
     window.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') closeMobileMenu();
+        if (!modalBackdrop.hidden) return;
         if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
         if (e.metaKey || e.ctrlKey || e.altKey) return;
         ensureAudio();
@@ -1461,6 +1392,7 @@
     });
 
     // ==================== 9. RESPONSIVE VIEWPORT & DOM-SLOT SCROLL CHOREOGRAPHY ====================
+    let keyboardInteractive = false;
     const stageTarget = {
         x: 2.4,
         y: 0.05,
@@ -1471,7 +1403,7 @@
         scale: 0.86
     };
 
-    const sectionElements = ['hero', 'skills', 'about', 'projects', 'redes']
+    const sectionElements = ['hero', 'projects', 'skills', 'certifications', 'redes']
         .map(id => document.getElementById(id));
 
     const heroSpacer = document.getElementById('hero-spacer');
@@ -1537,18 +1469,19 @@
         const skillsSlot = rectToWorldPose(skillsSpacer, 0.65, 1.08, -0.10, 0.96);
         const contactSlot = rectToWorldPose(contactSpacer, 0.35, 1.02, -0.16, 0.94);
 
-        return [
+        const poses = [
             // 0: Hero (exact right column X & fit scale on any notebook, PC or ultrawide)
             { x: heroSlot.x,     y: 0.04,  z: 0.20, rotX: 1.00, rotY: -0.16, rotZ: 0.00, scale: heroSlot.scale },
             // 1: Skills (closer, straight-on ergonomic view inside right column)
-            { x: skillsSlot.x,   y: -0.12, z: 0.65, rotX: 1.08, rotY: -0.10, rotZ: 0.00, scale: skillsSlot.scale },
-            // 2: About (symmetric left behind frosted glass cards)
+            { x: skillsSlot.x,   y: Math.max(-0.9, Math.min(-0.12, skillsSlot.y)), z: 0.65, rotX: 1.08, rotY: -0.10, rotZ: 0.00, scale: skillsSlot.scale },
+            // 2: Certifications (symmetric left behind frosted glass cards)
             { x: -heroSlot.x,    y: 0.10,  z: -2.4, rotX: 0.92, rotY:  0.24, rotZ: 0.00, scale: heroSlot.scale * 0.92 },
             // 3: Projects (level horizon behind project cards)
             { x: 0.0,            y: 1.95,  z: -3.1, rotX: 1.02, rotY:  0.00, rotZ: 0.00, scale: heroSlot.scale * 0.92 },
             // 4: Contact (clean balanced angle beside form)
             { x: contactSlot.x,  y: -0.16, z: 0.35, rotX: 1.02, rotY: -0.16, rotZ: 0.00, scale: contactSlot.scale }
         ];
+        return [poses[0], poses[3], poses[1], poses[2], poses[4]];
     }
 
     function computeMobileScrollPose() {
@@ -1575,11 +1508,13 @@
             return lerpPose(bgPose, contactPose, tContact);
         }
 
+        // Projects now sit between the two keyboard slots.
+        if (sRect && sRect.top > vh * 0.92 && heroSpacer.getBoundingClientRect().bottom < 0) return bgPose;
         if (sRect) {
             // 2) Above / transitioning from Hero slot into Skills slot
             if (sRect.top > vh * 0.52) {
                 const tToSkills = smoothstep01((vh * 0.92 - sRect.top) / (vh * 0.40));
-                return lerpPose(heroPose, skillsPose, tToSkills);
+                return lerpPose(heroSpacer.getBoundingClientRect().bottom < 0 ? bgPose : heroPose, skillsPose, tToSkills);
             }
 
             // 3) Locked inside Skills slot while reading & tapping keys
@@ -1587,7 +1522,7 @@
                 return skillsPose;
             }
 
-            // 4) Skills slot scrolling off top -> recede into deep-space background for About & Projects
+            // 4) Skills slot scrolling off top -> recede into deep-space background for Certifications
             const tToBg = smoothstep01((vh * 0.12 - sRect.bottom) / (vh * 0.35));
             return lerpPose(skillsPose, bgPose, tToBg);
         }
@@ -1596,6 +1531,7 @@
     }
 
     function updateStageFromScroll(snap = false) {
+        if (!view) return;
         const isMobileLayout = window.innerWidth <= 980;
         let out;
 
@@ -1627,6 +1563,15 @@
             }
         }
 
+        // The projects and credentials use the whole row. Clear the space
+        // as the keyboard recedes, and keep the original pose in each slot.
+        const visibility = smoothstep01((out.z + 1.15) / 1.15);
+        keyboardInteractive = visibility > 0.6;
+        keyboardRig.visible = visibility > 0;
+        const opacity = String(Math.round(visibility * 1000) / 1000);
+        if (renderer.domElement.style.opacity !== opacity) {
+            renderer.domElement.style.opacity = opacity;
+        }
         Object.assign(stageTarget, out);
         if (snap) {
             keyboardRig.position.set(out.x, out.y, out.z);
@@ -1657,11 +1602,12 @@
         if (w > 980) closeMobileMenu();
 
         resizeStars();
+        if (!view) return;
         camera.aspect = w / Math.max(1, h);
         camera.updateProjectionMatrix();
         renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
         renderer.setSize(w, h);
-        updateStageFromScroll(false);
+        updateStageFromScroll(widthChanged || force);
     }
 
     window.addEventListener('resize', () => handleViewportResize(false));
@@ -1679,6 +1625,16 @@
     const modalTags = document.getElementById('modal-tags');
     const modalRepoBtn = document.getElementById('modal-repo-btn');
     let activeModalProjectKey = null;
+    let previousFocus;
+    function closeProjectModal() {
+        if (modalBackdrop.hidden) return;
+        modalBackdrop.hidden = true;
+        document.querySelector('main').inert = false;
+        document.querySelector('.navbar').inert = false;
+        document.querySelector('.footer').inert = false;
+        document.documentElement.style.overflowY = '';
+        previousFocus?.focus({preventScroll:true});
+    }
 
     function openProjectModal(key) {
         if (!Object.prototype.hasOwnProperty.call(PROJECT_DETAILS, key)) return;
@@ -1712,7 +1668,15 @@
             }
         } catch (_) {}
 
-        modalBackdrop.hidden = false;
+        if (modalBackdrop.hidden) {
+            previousFocus = document.activeElement;
+            modalBackdrop.hidden = false;
+            modalClose.focus({preventScroll:true});
+            document.querySelector('main').inert = true;
+            document.querySelector('.navbar').inert = true;
+            document.querySelector('.footer').inert = true;
+            document.documentElement.style.overflowY = 'hidden';
+        }
     }
 
     document.querySelectorAll('.project-modal-btn').forEach(btn => {
@@ -1728,12 +1692,12 @@
     });
 
     if (modalClose && modalBackdrop) {
-        modalClose.addEventListener('click', () => { modalBackdrop.hidden = true; });
+        modalClose.addEventListener('click', closeProjectModal);
         modalBackdrop.addEventListener('click', (e) => {
-            if (e.target === modalBackdrop) modalBackdrop.hidden = true;
+            if (e.target === modalBackdrop) closeProjectModal();
         });
         window.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && !modalBackdrop.hidden) modalBackdrop.hidden = true;
+            if (e.key === 'Escape') closeProjectModal();
         });
     }
 
@@ -1813,10 +1777,11 @@
     applyLanguage(currentLang);
 
     // ==================== 11. MAIN 60FPS ANIMATION LOOP ====================
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     function animate(time) {
         requestAnimationFrame(animate);
 
-        renderStars(time);
+        if (!reducedMotion.matches) renderStars(time);
         updateStageFromScroll(false);
 
         if (cursorRing) {
@@ -1826,12 +1791,13 @@
             cursorRing.style.top = `${ringY}px`;
         }
 
+        if (!view) return;
         mouseSmooth.x += (mouseSmooth.tx - mouseSmooth.x) * 0.06;
         mouseSmooth.y += (mouseSmooth.ty - mouseSmooth.y) * 0.06;
 
         const isMob = window.innerWidth <= 980;
-        const floatY = Math.sin(time * 0.0016) * (isMob ? 0.04 : 0.07);
-        const floatRotZ = Math.cos(time * 0.0012) * 0.008;
+        const floatY = reducedMotion.matches ? 0 : Math.sin(time * 0.0016) * (isMob ? 0.04 : 0.07);
+        const floatRotZ = reducedMotion.matches ? 0 : Math.cos(time * 0.0012) * 0.008;
         const posLerp = isMob ? 0.28 : 0.08;
 
         keyboardRig.position.x += (stageTarget.x - keyboardRig.position.x) * posLerp;
@@ -1849,7 +1815,7 @@
         const nextScale = keyboardRig.scale.x + (stageTarget.scale - keyboardRig.scale.x) * 0.12;
         keyboardRig.scale.setScalar(nextScale);
 
-        if (pointerNDC.x > -10) {
+        if (keyboardInteractive && pointerNDC.x > -10 && modalBackdrop.hidden) {
             raycaster.setFromCamera(pointerNDC, camera);
             const hits = raycaster.intersectObjects(pickableMeshes, false);
             if (hits.length > 0) {
@@ -1870,6 +1836,8 @@
             }
         } else if (hoveredKeyIndex !== -1) {
             hoveredKeyIndex = -1;
+            document.body.style.cursor = '';
+            if (cursorRing) cursorRing.classList.remove('active');
         }
 
         for (let i = 0; i < keycapObjects.length; i++) {

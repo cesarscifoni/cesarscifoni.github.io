@@ -6,8 +6,8 @@ Portfólio interativo 3D focado em **Cloud Security Engineering Multicloud (AWS,
 💼 **LinkedIn:** [César Grazina Scifoni](https://www.linkedin.com/in/c%C3%A9sar-grazina-scifoni-a84996252)
 
 ## Atuação Atual
-- **Analista Pleno de Cibersegurança (Cloud Security Engineer) — RD Saúde** *(Nov 2026 – Presente)*  
-  Evolução de Estagiário em Cibersegurança *(Jul 2025 – Nov 2026)* para Analista Pleno, atuando em ambiente **Multicloud (AWS, Azure, GCP e OCI)** com CSPM, guardrails preventivos e detetivos, IAM e segurança de rede (EKS, ECS, EC2, S3), conformidade com CIS Benchmarks e automações com IaC (Terraform e CloudFormation), Python e IA/ML.
+- **Analista Pleno de Cibersegurança (Cloud Security Engineer)**  
+  Atuação em ambiente **Multicloud (AWS, Azure, GCP e OCI)** com CSPM, guardrails preventivos e detetivos, IAM e segurança de rede (EKS, ECS, EC2, S3), conformidade com CIS Benchmarks e automações com IaC (Terraform e CloudFormation), Python e IA/ML.
 
 ## Formação Acadêmica
 - **Tecnólogo em Segurança da Informação** — FATEC São Caetano do Sul *(2025 – 2026 • Concluído)*
